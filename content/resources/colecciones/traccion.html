@@ -2,21 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Problemas de tracción con desarrollos y resultados verificados.">
+<meta name="description" content="Problemas del ensayo de tracción, con su resultado.">
 
 <title>Colección de problemas de tracción – Colecciones de ensayos de materiales</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -38,18 +41,19 @@ ul.task-list li input[type="checkbox"] {
 <link href="./estructura_interna.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-41af781fe36c276ddc5fcfdaf7dd39d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-41af781fe36c276ddc5fcfdaf7dd39d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-41af781fe36c276ddc5fcfdaf7dd39d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ad9d1f7def508b88e7a55b9f00a4f68a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-ad9d1f7def508b88e7a55b9f00a4f68a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ad9d1f7def508b88e7a55b9f00a4f68a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -99,17 +103,17 @@ background: #453f93;
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar docked quarto-light">
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./traccion.html">Colección de problemas de tracción</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./traccion.html">Colección de problemas de tracción</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -124,7 +128,7 @@ background: #453f93;
       <h1 class="title">Colección de problemas de tracción</h1>
                   <div>
         <div class="description">
-          Problemas de tracción con desarrollos y resultados verificados.
+          Problemas del ensayo de tracción, con su resultado.
         </div>
       </div>
                 </div>
@@ -141,7 +145,7 @@ background: #453f93;
   
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Sitio web">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Colecciones de ensayos de materiales</a> 
@@ -184,7 +188,7 @@ background: #453f93;
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">En esta página</h2>
    
   <ul>
@@ -242,10 +246,10 @@ background: #453f93;
   <li><a href="#section-50" id="toc-section-50" class="nav-link" data-scroll-target="#section-50">50.</a></li>
   <li><a href="#section-51" id="toc-section-51" class="nav-link" data-scroll-target="#section-51">51.</a></li>
   <li><a href="#section-52" id="toc-section-52" class="nav-link" data-scroll-target="#section-52">52.</a></li>
-  <li><a href="#section-53" id="toc-section-53" class="nav-link" data-scroll-target="#section-53">53.</a></li>
   </ul></li>
-  <li><a href="#section-54" id="toc-section-54" class="nav-link" data-scroll-target="#section-54">2025</a>
+  <li><a href="#section-53" id="toc-section-53" class="nav-link" data-scroll-target="#section-53">2025</a>
   <ul class="collapse">
+  <li><a href="#section-54" id="toc-section-54" class="nav-link" data-scroll-target="#section-54">53.</a></li>
   <li><a href="#section-55" id="toc-section-55" class="nav-link" data-scroll-target="#section-55">54.</a></li>
   <li><a href="#section-56" id="toc-section-56" class="nav-link" data-scroll-target="#section-56">55.</a></li>
   </ul></li>
@@ -254,11 +258,15 @@ background: #453f93;
   <li><a href="#section-58" id="toc-section-58" class="nav-link" data-scroll-target="#section-58">56.</a></li>
   <li><a href="#section-59" id="toc-section-59" class="nav-link" data-scroll-target="#section-59">57.</a></li>
   </ul></li>
+  <li><a href="#más-problemas" id="toc-más-problemas" class="nav-link" data-scroll-target="#más-problemas">2025 (más problemas)</a>
+  <ul class="collapse">
+  <li><a href="#section-60" id="toc-section-60" class="nav-link" data-scroll-target="#section-60">58.</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block column-body" id="quarto-document-content">
+<main class="content quarto-banner-title-block column-body" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -276,7 +284,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-acero_alargamiento_diametro" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 1">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -307,8 +315,8 @@ background: #453f93;
 <div class="enunciado">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="figura_pieza_escalonada_problema_2.png" class="img-fluid figure-img" style="width:46.0%"></p>
-<figcaption>Pieza escalonada de sección circular sometida a tracción.</figcaption>
+<p><img src="figura_pieza_escalonada_problema_2.png" class="img-fluid figure-img" style="width:46.0%" alt="Pieza redonda con dos tramos, estirada por dos fuerzas F. El primero mide 30 mm de largo y 50 mm de diámetro; el segundo, 40 mm de largo y 20 mm de diámetro."></p>
+<figcaption>Pieza de sección circular sometida a tracción.</figcaption>
 </figure>
 </div>
 <p>Una pieza de acero como la de la figura, de sección circular, se somete a una fuerza F. El acero tiene un límite elástico de 630 MPa y un módulo elástico de 210 GPa y se desea un coeficiente de seguridad de 4. Determinar:</p>
@@ -318,7 +326,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-pieza_escalonada_acero" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 2">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -354,7 +362,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-varilla_acero_seccion_12" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 3">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -390,7 +398,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-barra_e700_d30" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 4">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -421,12 +429,12 @@ background: #453f93;
 <div class="enunciado">
 <p>Una barra cilíndrica de 80mm de longitud y 8 mm² de sección está sometida a una fuerza de tracción de 4 kN. Sabiendo que el módulo de elasticidad del material es 4·10⁴ MPa y que el límite elástico es 250 MPa:</p>
 <ol type="a">
-<li><p>Calcular el alargamiento unitario <strong>en el límite elástico.</strong></p></li>
-<li><p>Justificar si la barra recuperará la longitud primitiva al retirar la carga de 4 kN. En caso negativo, ¿qué diámetro mínimo habrá́ de tener la barra para que la deformación no sea permanente?</p></li>
+<li><p>Calcular el alargamiento unitario en el límite elástico.</p></li>
+<li><p>Justificar si la barra recuperará la longitud primitiva al retirar la carga de 4 kN. En caso negativo, ¿qué diámetro mínimo habrá de tener la barra para que la deformación no sea permanente?</p></li>
 </ol>
 </div>
 <div id="respuesta-barra_s8_e40000" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 5">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -462,7 +470,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-probeta_acero_d138" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 6">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -524,11 +532,11 @@ background: #453f93;
 <p>Un material se ensaya a tracción utilizando una probeta cilíndrica de 8 mm de diámetro y 100 mm de longitud. Los resultados obtenidos se muestran en la tabla adjunta. Se pide:</p>
 <ol type="a">
 <li><p>Dibujar el diagrama tensión-deformación unitaria.</p></li>
-<li><p>¿Cuál será́ el módulo elástico de la aleación y el alargamiento al romper? Explicar las diferencias entre límite de elasticidad y módulo de elasticidad.</p></li>
+<li><p>¿Cuál será el módulo elástico de la aleación y el alargamiento al romper? Explicar las diferencias entre límite de elasticidad y módulo de elasticidad.</p></li>
 </ol>
 </div>
 <div id="respuesta-tabla_fuerza_longitud_d8" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 7">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -606,7 +614,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-seleccion_materiales_eje" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 8">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -635,7 +643,7 @@ background: #453f93;
 <section id="section-8" class="level2">
 <h2 class="anchored" data-anchor-id="section-8">9.</h2>
 <div class="enunciado">
-<p>En el ensayo de tracción de una probeta metálica de sección cuadrada de 20 mm de lado y 250 mm de longitud, se mide un alargamiento de 5·10⁻⁴ mm al someterla a una fuerza, dentro del campo elástico, de 9800 N. Se pide:</p>
+<p>En el ensayo de tracción de una probeta metálica de sección cuadrada de 20 mm de lado y 250 mm de longitud, se mide un alargamiento de 0,03 mm al someterla a una fuerza, dentro del campo elástico, de 9800 N. Se pide:</p>
 <ol type="a">
 <li><p>Módulo de elasticidad del material.</p></li>
 <li><p>Tensión y deformación unitarias correspondientes al momento de aplicar esa fuerza.</p></li>
@@ -643,7 +651,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-probeta_cuadrada_alargamiento_minimo" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 9">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -656,10 +664,10 @@ background: #453f93;
 <div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p>El XML confirma el exponente: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>l</mi><mo>=</mo><mn>5</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\Delta l=5\cdot10^{-4}</annotation></semantics></math> mm. Así, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>20</mn><mo>⋅</mo><mn>20</mn><mo>=</mo><mn>400</mn></mrow><annotation encoding="application/x-tex">S_0=20\cdot20=400</annotation></semantics></math> mm², <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>9800</mn><mi>/</mi><mn>400</mn><mo>=</mo><mtext mathvariant="normal">24,5</mtext></mrow><annotation encoding="application/x-tex">\sigma=9800/400=\text{24,5}</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>5</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup><mi>/</mi><mn>250</mn><mo>=</mo><mtext mathvariant="normal">0,00000200</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=5\cdot10^{-4}/250=\text{0,00000200}</annotation></semantics></math>. Aplicando Hooke en la zona elástica, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>σ</mi><mi>/</mi><mi>ε</mi><mo>=</mo><mn>12250000</mn></mrow><annotation encoding="application/x-tex">E=\sigma/\varepsilon=12250000</annotation></semantics></math> MPa. Para <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,5</mtext><mo>⋅</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,5}\cdot10^{-5}</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>E</mi><mi>ε</mi><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>24500</mn></mrow><annotation encoding="application/x-tex">F=E\varepsilon S_0=24500</annotation></semantics></math> N.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>20</mn><mo>⋅</mo><mn>20</mn><mo>=</mo><mn>400</mn></mrow><annotation encoding="application/x-tex">S_0=20\cdot20=400</annotation></semantics></math> mm², <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mi>F</mi><mi>/</mi><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>9800</mn><mi>/</mi><mn>400</mn><mo>=</mo><mtext mathvariant="normal">24,5</mtext></mrow><annotation encoding="application/x-tex">\sigma=F/S_0=9800/400=\text{24,5}</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mi mathvariant="normal">Δ</mi><mi>l</mi><mi>/</mi><msub><mi>l</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">0,03</mtext><mi>/</mi><mn>250</mn><mo>=</mo><mtext mathvariant="normal">0,00012</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\Delta l/l_0=\text{0,03}/250=\text{0,00012}</annotation></semantics></math>. En la zona elástica se cumple la ley de Hooke: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>σ</mi><mi>/</mi><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">24,5</mtext><mi>/</mi><mtext mathvariant="normal">0,00012</mtext><mo>=</mo><mtext mathvariant="normal">204 167</mtext></mrow><annotation encoding="application/x-tex">E=\sigma/\varepsilon=\text{24,5}/\text{0,00012}=\text{204 167}</annotation></semantics></math> MPa <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mtext mathvariant="normal">204,2</mtext></mrow><annotation encoding="application/x-tex">=\text{204,2}</annotation></semantics></math> GPa. Para <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,5</mtext><mo>⋅</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,5}\cdot10^{-5}</annotation></semantics></math>, la tensión es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mi>E</mi><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">1,021</mtext></mrow><annotation encoding="application/x-tex">\sigma=E\varepsilon=\text{1,021}</annotation></semantics></math> MPa y la fuerza, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>σ</mi><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">408,3</mtext></mrow><annotation encoding="application/x-tex">F=\sigma S_0=\text{408,3}</annotation></semantics></math> N.</p>
 </div>
 <div id="resultado-probeta_cuadrada_alargamiento_minimo" class="resultado">
-<p><strong>9.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">12,25000</mtext></mrow><annotation encoding="application/x-tex">E=\text{12,25000}</annotation></semantics></math> TPa; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mtext mathvariant="normal">24,5</mtext></mrow><annotation encoding="application/x-tex">\sigma=\text{24,5}</annotation></semantics></math> MPa, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,00000200</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,00000200}</annotation></semantics></math>; c) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>24500</mn></mrow><annotation encoding="application/x-tex">F=24500</annotation></semantics></math> N.</p>
+<p><strong>9.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">204,2</mtext></mrow><annotation encoding="application/x-tex">E=\text{204,2}</annotation></semantics></math> GPa; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mtext mathvariant="normal">24,5</mtext></mrow><annotation encoding="application/x-tex">\sigma=\text{24,5}</annotation></semantics></math> MPa, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,00012</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,00012}</annotation></semantics></math>; c) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mtext mathvariant="normal">408,3</mtext></mrow><annotation encoding="application/x-tex">F=\text{408,3}</annotation></semantics></math> N.</p>
 </div>
 </div>
 </div>
@@ -680,7 +688,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-probeta_aleacion_d784" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 10">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -709,7 +717,7 @@ background: #453f93;
 <section id="section-10" class="level2">
 <h2 class="anchored" data-anchor-id="section-10">11.</h2>
 <div class="enunciado">
-<p>En el ensayo de tracción de una barra de aluminio, de longitud inicial entre marcas l0 = 5 cm, y diámetro inicial d0 = 1,30 cm, se registra una gráfica de tracción en la que se obtiene, para el límite elástico, los valores de F = 3180 kp y Δl = 0,0175 cm. Si la distancia entre las marcas calibradas, después de la rotura, es de 5,65 cm, y el diámetro final en la sección de fractura de 1,05 cm, calcular:</p>
+<p>En el ensayo de tracción de una barra de aluminio, de longitud inicial entre marcas l<sub>0</sub> = 5 cm, y diámetro inicial d<sub>0</sub> = 1,30 cm, se registra una gráfica de tracción en la que se obtiene, para el límite elástico, los valores de F = 3180 kp y Δl = 0,0175 cm. Si la distancia entre las marcas calibradas, después de la rotura, es de 5,65 cm, y el diámetro final en la sección de fractura de 1,05 cm, calcular:</p>
 <ol type="a">
 <li><p>La tensión correspondiente al límite elástico y el módulo de elasticidad.</p></li>
 <li><p>El alargamiento y la estricción en la rotura.</p></li>
@@ -717,7 +725,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-aluminio_limite_elastico" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 11">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -754,7 +762,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-acero_l310_delta04" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 12">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -791,7 +799,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-acero_l310_delta05" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 13">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -822,13 +830,13 @@ background: #453f93;
 <div class="enunciado">
 <p>Una barra de sección circular está fabricada con una aleación con un módulo de elasticidad de 125 000 MPa y un límite elástico de 250 MPa. Se pide:</p>
 <ol type="a">
-<li><p>Si la barra tiene 300 mm de longitud, ¿a qué tensión deberá́ ser sometida para que sufra un alargamiento elástico de 0,30 mm?</p></li>
+<li><p>Si la barra tiene 300 mm de longitud, ¿a qué tensión deberá ser sometida para que sufra un alargamiento elástico de 0,30 mm?</p></li>
 <li><p>¿Qué diámetro ha de tener esta misma barra para que, sometida a un esfuerzo de tracción de 100 kN, no experimente deformaciones permanentes?</p></li>
 <li><p>Suponiendo que la resistencia máxima de esta aleación sea de 400 MPa, ¿qué esfuerzo debería ser capaz de admitir una barra de 30 mm de diámetro sin que llegue a romper?</p></li>
 </ol>
 </div>
 <div id="respuesta-aleacion_e125000" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 14">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -865,7 +873,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-acero_especial_f70kn" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 15">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -902,7 +910,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-aluminio_acero_misma_tension" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 16">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -934,12 +942,12 @@ background: #453f93;
 <p>Del extremo de un alambre de latón de 10 mm² de sección y 100 mm de longitud, se cuelga verticalmente una carga de 1500 N. Si su límite elástico es de 250·10⁶ N/m² y su módulo de elasticidad de 120·10⁹ N/m², se quiere saber:</p>
 <ol type="a">
 <li><p>¿Recuperará el alambre su longitud primitiva al retirarle la carga?</p></li>
-<li><p>¿Cuál será́ el alargamiento unitario en las condiciones anteriores?</p></li>
-<li><p>¿Qué diámetro mínimo deberá́ tener el material para que, sometido a una carga de 8·10⁴ N, no experimente deformación permanente?</p></li>
+<li><p>¿Cuál será el alargamiento unitario en las condiciones anteriores?</p></li>
+<li><p>¿Qué diámetro mínimo deberá tener el material para que, sometido a una carga de 8·10⁴ N, no experimente deformación permanente?</p></li>
 </ol>
 </div>
 <div id="respuesta-alambre_laton_s10" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 17">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -971,11 +979,11 @@ background: #453f93;
 <p>Una varilla se ha fabricado con un acero de límite elástico 350 MPa y de módulo de elasticidad 200 GPa. La varilla tiene una sección uniforme de 12 mm² y una longitud de 50 cm.</p>
 <ol type="a">
 <li><p>Si se carga en uno de sus extremos con una fuerza de 1800 N en la dirección del eje de la barra, ¿recuperará la varilla su longitud inicial cuando se elimine la fuerza?</p></li>
-<li><p>¿Cuál deberá́ ser el diámetro mínimo de la varilla si no se desea que se alargue permanentemente tras ser sometida a una carga de 50 000 N?</p></li>
+<li><p>¿Cuál deberá ser el diámetro mínimo de la varilla si no se desea que se alargue permanentemente tras ser sometida a una carga de 50 000 N?</p></li>
 </ol>
 </div>
 <div id="respuesta-varilla_acero_limite350" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 18">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1007,11 +1015,11 @@ background: #453f93;
 <p>Se le aplica una fuerza de compresión de 400 kN, en dirección axial, a un tubo hueco de 40 cm de largo y diámetros exterior e interior de 17 y 12 cm respectivamente. Si su módulo de elasticidad es de 2,7·10⁹ Pa, calcular:</p>
 <ol type="a">
 <li><p>La tensión de compresión media en el tubo.</p></li>
-<li><p>En cuánto disminuirá́ su longitud.</p></li>
+<li><p>En cuánto disminuirá su longitud.</p></li>
 </ol>
 </div>
 <div id="respuesta-tubo_hueco_compresion" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 19">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1047,7 +1055,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-laton_s130_limite345" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 20">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1083,7 +1091,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-probeta_s120_datos_ensayo" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 21">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1119,7 +1127,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-cable_acero_l10m" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 22">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1156,7 +1164,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-varilla_metalica_e70125" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 23">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1192,7 +1200,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-probeta_cuadrada_25cm" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 24">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1221,14 +1229,14 @@ background: #453f93;
 <section id="section-24" class="level2">
 <h2 class="anchored" data-anchor-id="section-24">25.</h2>
 <div class="enunciado">
-<p>Una varilla de 20 mm de diámetro se fabrica con un metal que tiene las siguientes características: módulo de elasticidad: 120·10⁷ Pa; resistencia a la tracción: 26·10⁶ Pa; límite elástico: 130·10⁵ Pa. Si la sometemos a una fuerza de tracción de 1500 N y no se quiere que el alargamiento exceda de 1,25 mm, calcular:</p>
+<p>Una varilla de 20 mm de diámetro se fabrica con un plástico que tiene las siguientes características: módulo de elasticidad: 120·10⁷ Pa; resistencia a la tracción: 26·10⁶ Pa; límite elástico: 130·10⁵ Pa. Si la sometemos a una fuerza de tracción de 1500 N y no se quiere que el alargamiento exceda de 1,25 mm, calcular:</p>
 <ol type="a">
-<li><p>La tensión a la que estará́ sometida la varilla y su longitud inicial.</p></li>
+<li><p>La tensión a la que estará sometida la varilla y su longitud inicial.</p></li>
 <li><p>La fuerza máxima que puede soportar la varilla sin romperse.</p></li>
 </ol>
 </div>
 <div id="respuesta-metal_e120por10a7" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 25">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1241,7 +1249,7 @@ background: #453f93;
 <div id="callout-25" class="callout-25-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p>El XML y el orden físico dan <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mn>120</mn><mo>⋅</mo><msup><mn>10</mn><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">E=120\cdot10^7</annotation></semantics></math> Pa = 1200 MPa, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">R=26</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>E</mi></msub><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">\sigma_E=13</annotation></semantics></math> MPa. Con <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">d=20</annotation></semantics></math> mm, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>1500</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>π</mi><msup><mn>20</mn><mn>2</mn></msup><mi>/</mi><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">4,775</mtext></mrow><annotation encoding="application/x-tex">\sigma=1500/(\pi20^2/4)=\text{4,775}</annotation></semantics></math> MPa. De <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>l</mi><mo>=</mo><mi>σ</mi><msub><mi>l</mi><mn>0</mn></msub><mi>/</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\Delta l=\sigma l_0/E</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>l</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">314,16</mtext></mrow><annotation encoding="application/x-tex">l_0=\text{314,16}</annotation></semantics></math> mm. Frente a rotura, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>=</mo><mi>R</mi><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">8168,14</mtext></mrow><annotation encoding="application/x-tex">F_{max}=RS_0=\text{8168,14}</annotation></semantics></math> N.</p>
+<p>En megapascales, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mn>120</mn><mo>⋅</mo><msup><mn>10</mn><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">E=120\cdot10^7</annotation></semantics></math> Pa = 1200 MPa, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">R=26</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>E</mi></msub><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">\sigma_E=13</annotation></semantics></math> MPa. Con <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">d=20</annotation></semantics></math> mm, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>1500</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>π</mi><msup><mn>20</mn><mn>2</mn></msup><mi>/</mi><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">4,775</mtext></mrow><annotation encoding="application/x-tex">\sigma=1500/(\pi20^2/4)=\text{4,775}</annotation></semantics></math> MPa. De <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>l</mi><mo>=</mo><mi>σ</mi><msub><mi>l</mi><mn>0</mn></msub><mi>/</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\Delta l=\sigma l_0/E</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>l</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">314,16</mtext></mrow><annotation encoding="application/x-tex">l_0=\text{314,16}</annotation></semantics></math> mm. Frente a rotura, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>=</mo><mi>R</mi><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">8168,14</mtext></mrow><annotation encoding="application/x-tex">F_{max}=RS_0=\text{8168,14}</annotation></semantics></math> N.</p>
 </div>
 <div id="resultado-metal_e120por10a7" class="resultado">
 <p><strong>25.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mtext mathvariant="normal">4,775</mtext></mrow><annotation encoding="application/x-tex">\sigma=\text{4,775}</annotation></semantics></math> MPa, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>l</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">314,16</mtext></mrow><annotation encoding="application/x-tex">l_0=\text{314,16}</annotation></semantics></math> mm; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">8168,14</mtext></mrow><annotation encoding="application/x-tex">F_{max}=\text{8168,14}</annotation></semantics></math> N.</p>
@@ -1264,7 +1272,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-laton_s175" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 26">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1300,7 +1308,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-magnesio_s20" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 27">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1332,8 +1340,9 @@ background: #453f93;
 <p>Una probeta cilíndrica de un material metálico, de 8 mm de diámetro y 100 mm de longitud se ensaya a tracción. Parte de los resultados obtenidos en el ensayo se muestran en la tabla adjunta. Se pide:</p>
 <ol type="a">
 <li><p>Dibujar el diagrama aproximado tensión-deformación.</p></li>
-<li><p>Calcular el módulo elástico de la aleación y el alargamiento que tendrá́ la probeta una vez rota, tras juntar las dos partes.</p></li>
+<li><p>Calcular el módulo elástico de la aleación y el alargamiento que tendrá la probeta una vez rota, tras juntar las dos partes.</p></li>
 </ol>
+<div class="tabla-ancha">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 11%">
@@ -1374,8 +1383,9 @@ background: #453f93;
 </tbody>
 </table>
 </div>
+</div>
 <div id="respuesta-tabla_traccion_d8" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 28">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1411,7 +1421,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-probeta_d8_l25" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 29">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1447,7 +1457,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-acero_e210_lim250" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 30">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1476,14 +1486,14 @@ background: #453f93;
 <section id="section-30" class="level2">
 <h2 class="anchored" data-anchor-id="section-30">31.</h2>
 <div class="enunciado">
-<p>Se dispone de una chapa de acero de la que se obtiene una probeta de sección rectangular de 300 mm² y 200 mm de longitud. Ensayada a tracción, rompe con una carga de 210 kN. Tras la rotura se midió́ un alargamiento de 10 mm. Se pide:</p>
+<p>Se dispone de una chapa de acero de la que se obtiene una probeta de sección rectangular de 300 mm² y 200 mm de longitud. Ensayada a tracción, rompe con una carga de 210 kN. Tras la rotura se midió un alargamiento de 10 mm. Se pide:</p>
 <ol type="a">
 <li><p>La tensión de rotura del material y alargamiento a la rotura en %.</p></li>
 <li><p>La carga a la que rompería y cuál sería el alargamiento sufrido por una probeta obtenida de la misma chapa de 200 mm² de sección y 50mm de longitud.</p></li>
 </ol>
 </div>
 <div id="respuesta-chapa_acero_secciones" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 31">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-31-contents" aria-controls="callout-31" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1519,7 +1529,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-laton_s10_l100cm" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 32">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-32-contents" aria-controls="callout-32" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1586,14 +1596,14 @@ background: #453f93;
 </tr>
 </tbody>
 </table>
-<p>En un ensayo de tracción de una probeta de acero de 6 mm de diámetro y de 30 mm longitud, se han obtenido los datos de la tabla adjunta. Se pide:</p>
+<p>En un ensayo de tracción de una probeta de una aleación de aluminio de 6 mm de diámetro y 30 mm de longitud, se han obtenido los datos de la tabla adjunta. Se pide:</p>
 <ol type="a">
 <li><p>Determinar las tensiones y alargamientos unitarios para cada uno de los puntos obtenidos en el ensayo y dibujar la curva de tracción.</p></li>
-<li><p>Determinar el módulo de elasticidad del acero.</p></li>
+<li><p>Determinar el módulo de elasticidad de la aleación.</p></li>
 </ol>
 </div>
 <div id="respuesta-tabla_acero_d6_l30" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 33">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-33-contents" aria-controls="callout-33" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1629,7 +1639,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-probeta_cuadrada_f12kn" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 34">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-34-contents" aria-controls="callout-34" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1665,7 +1675,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-cinta_metrica_acero" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 35">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-35-contents" aria-controls="callout-35" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1697,12 +1707,12 @@ background: #453f93;
 <div class="enunciado">
 <p>Un metal tiene un módulo de elasticidad de 100 GPa y un límite elástico de 220 MPa. A una probeta de este material, de 12 mm² de sección y 80 cm de longitud, se le aplica una fuerza de tracción de 1500 N. Se pide:</p>
 <ol type="a">
-<li><p>La deformación unitaria en estas condiciones. ¿Recuperará la barra su longitud primitiva si se elimina la carga? Justiciar la respuesta.</p></li>
+<li><p>La deformación unitaria en estas condiciones. ¿Recuperará la barra su longitud primitiva si se elimina la carga? Justificar la respuesta.</p></li>
 <li><p>El diámetro mínimo que debe tener una barra de este material para que al ser sometida a una carga de 75 kN no experimente deformación permanente</p></li>
 </ol>
 </div>
 <div id="respuesta-metal_e100_lim220" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 36">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-36-contents" aria-controls="callout-36" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1738,7 +1748,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-barra_d25_f30kn" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 37">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1774,7 +1784,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-barra_d5_lim650" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 38">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-38-contents" aria-controls="callout-38" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1806,11 +1816,11 @@ background: #453f93;
 <p>En un hilo de una aleación de magnesio de 1,05 mm de diámetro, la deformación plástica comienza cuando se carga con 10,5 kp. El módulo de elasticidad de la aleación es E = 45 GPa. Se pide:</p>
 <ol type="a">
 <li><p>El límite elástico y el alargamiento unitario que experimenta con la carga de 10,5 kp.</p></li>
-<li><p>El alargamiento total que experimenta un hilo del mismo material de 2 mm de diámetro y 20 m de longitud, cuando se carga con 35 Kp.</p></li>
+<li><p>El alargamiento total que experimenta un hilo del mismo material de 2 mm de diámetro y 20 m de longitud, cuando se carga con 35 kp.</p></li>
 </ol>
 </div>
 <div id="respuesta-hilo_magnesio_kgf" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 39">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-39-contents" aria-controls="callout-39" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1848,7 +1858,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-probeta_d20_l100" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 40">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-40-contents" aria-controls="callout-40" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1877,7 +1887,7 @@ background: #453f93;
 <section id="section-40" class="level2">
 <h2 class="anchored" data-anchor-id="section-40">41.</h2>
 <div class="enunciado">
-<p>Para un ensayo de tracción se dispone de una probeta de 20 mm de diámetro y una longitud inicial de 350 mm. Al aplicar una carga de 90 kN la longitud de la probeta es de 350,06 mm dentro de la zona elástica. Sabiendo que el límite elástico del material es de 350 MPa, se pide:</p>
+<p>Para un ensayo de tracción se dispone de una probeta de 20 mm de diámetro y una longitud inicial de 350 mm. Al aplicar una carga de 90 kN la longitud de la probeta es de 350,5 mm dentro de la zona elástica. Sabiendo que el límite elástico del material es de 350 MPa, se pide:</p>
 <ol type="a">
 <li><p>El módulo de elasticidad en GPa.</p></li>
 <li><p>La carga aplicada y la longitud alcanzada por la probeta en el límite elástico.</p></li>
@@ -1885,7 +1895,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-probeta_d20_l350" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 41">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-41-contents" aria-controls="callout-41" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1898,10 +1908,10 @@ background: #453f93;
 <div id="callout-41" class="callout-41-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mi>π</mi><msup><mn>20</mn><mn>2</mn></msup><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">S_0=\pi20^2/4</annotation></semantics></math>; con 90 kN, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mtext mathvariant="normal">286,48</mtext></mrow><annotation encoding="application/x-tex">\sigma=\text{286,48}</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,06</mtext><mi>/</mi><mn>350</mn><mo>=</mo><mtext mathvariant="normal">0,00017143</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,06}/350=\text{0,00017143}</annotation></semantics></math>. Hooke da <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">1671,13</mtext></mrow><annotation encoding="application/x-tex">E=\text{1671,13}</annotation></semantics></math> GPa, un valor físicamente anómalo pero derivado de los datos de la fuente. En el límite elástico, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>E</mi></msub><mo>=</mo><mn>350</mn><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">109,96</mtext></mrow><annotation encoding="application/x-tex">F_E=350S_0=\text{109,96}</annotation></semantics></math> kN y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>l</mi><mi>E</mi></msub><mo>=</mo><mtext mathvariant="normal">350,0733</mtext></mrow><annotation encoding="application/x-tex">l_E=\text{350,0733}</annotation></semantics></math> mm. En el diagrama, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>E</mi></msub><mo>=</mo><mn>350</mn></mrow><annotation encoding="application/x-tex">\sigma_E=350</annotation></semantics></math> MPa marca el fin de elasticidad; la resistencia a rotura es el máximo posterior, no cuantificable sin otro dato.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mi>π</mi><mo>⋅</mo><msup><mn>20</mn><mn>2</mn></msup><mi>/</mi><mn>4</mn><mo>=</mo><mtext mathvariant="normal">314,16</mtext></mrow><annotation encoding="application/x-tex">S_0=\pi\cdot20^2/4=\text{314,16}</annotation></semantics></math> mm². Con 90 kN, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>90000</mn><mi>/</mi><mtext mathvariant="normal">314,16</mtext><mo>=</mo><mtext mathvariant="normal">286,48</mtext></mrow><annotation encoding="application/x-tex">\sigma=90000/\text{314,16}=\text{286,48}</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,5</mtext><mi>/</mi><mn>350</mn><mo>=</mo><mtext mathvariant="normal">0,001429</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,5}/350=\text{0,001429}</annotation></semantics></math>. La ley de Hooke da <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>σ</mi><mi>/</mi><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">200,5</mtext></mrow><annotation encoding="application/x-tex">E=\sigma/\varepsilon=\text{200,5}</annotation></semantics></math> GPa. En el límite elástico, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>E</mi></msub><mo>=</mo><mn>350</mn><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">109,96</mtext></mrow><annotation encoding="application/x-tex">F_E=350S_0=\text{109,96}</annotation></semantics></math> kN; la deformación es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mi>E</mi></msub><mo>=</mo><mn>350</mn><mi>/</mi><mi>E</mi><mo>=</mo><mtext mathvariant="normal">0,001745</mtext></mrow><annotation encoding="application/x-tex">\varepsilon_E=350/E=\text{0,001745}</annotation></semantics></math> y la longitud, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>l</mi><mi>E</mi></msub><mo>=</mo><mn>350</mn><mo>⋅</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mtext mathvariant="normal">0,001745</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">350,61</mtext></mrow><annotation encoding="application/x-tex">l_E=350\cdot(1+\text{0,001745})=\text{350,61}</annotation></semantics></math> mm. En el diagrama, el límite elástico es el final de la zona elástica (350 MPa) y la resistencia a la rotura es el punto más alto de la curva.</p>
 </div>
 <div id="resultado-probeta_d20_l350" class="resultado">
-<p><strong>41.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">1671,13</mtext></mrow><annotation encoding="application/x-tex">E=\text{1671,13}</annotation></semantics></math> GPa; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>E</mi></msub><mo>=</mo><mtext mathvariant="normal">109,96</mtext></mrow><annotation encoding="application/x-tex">F_E=\text{109,96}</annotation></semantics></math> kN, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>l</mi><mi>E</mi></msub><mo>=</mo><mtext mathvariant="normal">350,0733</mtext></mrow><annotation encoding="application/x-tex">l_E=\text{350,0733}</annotation></semantics></math> mm; c) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>E</mi></msub><mo>=</mo><mn>350</mn></mrow><annotation encoding="application/x-tex">\sigma_E=350</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> en el máximo de la curva.</p>
+<p><strong>41.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">200,5</mtext></mrow><annotation encoding="application/x-tex">E=\text{200,5}</annotation></semantics></math> GPa; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>E</mi></msub><mo>=</mo><mtext mathvariant="normal">109,96</mtext></mrow><annotation encoding="application/x-tex">F_E=\text{109,96}</annotation></semantics></math> kN, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>l</mi><mi>E</mi></msub><mo>=</mo><mtext mathvariant="normal">350,61</mtext></mrow><annotation encoding="application/x-tex">l_E=\text{350,61}</annotation></semantics></math> mm; c) el límite elástico es el final de la zona elástica y la resistencia a la rotura, el punto más alto de la curva.</p>
 </div>
 </div>
 </div>
@@ -1921,7 +1931,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-barra_l300_e125000" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 42">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-42-contents" aria-controls="callout-42" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1950,14 +1960,14 @@ background: #453f93;
 <section id="section-42" class="level2">
 <h2 class="anchored" data-anchor-id="section-42">43.</h2>
 <div class="enunciado">
-<p>Una barra de 20 cm de longitud y sección cuadrada de 1 cm de lado está sometida a una fuerza de tracción de 8000 N, siendo su módulo de elasticidad E = 2·10<sup>6</sup> N/cm<sup>2</sup> y su límite de elasticidad 100 MPa.</p>
+<p>Una barra de 20 cm de longitud y sección cuadrada de 1 cm de lado está sometida a una fuerza de tracción de 8000 N, siendo su módulo de elasticidad E = 2·10⁶ N/cm² y su límite de elasticidad 100 MPa.</p>
 <ol type="a">
 <li><p>Calcular la tensión y el alargamiento de la barra.</p></li>
 <li><p>Si la carga fuera 12 000 N, ¿su deformación sería permanente? Justificar la respuesta.</p></li>
 </ol>
 </div>
 <div id="respuesta-barra_cuadrada_1cm" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 43">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-43-contents" aria-controls="callout-43" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1989,11 +1999,11 @@ background: #453f93;
 <p>Una probeta cilíndrica maciza de 50 cm de longitud está fabricada con un acero de límite elástico 300 MPa y de módulo de elasticidad 240 GPa.</p>
 <ol type="a">
 <li><p>Calcule el diámetro mínimo para que la probeta no se alargue más de 0,5 mm si se somete a una carga de 12,5 kN.</p></li>
-<li><p>Determine si se producirá́ deformación plástica en otra probeta del mismo material con un diámetro de 10 mm y una carga aplicada de 30 kN.</p></li>
+<li><p>Determine si se producirá deformación plástica en otra probeta del mismo material con un diámetro de 10 mm y una carga aplicada de 30 kN.</p></li>
 </ol>
 </div>
 <div id="respuesta-acero_diametro_delta05" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 44">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-44-contents" aria-controls="callout-44" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2025,11 +2035,11 @@ background: #453f93;
 <p>Se realiza un ensayo de tracción sobre una barra de un material elástico. Al aplicar una tensión de 125 MPa dentro de la zona elástica, se produce un alargamiento unitario de 0,0015.</p>
 <ol type="a">
 <li><p>Calcular el módulo de Young del material.</p></li>
-<li><p>Determinar el diámetro mínimo que debe tener una barra cilíndrica de este material, de 0,75 m de longitud, para que al ser sometida a una fuerza de 8 kN no se alargue más de 25 mm si al cesar la carga la barra recupera su longitud inicial</p></li>
+<li><p>Determinar el diámetro mínimo que debe tener una barra cilíndrica de este material, de 0,75 m de longitud, para que al ser sometida a una fuerza de 8 kN no se alargue más de 0,5 mm, si al cesar la carga la barra recupera su longitud inicial.</p></li>
 </ol>
 </div>
 <div id="respuesta-material_elastico_sigma125" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 45">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-45-contents" aria-controls="callout-45" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2042,10 +2052,10 @@ background: #453f93;
 <div id="callout-45" class="callout-45-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mn>125</mn><mi>/</mi><mtext mathvariant="normal">0,0015</mtext><mo>=</mo><mtext mathvariant="normal">83,333</mtext></mrow><annotation encoding="application/x-tex">E=125/\text{0,0015}=\text{83,333}</annotation></semantics></math> GPa. El límite geométrico pedido es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>=</mo><mn>25</mn><mi>/</mi><mn>750</mn><mo>=</mo><mtext mathvariant="normal">0,03333</mtext></mrow><annotation encoding="application/x-tex">\varepsilon_{max}=25/750=\text{0,03333}</annotation></semantics></math>. Si se acepta literalmente que toda esa deformación sigue siendo elástica, Hooke da <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mtext mathvariant="normal">2777,78</mtext></mrow><annotation encoding="application/x-tex">\sigma=\text{2777,78}</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">1,915</mtext></mrow><annotation encoding="application/x-tex">d_{min}=\text{1,915}</annotation></semantics></math> mm. La fuente no da límite elástico y una deformación del 3,33 % hace dudosa esa extrapolación; no puede comprobarse físicamente la hipótesis.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>σ</mi><mi>/</mi><mi>ε</mi><mo>=</mo><mn>125</mn><mi>/</mi><mtext mathvariant="normal">0,0015</mtext><mo>=</mo><mtext mathvariant="normal">83 333</mtext></mrow><annotation encoding="application/x-tex">E=\sigma/\varepsilon=125/\text{0,0015}=\text{83 333}</annotation></semantics></math> MPa <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mtext mathvariant="normal">83,3</mtext></mrow><annotation encoding="application/x-tex">=\text{83,3}</annotation></semantics></math> GPa. La barra recupera su longitud, así que se cumple la ley de Hooke. La deformación máxima es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,5</mtext><mi>/</mi><mn>750</mn><mo>=</mo><mtext mathvariant="normal">0,000667</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,5}/750=\text{0,000667}</annotation></semantics></math> y la tensión, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mi>E</mi><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">55,56</mtext></mrow><annotation encoding="application/x-tex">\sigma=E\varepsilon=\text{55,56}</annotation></semantics></math> MPa. La sección mínima es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mi>F</mi><mi>/</mi><mi>σ</mi><mo>=</mo><mn>8000</mn><mi>/</mi><mtext mathvariant="normal">55,56</mtext><mo>=</mo><mn>144</mn></mrow><annotation encoding="application/x-tex">S_0=F/\sigma=8000/\text{55,56}=144</annotation></semantics></math> mm², que corresponde a un diámetro <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><msqrt><mrow><mn>4</mn><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>π</mi></mrow></msqrt><mo>=</mo><mtext mathvariant="normal">13,54</mtext></mrow><annotation encoding="application/x-tex">d=\sqrt{4S_0/\pi}=\text{13,54}</annotation></semantics></math> mm.</p>
 </div>
 <div id="resultado-material_elastico_sigma125" class="resultado">
-<p><strong>45.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">83,333</mtext></mrow><annotation encoding="application/x-tex">E=\text{83,333}</annotation></semantics></math> GPa; b) formalmente <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">1,915</mtext></mrow><annotation encoding="application/x-tex">d_{min}=\text{1,915}</annotation></semantics></math> mm, bajo la hipótesis elástica no verificable de la fuente.</p>
+<p><strong>45.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">83,3</mtext></mrow><annotation encoding="application/x-tex">E=\text{83,3}</annotation></semantics></math> GPa; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">13,54</mtext></mrow><annotation encoding="application/x-tex">d=\text{13,54}</annotation></semantics></math> mm.</p>
 </div>
 </div>
 </div>
@@ -2096,7 +2106,7 @@ background: #453f93;
 </table>
 </div>
 <div id="respuesta-pieza_f1_seleccion_aleacion" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 46">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-46-contents" aria-controls="callout-46" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2132,7 +2142,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-probeta_s40_delta005cm" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 47">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-47-contents" aria-controls="callout-47" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2168,7 +2178,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-acero_inoxidable_lim400" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 48">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-48-contents" aria-controls="callout-48" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2206,7 +2216,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-pau2024_probeta_d138" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 49">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-49-contents" aria-controls="callout-49" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2237,12 +2247,13 @@ background: #453f93;
 <div class="enunciado">
 <p>Una barra de acero de 16 mm de diámetro, 500 mm de longitud y módulo de elasticidad de 220 GPa está sometida a tracción.</p>
 <ol type="a">
-<li><p>Calcular la fuerza necesaria, expresada en N, para alargar la barra elásticamente hasta una longitud total de 510 mm.</p></li>
+<li><p>Calcular la fuerza necesaria, expresada en N, para alargar la barra elásticamente hasta una longitud total de 500,8 mm.</p></li>
 <li><p>Determinar si la barra de acero se deformará plásticamente al aplicarle una fuerza de 100000 N, sabiendo que su límite elástico es 400 MPa.</p></li>
 </ol>
+<p><em>Basado en: PAU de Andalucía, 2024, reserva A.</em></p>
 </div>
 <div id="respuesta-pau2024_acero_d16_e220gpa" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 50">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-50-contents" aria-controls="callout-50" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2255,10 +2266,10 @@ background: #453f93;
 <div id="callout-50" class="callout-50-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p>Para pasar de 500 a 510 mm, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,02</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,02}</annotation></semantics></math> y la extrapolación de Hooke daría <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mi>E</mi><mi>ε</mi><mo>=</mo><mn>4400</mn></mrow><annotation encoding="application/x-tex">\sigma=E\varepsilon=4400</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>σ</mi><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">884,67</mtext></mrow><annotation encoding="application/x-tex">F=\sigma S_0=\text{884,67}</annotation></semantics></math> kN. Sin embargo, 4400 MPa supera el límite elástico de 400 MPa: no existe una fuerza que produzca ese alargamiento <strong>elásticamente</strong>; el máximo alargamiento elástico sería 0,909 mm. Con 100 kN, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mtext mathvariant="normal">497,36</mtext></mrow><annotation encoding="application/x-tex">\sigma=\text{497,36}</annotation></semantics></math> MPa &gt; 400 MPa, por lo que hay deformación plástica.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mi>π</mi><mo>⋅</mo><msup><mn>16</mn><mn>2</mn></msup><mi>/</mi><mn>4</mn><mo>=</mo><mtext mathvariant="normal">201,06</mtext></mrow><annotation encoding="application/x-tex">S_0=\pi\cdot16^2/4=\text{201,06}</annotation></semantics></math> mm². Para pasar de 500 a 500,8 mm, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,8</mtext><mi>/</mi><mn>500</mn><mo>=</mo><mtext mathvariant="normal">0,0016</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,8}/500=\text{0,0016}</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mi>E</mi><mi>ε</mi><mo>=</mo><mn>220000</mn><mo>⋅</mo><mtext mathvariant="normal">0,0016</mtext><mo>=</mo><mn>352</mn></mrow><annotation encoding="application/x-tex">\sigma=E\varepsilon=220000\cdot\text{0,0016}=352</annotation></semantics></math> MPa. La fuerza es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>σ</mi><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">70 774</mtext></mrow><annotation encoding="application/x-tex">F=\sigma S_0=\text{70 774}</annotation></semantics></math> N. Con 100 000 N, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>100000</mn><mi>/</mi><mtext mathvariant="normal">201,06</mtext><mo>=</mo><mtext mathvariant="normal">497,4</mtext></mrow><annotation encoding="application/x-tex">\sigma=100000/\text{201,06}=\text{497,4}</annotation></semantics></math> MPa. Como pasa de los 400 MPa del límite elástico, la barra se deforma plásticamente.</p>
 </div>
 <div id="resultado-pau2024_acero_d16_e220gpa" class="resultado">
-<p><strong>50.</strong> a) No es posible elásticamente; la extrapolación de Hooke sería 884,67 kN y el máximo elástico 0,909 mm; b) sí, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mtext mathvariant="normal">497,36</mtext></mrow><annotation encoding="application/x-tex">\sigma=\text{497,36}</annotation></semantics></math> MPa.</p>
+<p><strong>50.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mtext mathvariant="normal">70 774</mtext></mrow><annotation encoding="application/x-tex">F=\text{70 774}</annotation></semantics></math> N; b) sí, porque <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mtext mathvariant="normal">497,4</mtext></mrow><annotation encoding="application/x-tex">\sigma=\text{497,4}</annotation></semantics></math> MPa es mayor que 400 MPa.</p>
 </div>
 </div>
 </div>
@@ -2271,14 +2282,15 @@ background: #453f93;
 <section id="section-51" class="level2">
 <h2 class="anchored" data-anchor-id="section-51">51.</h2>
 <div class="enunciado">
-<p>Se realiza un ensayo de tracción para estudiar las características de una varilla cilíndrica de acero de 120 mm de longitud a la que se le somete a una carga de 40 kN y provoca un alargamiento elástico de 5 mm (Módulo de elasticidad E=250 GPa).</p>
+<p>Se realiza un ensayo de tracción para estudiar las características de una varilla cilíndrica de acero de 120 mm de longitud a la que se le somete a una carga de 40 kN y provoca un alargamiento elástico de 0,12 mm (Módulo de elasticidad E=250 GPa).</p>
 <ol type="a">
 <li><p>Calcular la deformación unitaria y la tensión.</p></li>
 <li><p>Calcular el diámetro de la varilla.</p></li>
 </ol>
+<p><em>Basado en: PAU de Andalucía, 2024, suplente B.</em></p>
 </div>
 <div id="respuesta-pau2024_varilla_e250gpa" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 51">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-51-contents" aria-controls="callout-51" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2291,10 +2303,10 @@ background: #453f93;
 <div id="callout-51" class="callout-51-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>5</mn><mi>/</mi><mn>120</mn><mo>=</mo><mtext mathvariant="normal">0,041667</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=5/120=\text{0,041667}</annotation></semantics></math>. La aplicación formal de Hooke da <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>250000</mn><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">10416,67</mtext></mrow><annotation encoding="application/x-tex">\sigma=250000\varepsilon=\text{10416,67}</annotation></semantics></math> MPa. Entonces <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>40000</mn><mi>/</mi><mi>σ</mi><mo>=</mo><mtext mathvariant="normal">3,8400</mtext></mrow><annotation encoding="application/x-tex">S_0=40000/\sigma=\text{3,8400}</annotation></semantics></math> mm² y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">2,211</mtext></mrow><annotation encoding="application/x-tex">d=\text{2,211}</annotation></semantics></math> mm. La deformación del 4,17 % y la tensión de 10,42 GPa son incompatibles con un comportamiento elástico normal del acero; sin límite elástico no puede cerrarse físicamente mejor el enunciado.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mi mathvariant="normal">Δ</mi><mi>l</mi><mi>/</mi><msub><mi>l</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">0,12</mtext><mi>/</mi><mn>120</mn><mo>=</mo><mtext mathvariant="normal">0,001</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\Delta l/l_0=\text{0,12}/120=\text{0,001}</annotation></semantics></math> y, por la ley de Hooke, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mi>E</mi><mi>ε</mi><mo>=</mo><mn>250000</mn><mo>⋅</mo><mtext mathvariant="normal">0,001</mtext><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">\sigma=E\varepsilon=250000\cdot\text{0,001}=250</annotation></semantics></math> MPa. La sección es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mi>F</mi><mi>/</mi><mi>σ</mi><mo>=</mo><mn>40000</mn><mi>/</mi><mn>250</mn><mo>=</mo><mn>160</mn></mrow><annotation encoding="application/x-tex">S_0=F/\sigma=40000/250=160</annotation></semantics></math> mm² y el diámetro, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><msqrt><mrow><mn>4</mn><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>π</mi></mrow></msqrt><mo>=</mo><mtext mathvariant="normal">14,27</mtext></mrow><annotation encoding="application/x-tex">d=\sqrt{4S_0/\pi}=\text{14,27}</annotation></semantics></math> mm.</p>
 </div>
 <div id="resultado-pau2024_varilla_e250gpa" class="resultado">
-<p><strong>51.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,041667</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,041667}</annotation></semantics></math>, formalmente <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mtext mathvariant="normal">10,42</mtext></mrow><annotation encoding="application/x-tex">\sigma=\text{10,42}</annotation></semantics></math> GPa; b) formalmente <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">2,211</mtext></mrow><annotation encoding="application/x-tex">d=\text{2,211}</annotation></semantics></math> mm; datos elásticos físicamente incoherentes.</p>
+<p><strong>51.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,001</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,001}</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">\sigma=250</annotation></semantics></math> MPa; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">14,27</mtext></mrow><annotation encoding="application/x-tex">d=\text{14,27}</annotation></semantics></math> mm.</p>
 </div>
 </div>
 </div>
@@ -2307,14 +2319,15 @@ background: #453f93;
 <section id="section-52" class="level2">
 <h2 class="anchored" data-anchor-id="section-52">52.</h2>
 <div class="enunciado">
-<p>Se pretende estudiar el comportamiento de una barra de acero de 80 mm de longitud y 10 mm de diámetro y para ello se somete dicha barra a un ensayo de tracción aplicando una carga de 80000 N que provoca un alargamiento elástico de 5 mm.</p>
+<p>Se pretende estudiar el comportamiento de una barra de acero de 80 mm de longitud y 10 mm de diámetro y para ello se somete dicha barra a un ensayo de tracción aplicando una carga de 20 000 N que provoca un alargamiento elástico de 0,1 mm.</p>
 <ol type="a">
 <li><p>Calcular la deformación unitaria.</p></li>
 <li><p>Calcular el módulo de elasticidad del acero de la barra.</p></li>
 </ol>
+<p><em>Basado en: PAU de Andalucía, 2024, reserva B.</em></p>
 </div>
 <div id="respuesta-pau2024_acero_d10_l80" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 52">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-52-contents" aria-controls="callout-52" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2327,10 +2340,10 @@ background: #453f93;
 <div id="callout-52" class="callout-52-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>5</mn><mi>/</mi><mn>80</mn><mo>=</mo><mtext mathvariant="normal">0,0625</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=5/80=\text{0,0625}</annotation></semantics></math>. Con <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mi>π</mi><msup><mn>10</mn><mn>2</mn></msup><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">S_0=\pi10^2/4</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>80000</mn><mi>/</mi><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">1018,59</mtext></mrow><annotation encoding="application/x-tex">\sigma=80000/S_0=\text{1018,59}</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>σ</mi><mi>/</mi><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">16,297</mtext></mrow><annotation encoding="application/x-tex">E=\sigma/\varepsilon=\text{16,297}</annotation></semantics></math> GPa. El valor es anómalo para acero y la deformación del 6,25 % no parece elástica, pero son los únicos resultados demostrables con los datos de la fuente.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mi mathvariant="normal">Δ</mi><mi>l</mi><mi>/</mi><msub><mi>l</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">0,1</mtext><mi>/</mi><mn>80</mn><mo>=</mo><mtext mathvariant="normal">0,00125</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\Delta l/l_0=\text{0,1}/80=\text{0,00125}</annotation></semantics></math>. Con <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mi>π</mi><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup><mi>/</mi><mn>4</mn><mo>=</mo><mtext mathvariant="normal">78,54</mtext></mrow><annotation encoding="application/x-tex">S_0=\pi\cdot10^2/4=\text{78,54}</annotation></semantics></math> mm², <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>20000</mn><mi>/</mi><mtext mathvariant="normal">78,54</mtext><mo>=</mo><mtext mathvariant="normal">254,65</mtext></mrow><annotation encoding="application/x-tex">\sigma=20000/\text{78,54}=\text{254,65}</annotation></semantics></math> MPa y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>σ</mi><mi>/</mi><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">203,7</mtext></mrow><annotation encoding="application/x-tex">E=\sigma/\varepsilon=\text{203,7}</annotation></semantics></math> GPa.</p>
 </div>
 <div id="resultado-pau2024_acero_d10_l80" class="resultado">
-<p><strong>52.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,0625</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,0625}</annotation></semantics></math>; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">16,297</mtext></mrow><annotation encoding="application/x-tex">E=\text{16,297}</annotation></semantics></math> GPa; datos físicamente anómalos para acero.</p>
+<p><strong>52.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,00125</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,00125}</annotation></semantics></math>; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">203,7</mtext></mrow><annotation encoding="application/x-tex">E=\text{203,7}</annotation></semantics></math> GPa.</p>
 </div>
 </div>
 </div>
@@ -2338,18 +2351,21 @@ background: #453f93;
 </div>
 </section>
 </div>
+</section>
+<section id="section-53" class="level1">
+<h1>2025</h1>
 <!-- item: id=pau2024_diagrama_limite ce=CE2.1 dificultad=media puntos=2.5 -->
 <div id="prob-pau2024_diagrama_limite" class="problema">
-<section id="section-53" class="level2">
-<h2 class="anchored" data-anchor-id="section-53">53.</h2>
+<section id="section-54" class="level2">
+<h2 class="anchored" data-anchor-id="section-54">53.</h2>
 <div class="enunciado">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="figura_diagrama_traccion_problemas_53_56.png" class="img-fluid figure-img" style="width:38.0%"></p>
-<figcaption>Diagrama tensión-deformación; el punto A marca el límite elástico.</figcaption>
+<p><img src="figura_diagrama_traccion_problemas_53_56.png" class="img-fluid figure-img" style="width:38.0%" alt="Diagrama de σ, en MPa, frente a ε. Sube recto desde el origen hasta A, que está a la altura de 150 y a la mitad entre 0 y 0,005. Después se curva y sube más despacio."></p>
+<figcaption>Diagrama tensión-deformación. El punto A marca el límite elástico.</figcaption>
 </figure>
 </div>
-<p>En un ensayo de tracción efectuado a una probeta cilíndrica se ha obtenido el diagrama tensión-deformación que se representa en la figura de la derecha, donde el punto A señala el límite elástico. Determinar:</p>
+<p>En un ensayo de tracción efectuado a una probeta cilíndrica se ha obtenido el diagrama tensión-deformación que se representa en la figura, donde el punto A señala el límite elástico. Determinar:</p>
 <ol type="a">
 <li><p>El módulo de elasticidad.</p></li>
 <li><p>El alargamiento de la probeta si se aplica una carga de 20000 N, sabiendo que su diámetro es 25 mm y su longitud 75 mm.</p></li>
@@ -2357,7 +2373,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-pau2024_diagrama_limite" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 53">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-53-contents" aria-controls="callout-53" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2382,9 +2398,6 @@ background: #453f93;
 </div>
 </section>
 </div>
-</section>
-<section id="section-54" class="level1">
-<h1>2025</h1>
 <!-- item: id=pau2025_laton_d10 ce=CE2.1 dificultad=media puntos=2.5 -->
 <div id="prob-pau2025_laton_d10" class="problema">
 <section id="section-55" class="level2">
@@ -2398,7 +2411,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-pau2025_laton_d10" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 54">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-54-contents" aria-controls="callout-54" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2435,7 +2448,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-pau2025_viga_acero_d12" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 55">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-55-contents" aria-controls="callout-55" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2469,19 +2482,19 @@ background: #453f93;
 <div class="enunciado">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="figura_diagrama_traccion_problemas_53_56.png" class="img-fluid figure-img" style="width:38.0%"></p>
-<figcaption>Diagrama tensión-deformación; el punto A marca el límite elástico.</figcaption>
+<p><img src="figura_diagrama_traccion_problemas_53_56.png" class="img-fluid figure-img" style="width:38.0%" alt="Diagrama de σ, en MPa, frente a ε. Sube recto desde el origen hasta A, que está a la altura de 150 y a la mitad entre 0 y 0,005. Después se curva y sube más despacio."></p>
+<figcaption>Diagrama tensión-deformación. El punto A marca el límite elástico.</figcaption>
 </figure>
 </div>
-<p>En un ensayo de tracción efectuado a una probeta cilíndrica de un aluminio que se usará para la fabricación del cuadro de bicicletas, se ha obtenido el diagrama tensión-deformación representado en la figura de la derecha, donde el punto A señala el límite elástico. Determinar:</p>
+<p>En un ensayo de tracción efectuado a una probeta cilíndrica de un aluminio que se usará para la fabricación del cuadro de bicicletas, se ha obtenido el diagrama tensión-deformación representado en la figura, donde el punto A señala el límite elástico. Determinar:</p>
 <ol type="a">
 <li><p>El módulo de elasticidad.</p></li>
-<li><p>El alargamiento de la probeta si se aplica una carga de 20.000 N, sabiendo que su diámetro es 25 mm y su longitud 75 mm.</p></li>
+<li><p>El alargamiento de la probeta si se aplica una carga de 20 000 N, sabiendo que su diámetro es 25 mm y su longitud 75 mm.</p></li>
 <li><p>La carga máxima que soporta esta probeta sin deformarse permanentemente.</p></li>
 </ol>
 </div>
 <div id="respuesta-tipo2026_diagrama_aluminio" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 56">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-56-contents" aria-controls="callout-56" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2505,7 +2518,6 @@ background: #453f93;
 </div>
 </section>
 </div>
-<hr>
 <!-- item: id=carretilla_barra_cuadrada ce=CE2.1 dificultad=media puntos=2.5 -->
 <div id="prob-carretilla_barra_cuadrada" class="problema">
 <section id="section-59" class="level2">
@@ -2519,7 +2531,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-carretilla_barra_cuadrada" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 57">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-57-contents" aria-controls="callout-57" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2537,6 +2549,47 @@ background: #453f93;
 </div>
 <div id="resultado-carretilla_barra_cuadrada" class="resultado">
 <p><strong>57.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">211,667</mtext></mrow><annotation encoding="application/x-tex">E=\text{211,667}</annotation></semantics></math> GPa; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">0,0003628</mtext></mrow><annotation encoding="application/x-tex">\varepsilon=\text{0,0003628}</annotation></semantics></math>; c) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mtext mathvariant="normal">579,2</mtext></mrow><annotation encoding="application/x-tex">R=\text{579,2}</annotation></semantics></math> MPa.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</section>
+<section id="más-problemas" class="level1">
+<h1>2025 (más problemas)</h1>
+<!-- item: id=traccion_pau_2025_probeta_normalizada ce=CE2.1 dificultad=media puntos=2.5 -->
+<div id="prob-traccion_pau_2025_probeta_normalizada" class="problema">
+<section id="section-60" class="level2">
+<h2 class="anchored" data-anchor-id="section-60">58.</h2>
+<div class="enunciado">
+<p>Al realizar un ensayo de tracción sobre una probeta de acero normalizada (100 mm de longitud y 13,8 mm de diámetro) se obtiene un módulo de Young de 21,5·10⁵ kp/cm² y en la zona elástica tiene un alargamiento de 2·10⁻³ mm en cierto instante. Determinar:</p>
+<ol type="a">
+<li><p>El alargamiento unitario y la longitud total de la probeta en ese instante.</p></li>
+<li><p>La fuerza en newtons que se está aplicando en ese instante.</p></li>
+</ol>
+<p><em>PAU de Andalucía, 2025, suplente 2, examen B, ejercicio 1, opción B.</em></p>
+</div>
+<div id="respuesta-traccion_pau_2025_probeta_normalizada" class="solucion">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-58-contents" aria-controls="callout-58" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Resultado del problema 58
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-58" class="callout-58-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="desarrollo">
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mi mathvariant="normal">Δ</mi><mi>l</mi><mi>/</mi><msub><mi>l</mi><mn>0</mn></msub><mo>=</mo><mn>2</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup><mi>/</mi><mn>100</mn><mo>=</mo><mn>2</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon=\Delta l/l_0=2\cdot10^{-3}/100=2\cdot10^{-5}</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>l</mi><mo>=</mo><mn>100</mn><mo>+</mo><mtext mathvariant="normal">0,002</mtext><mo>=</mo><mtext mathvariant="normal">100,002</mtext></mrow><annotation encoding="application/x-tex">l=100+\text{0,002}=\text{100,002}</annotation></semantics></math> mm.</p>
+<p>El módulo de Young se pasa a megapascales: 1 kp = 9,81 N y 1 cm² = 100 mm², así que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">21,5</mtext><mo>⋅</mo><msup><mn>10</mn><mn>5</mn></msup><mo>⋅</mo><mtext mathvariant="normal">9,81</mtext><mi>/</mi><mn>100</mn><mo>=</mo><mtext mathvariant="normal">210 915</mtext></mrow><annotation encoding="application/x-tex">E=\text{21,5}\cdot10^5\cdot\text{9,81}/100=\text{210 915}</annotation></semantics></math> MPa. La tensión es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mi>E</mi><mi>ε</mi><mo>=</mo><mtext mathvariant="normal">4,218</mtext></mrow><annotation encoding="application/x-tex">\sigma=E\varepsilon=\text{4,218}</annotation></semantics></math> MPa. Con <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mi>π</mi><mo>⋅</mo><msup><mtext mathvariant="normal">13,8</mtext><mn>2</mn></msup><mi>/</mi><mn>4</mn><mo>=</mo><mtext mathvariant="normal">149,57</mtext></mrow><annotation encoding="application/x-tex">S_0=\pi\cdot\text{13,8}^2/4=\text{149,57}</annotation></semantics></math> mm², la fuerza es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>σ</mi><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mtext mathvariant="normal">630,9</mtext></mrow><annotation encoding="application/x-tex">F=\sigma S_0=\text{630,9}</annotation></semantics></math> N.</p>
+</div>
+<div id="resultado-traccion_pau_2025_probeta_normalizada" class="resultado">
+<p><strong>58.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon=2\cdot10^{-5}</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>l</mi><mo>=</mo><mtext mathvariant="normal">100,002</mtext></mrow><annotation encoding="application/x-tex">l=\text{100,002}</annotation></semantics></math> mm; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mtext mathvariant="normal">630,9</mtext></mrow><annotation encoding="application/x-tex">F=\text{630,9}</annotation></semantics></math> N.</p>
 </div>
 </div>
 </div>
@@ -2623,11 +2676,30 @@ background: #453f93;
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2641,8 +2713,70 @@ background: #453f93;
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2656,6 +2790,7 @@ background: #453f93;
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2818,44 +2953,54 @@ background: #453f93;
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2954,7 +3099,10 @@ background: #453f93;
     }
   });
   </script>
-<nav class="page-navigation column-body">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation column-body" aria-label="Página">
   <div class="nav-page nav-page-previous">
       <a href="./estructura_interna.html" class="pagination-link" aria-label="Colección de problemas de estructura interna">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Colección de problemas de estructura interna</span>

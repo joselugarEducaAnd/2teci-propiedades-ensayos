@@ -24,7 +24,7 @@ header h1{font-size:17px;margin:0;color:var(--acc)}
 @media (max-width:860px){#view{height:400px}}
 #view canvas{display:block;width:100%;height:100%}
 .vtools{position:absolute;right:6px;top:6px;display:flex;flex-direction:column;gap:4px}
-.vtools button{width:34px;height:34px;border-radius:6px;border:1px solid #ffffff40;background:#ffffff1f;color:#eef1f6;font:inherit;font-size:16px;cursor:pointer}
+.vtools button{width:34px;height:34px;border-radius:6px;border:1px solid #ffffff80;background:#0d1016cc;color:#eef1f6;font:inherit;font-size:16px;cursor:pointer}
 .legend3d{position:absolute;left:8px;bottom:6px;font-size:11px;color:#c9cfda;background:#00000059;border-radius:6px;padding:3px 7px}
 .fbox{position:absolute;left:8px;top:8px;font-size:12px;color:#dfe4ec;background:#0d1016d9;border:1px solid #ffffff33;border-radius:8px;padding:5px 8px;line-height:1.45}
 .fbox b{color:#ffcf5a}
@@ -159,7 +159,7 @@ const RW={C:{name:'cono de diamante de 120°',F0:10,F1:140,N:100,h:500,tip:'cono
           B:{name:'bola de 1/16″ (1,5875 mm)',F0:10,F1:90,N:130,h:500,tip:'bola',D:1.5875}};
 const H0P=0.008;                                       /* profundidad de la carga previa (referencia) */
 const MATS={
- acero:{name:'Acero recocido',K:30,HB:200,HBr:[80,650],HV:200,HVr:[80,700],R:'B',HR:92,HRr:[40,100],asym:0.015,col:0xd9dde3,metal:1,rough:0.28},
+ acero:{name:'Acero recocido',K:30,HB:200,HBr:[80,300],HV:200,HVr:[80,300],R:'B',HR:92,HRr:[40,100],asym:0.015,col:0xd9dde3,metal:1,rough:0.28},
  templado:{name:'Acero templado',K:30,HB:560,HBr:[300,650],HV:650,HVr:[400,900],R:'C',HR:60,HRr:[20,68],asym:0.01,col:0xbfc6cf,metal:1,rough:0.18},
  cobre:{name:'Cobre',K:10,HB:90,HBr:[30,200],HV:95,HVr:[40,200],R:'B',HR:50,HRr:[20,90],asym:0.02,col:0xd88a5c,metal:1,rough:0.3},
  aluminio:{name:'Aleación de aluminio',K:5,HB:80,HBr:[15,150],HV:85,HVr:[30,180],R:'B',HR:55,HRr:[20,90],asym:0.012,col:0xe6ebf1,metal:1,rough:0.32},
@@ -358,11 +358,12 @@ function calc(st){
   if(test==='B'){const c=cfg.B,M=MATS[c.mat];
     h+=`<div>F = K·D² = ${M.K}·${fmtN(c.D)}² = <b>${fmtN(T.F)} kgf</b></div>`;
     if(!st.done){h+='<div>Al terminar el ensayo, mide d al microscopio.</div>';return h;}
+    if(!meas.touched){h+='<div class="ko">Mide primero la huella: arrastra las líneas o pulsa «Medir».</div>';return h;}
     const d=measured().d;
     if(!(d>0)||d>=c.D){h+='<div class="ko">Coloca las líneas en los bordes de la huella.</div>';return h;}
     const ok=d>=c.D/4-1e-9&&d<=c.D/2+1e-9, hb=HB(T.F,c.D,d);
     h+=`<div>d = ${fmt(d,2)} mm${meas.touched?'':' <span class="ko">(sin medir todavía)</span>'}</div>`;
-    h+=`<div>D/4 ≤ d ≤ D/2: ${fmt(c.D/4,2)} ≤ ${fmt(d,2)} ≤ ${fmt(c.D/2,2)} → ${ok?'<span class="ok">huella válida</span>':'<span class="ko">huella no válida: cambia la bola</span>'}</div>`;
+    h+=`<div>D/4 ≤ d ≤ D/2: ${fmt(c.D/4,2)} ≤ ${fmt(d,2)} ≤ ${fmt(c.D/2,2)} → ${ok?'<span class="ok">huella válida</span>':(d<c.D/4?'<span class="ko">huella demasiado pequeña: haría falta una K mayor o el ensayo Vickers</span>':'<span class="ko">huella demasiado grande: haría falta una K menor</span>')}</div>`;
     h+=`<div class="f">HB = 2F / (π·D·(D − √(D² − d²)))</div>`;
     h+=`<div class="f">= 2·${fmtN(T.F)} / (π·${fmtN(c.D)}·(${fmtN(c.D)} − √(${fmtN(c.D)}² − ${fmt(d,2)}²)))</div>`;
     const val=hb<10?fmt(hb,1):fmt(hb,0);
@@ -372,6 +373,7 @@ function calc(st){
   if(test==='V'){const c=cfg.V;
     h+=`<div>F = <b>${c.F} kgf</b> · pirámide de diamante de 136°</div>`;
     if(!st.done){h+='<div>Al terminar el ensayo, mide las dos diagonales al microscopio.</div>';return h;}
+    if(!meas.touched){h+='<div class="ko">Mide primero la huella: arrastra las líneas o pulsa «Medir».</div>';return h;}
     const m=measured();
     if(!(m.d1>0&&m.d2>0)){h+='<div class="ko">Coloca las líneas en los vértices de la huella.</div>';return h;}
     h+=`<div>d₁ = ${fmt(m.d1,3)} mm · d₂ = ${fmt(m.d2,3)} mm${meas.touched?'':' <span class="ko">(sin medir todavía)</span>'}</div>`;
@@ -554,7 +556,7 @@ function fixPhaseHeight(){const card=$('phase');card.style.minHeight='0px';let h
 let fixW=0,fixRaf=0;new ResizeObserver(()=>{cancelAnimationFrame(fixRaf);fixRaf=requestAnimationFrame(()=>{const w=$('phase').clientWidth;if(Math.abs(w-fixW)>1){fixW=w;fixPhaseHeight();render();}});}).observe($('phase'));
 function drawTimeline(){const tl=$('timeline');tl.innerHTML='';
   for(const g of ST){const d=document.createElement('div');d.className='tl-band';d.style.left=(g.s0/TOTAL*100)+'%';d.style.width=(g.dur/TOTAL*100)+'%';
-    d.style.background=css(PHC[g.id]);d.textContent=g.id==='pre'?'F₀':(g.id==='ret'?'Medida':PHN[g.id].split(' ')[0]);d.title=PHN[g.id];
+    d.style.background=css(PHC[g.id]);d.textContent={apr:'Acerca',pre:'F₀',car:'Carga',man:'Espera',des:'Quita',ret:'Mide'}[g.id];d.title=PHN[g.id];
     d.onclick=()=>{stop();setS(g.s1-0.001);};tl.appendChild(d);}
   const cur=document.createElement('div');cur.className='tl-cursor';cur.id='tlc';tl.appendChild(cur);}
 function render(){

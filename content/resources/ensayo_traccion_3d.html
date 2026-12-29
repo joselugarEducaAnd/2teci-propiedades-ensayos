@@ -24,7 +24,7 @@ header h1{font-size:17px;margin:0;color:var(--acc)}
 @media (max-width:860px){#view{height:420px}}
 #view canvas{display:block;width:100%;height:100%}
 .vtools{position:absolute;right:6px;top:6px;display:flex;flex-direction:column;gap:4px}
-.vtools button{width:34px;height:34px;border-radius:6px;border:1px solid #ffffff40;background:#ffffff1f;color:#eef1f6;font:inherit;font-size:16px;cursor:pointer}
+.vtools button{width:34px;height:34px;border-radius:6px;border:1px solid #ffffff80;background:#0d1016cc;color:#eef1f6;font:inherit;font-size:16px;cursor:pointer}
 .legend3d{position:absolute;left:8px;bottom:6px;font-size:11px;color:#c9cfda;background:#00000059;border-radius:6px;padding:3px 7px}
 .nowebgl{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:20px;color:#dde2ea}
 .lupa{position:absolute;left:8px;top:8px;width:min(250px,calc(100% - 64px));background:#0d1016d9;border:1px solid #ffffff33;border-radius:8px;padding:5px 7px 3px;color:#dfe4ec}
@@ -70,6 +70,7 @@ button:focus-visible,input:focus-visible,.tl-band:focus-visible{outline:3px soli
 .opts label.dis{opacity:.5;cursor:not-allowed}
 button.tl-band{border:0;border-right:2px solid #fff;padding:0;margin:0;font-family:inherit}
 @media (max-width:460px){.chwrap .ch{min-width:430px}}
+.desliza{display:none;font-size:13px;font-weight:bold;color:#453f93;margin:6px 0 2px}@media (max-width:460px){.desliza{display:block}}
 </style>
 </head>
 <body>
@@ -126,6 +127,7 @@ button.tl-band{border:0;border-right:2px solid #fff;padding:0;margin:0;font-fami
     <div class="calc" id="calc" aria-live="off"></div>
     <div class="res" id="res"></div>
     <p class="chtitle">Diagrama σ–ε completo</p>
+    <p class="desliza">Desliza la gráfica ↔</p>
     <div class="chwrap"><svg id="chMain" class="ch" viewBox="0 0 480 306" role="img" aria-labelledby="cmT cmD">
       <title id="cmT">Diagrama tensión-deformación del ensayo</title>
       <desc id="cmD">La curva se dibuja a medida que avanza el ensayo, coloreada por zonas.</desc>
@@ -136,10 +138,11 @@ button.tl-band{border:0;border-right:2px solid #fff;padding:0;margin:0;font-fami
       <label id="lCmp"><input type="checkbox" id="cmp"> Comparar con los otros materiales</label>
     </div>
     <div class="opts">
-      <label><input type="checkbox" id="ct"> Tensión máxima de trabajo σ<sub>t</sub></label>
-      <label>Coeficiente de seguridad C<sub>S</sub> <select id="cs" aria-label="Coeficiente de seguridad"><option value="1.5">1,5</option><option value="2" selected>2</option><option value="2.5">2,5</option><option value="3">3</option><option value="3.5">3,5</option><option value="4">4</option></select></label>
+      <label><input type="checkbox" id="ct"> <span>Tensión máxima de trabajo σ<sub>t</sub></span></label>
+      <label><span>Coeficiente de seguridad C<sub>S</sub></span> <select id="cs" aria-label="Coeficiente de seguridad"><option value="1.5">1,5</option><option value="2" selected>2</option><option value="2.5">2,5</option><option value="3">3</option><option value="3.5">3,5</option><option value="4">4</option></select></label>
     </div>
     <p class="chtitle" id="detTitle">Detalle de la zona elástica (ε de 0 a 0,8 %)</p>
+    <p class="desliza">Desliza la gráfica ↔</p>
     <div class="chwrap"><svg id="chDet" class="ch" viewBox="0 0 480 186" role="img" aria-labelledby="cdT cdD">
       <title id="cdT">Detalle ampliado del comienzo de la curva</title>
       <desc id="cdD">Tramo inicial de la curva con la recta de la ley de Hooke y el límite elástico.</desc>
@@ -400,8 +403,8 @@ function drawDet(){
   for(const s of C.stages){if(!s.rot&&s.e0<DETF.eb&&s.e1>DETF.ea){const pts=stagePts(mat,s,s.e1,200).filter(p=>p[0]>=DETF.ea-0.0005&&p[0]<=DETF.eb+0.0005);if(pts.length>1)el('path',{d:toD(pts,Xd,Yd),fill:'none',stroke:'#c4c9d4','stroke-width':3},gc);}}
   if(!des.on){
     /* recta de Hooke prolongada */
-    el('path',{d:`M${Xd(0)},${Yd(0)} L${Xd(480/M.E)},${Yd(480)}`,stroke:'#3b8753','stroke-width':1.2,'stroke-dasharray':'3 4',fill:'none'},gc);
-    el('text',{x:Xd(480/M.E)+4,y:Yd(470),'font-size':10,fill:'#2f6d42'},gc).textContent='σ = E·ε';
+    el('path',{d:`M${Xd(0)},${Yd(0)} L${Xd((mat==='al'?430:480)/M.E)},${Yd(mat==='al'?430:480)}`,stroke:'#3b8753','stroke-width':1.2,'stroke-dasharray':'3 4',fill:'none'},gc);
+    el('text',{x:Xd((mat==='al'?360:480)/M.E)+4,y:Yd(mat==='al'?385:470),'text-anchor':mat==='al'?'end':'start','font-size':10,fill:'#2f6d42'},gc).textContent='σ = E·ε';
     pointLbl(g,Xd(0),Yd(0),'O',-16,5);
     if(mat==='acero'){pointLbl(gc,Xd(M.eP),Yd(M.sP),'P',6,10);pointLbl(gc,Xd(M.eE),Yd(M.sE),'E',-4,-8);
       guide(gc,DETF.X0,Xd(M.eE),Yd(M.sE),'σ<tspan font-size="8" dy="3">E</tspan><tspan dy="-3"> = ReH</tspan>',DETF.X0+4,-4);
@@ -670,7 +673,10 @@ function render(){
   bd.textContent=des.on?(des.target===1?'Recargar':'Descargar'):'Descargar';
   if(three)update3D(st);
 }
-function setS(v){S=Math.max(0,Math.min(C.total,v));render();}
+/* en el móvil, la gráfica se desliza sola hasta el punto del ensayo */
+function sigue(caja,svg,x){if(!(caja&&svg)||caja.scrollWidth<=caja.clientWidth+2)return;const k=svg.getBoundingClientRect().width/svg.viewBox.baseVal.width;caja.scrollLeft=x*k-caja.clientWidth*0.6;}
+function sigueYa(){const v0=$('chMain');sigue(v0.parentNode,v0,+dynM.dot.getAttribute('cx'));}
+function setS(v){S=Math.max(0,Math.min(C.total,v));render();sigueYa();}
 function setPlayUI(on){$('bPlay').textContent=on?'⏸ Pausa':'▶ Reproducir';$('bPlay').setAttribute('aria-label',on?'Pausa':'Reproducir');}
 function stopAll(){playing=false;des.run=false;setPlayUI(false);}
 function exitDes(){if(!des.on)return;des={on:false,u:0,target:0,base:null,run:false};drawDet();lastZone='';}
@@ -720,7 +726,7 @@ function loop(now){
   if(des.on&&des.run){const r=0.5*speed*dt;des.u+=des.u<des.target?Math.min(r,des.target-des.u):-Math.min(r,des.u-des.target);
     if(Math.abs(des.u-des.target)<1e-9){des.run=false;setPlayUI(false);if(des.target===0){exitDes();}}
     render();}
-  else if(playing){S+=speed*dt;if(S>=C.total){S=C.total;playing=false;setPlayUI(false);}render();}
+  else if(playing){S+=speed*dt;if(S>=C.total){S=C.total;playing=false;setPlayUI(false);}render();sigueYa();}
   else if(three){update3D(window.__traccion.cur||stateAt(mat,C,S));}
   requestAnimationFrame(loop);
 }

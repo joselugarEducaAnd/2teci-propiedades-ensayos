@@ -573,3 +573,12 @@ main.content figure.quarto-float-img img {
 .callout.solucion {
     margin-top: 1rem;
 }
+
+/* En el móvil, la tabla ancha se desliza y las figuras no se encogen */
+.tabla-ancha { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tabla-ancha table { min-width: 620px; }
+@media (max-width: 600px) {
+  .problema .quarto-figure img, .problema figure img, .problema img.img-fluid { width: 100% !important; min-width: 260px; max-width: 360px; height: auto; }
+}
+@media (max-width: 700px) { .tabla-ancha::before { content: "Desliza la tabla ↔"; position: sticky; left: 0; display: inline-block; font-size: .9rem; font-weight: 700; color: #453f93; } }
+@media (max-width: 600px) { .problema table th, .problema table td { padding-left: .3rem; padding-right: .3rem; } }

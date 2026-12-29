@@ -59,15 +59,15 @@
 <style>.exe-content{--chrome:#22425c;--chrome-osc:#163049;--chrome-tinte:#eaeef2;--chrome-linea:#cdd6de;}</style>
 <p>El ensayo de dureza es un elemento clave en múltiples procedimientos de control de calidad y en trabajos de I+D. El ensayo de dureza se define así:</p>
 <div class="marco marco-teoria"><p>Un <strong>ensayo de dureza</strong> es una evaluación que permite determinar la resistencia de un material a la deformación permanente mediante la penetración de otro material más duro.</p></div>
-<p>Por lo general, un ensayo de dureza consiste en presionar un objeto (<strong>penetrador</strong>) con unas medidas y una carga concretos sobre la superficie del material a evaluar. La dureza se determina al medir la <strong>profundidad</strong> de penetración del penetrador o bien midiendo el <strong>tamaño de la impresión</strong> dejada por el penetrador. Existen múltiples tipos de ensayos de dureza:</p>
+<p>Por lo general, un ensayo de dureza consiste en presionar un objeto (<strong>penetrador</strong>) con unas medidas y una carga concretos sobre la superficie del material a evaluar. La dureza se determina al medir la <strong>profundidad</strong> de penetración del penetrador o bien midiendo el <strong>tamaño de la impresión</strong> dejada por el penetrador.</p>
+<p>Hay muchos ensayos de dureza. Aquí vas a estudiar tres:</p>
 <ul>
-<li>Los ensayos de dureza que miden la <strong>profundidad de penetración</strong> de dicho objeto son: <strong>Rockwell</strong>, ensayo de penetración instrumentado, y dureza de penetración de bola.</li>
-<li>Los ensayos de dureza que miden el <strong>tamaño de la impresión</strong> dejada por el penetrador son: <strong>Vickers</strong>, Knoop y <strong>Brinell.</strong></li>
+<li>El <strong>Brinell</strong> y el <strong>Vickers</strong> miden el tamaño de la huella.</li>
+<li>El <strong>Rockwell</strong> mide su profundidad.</li>
 </ul>
-<p>Los tres que están destacados en el texto son los que vamos a estudiar con detalle y cuyo análisis vemos a continuación:</p>
 <div class="exe-fx exe-tabs">
 <h2>Ensayo Brinell</h2>
-<figure class="exe-figure exe-image float-right license-CC-BY-SA" style="width: 250px;"><img src="../content/resources/Ensayo_Brinell.jpg" alt="Esquema del ensayo Brinell" title="Esquema del ensayo Brinell" width="250" height="331" />
+<figure class="exe-figure exe-image float-right license-CC-BY-SA" style="width: 250px;"><img src="../content/resources/Ensayo_Brinell.jpg" alt="Una fuerza F empuja una bola de diámetro D contra la pieza. La bola se hunde una profundidad f. Vista desde arriba, la huella es un círculo de diámetro d, menor que D." width="250" height="331" />
 <figcaption class="figcaption"><span class="author">Elaboración propia</span>. <span class="title"><em>Esquema del ensayo Brinell</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/?lang=es" rel="license nofollow noopener" target="_blank" title="Creative Commons BY-SA">CC BY-SA</a><span class="sep">)</span></span></figcaption>
 </figure>
 <p>Se mide la dureza del material presionando sobre este una <strong>bola</strong> de un material muy duro (<strong>acero templado</strong> para materiales más blandos o <strong>carburo de tungsteno </strong>para materiales más duros) con una fuerza determinada y midiendo el tamaño de la huella que deja sobre el material.</p>
@@ -81,6 +81,10 @@
 <p class="formula-bloque">\[S=\pi D f= \frac{\pi D\left (D-\sqrt{D^{2}-d^{2}} \right )}{2}\]</p>
 <p>Por lo tanto, la expresión de la dureza Brinell quedaría, finalmente:</p>
 <div class="marco-formula"><p class="formula-bloque">\[HB=\frac{F}{S}= \frac{2F}{\pi D\left (D-\sqrt{D^{2}-d^{2}} \right )}\]</p></div>
+<figure class="figure" style="display:block;text-align:center;margin:1em auto;clear:both">
+<p><a href="../content/resources/huella_brinell.jpg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Chapa metálica con una huella redonda y hundida, de pocos milímetros, al lado de una regla." src="../content/resources/huella_brinell.jpg" style="width:100%;max-width:480px"/></a></p>
+<figcaption>Huella de un ensayo Brinell junto a una regla con marcas de 1 mm. La dureza de esta chapa es 96,5 HB 10/1000/10: con esos datos, la huella mide unos 3,6 mm. Foto: IGW, <a href="https://commons.wikimedia.org/wiki/File:Brinell_dent.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener">CC BY-SA 3.0</a> (recortada). <a href="../content/resources/huella_brinell.jpg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
 <p>Si te dan la dureza y te piden el diámetro de la huella, recorre el camino al revés: la superficie es <em>S</em> = <em>F</em>/HB, la profundidad, <em>f</em> = <em>S</em>/(π·<em>D</em>), y, despejando <em>d</em> de la fórmula de la profundidad:</p>
 <p class="formula-bloque">\[d=\sqrt{D^{2}-(D-2f)^{2}}\]</p>
 <p>Aquí puedes ver un vídeo de un ensayo Brinell real. Está en inglés, pero se pueden activar los subtítulos automáticos y traducir al español:</p>
@@ -115,10 +119,11 @@
 <p>Donde K es una constante (la <strong>constante de ensayo</strong>), expresada en kgf/mm<sup>2</sup>, que depende del material a ensayar y es mayor cuanto más duro sea el material. Por ejemplo, para las maderas K = 1, para el cobre y sus aleaciones K = 10, para las aleaciones de aluminio K = 5 y para los aceros K = 30. Los diámetros de las bolas están normalizados. Una vez seleccionado el diámetro de la bola, la fuerza a aplicar se calcula con la expresión anterior.</p>
 <p>Para que el resultado del ensayo sea válido, también debe cumplirse que la huella dejada no sea ni demasiado pequeña ni demasiado grande. En concreto, el diámetro de la huella debe tener un tamaño intermedio entre una cuarta parte del diámetro de la bola y la mitad del diámetro de la bola. Es decir, debe cumplirse:</p>
 <div class="marco-formula"><p class="formula-bloque">\[\frac{D}{4}\le d\le \frac{D}{2}\]</p></div>
+<p>Si no se cumple, no basta con cambiar de bola: con la misma K, la huella crece o encoge en la misma proporción que la bola. Hay que cambiar K.</p>
 <p>La dureza Brinell <strong>se expresa también de una forma normalizada,</strong> indicando varios valores que deben llevar un orden determinado para que queden identificados. En concreto, hay que indicar, por este orden:</p>
 <ol>
 <li>El <strong>valor de la dureza,</strong> expresado en kgf/mm<sup>2</sup>, y redondeado a entero (salvo si es menor de 10, que puede llevar un decimal)</li>
-<li>Las letras <strong>"HB"</strong>, para indicar que se ha utilizado el ensayo Brinell. Es posible que os encontréis durezas expresadas con "<strong>HBS</strong>" (indica que se ha utilizado una bola de <strong>acero</strong>) o con "<strong>HBW</strong>" (bola de <strong>carburo de tungsteno</strong>).</li>
+<li>Las letras <strong>"HB"</strong>, para indicar que se ha utilizado el ensayo Brinell. Puedes encontrarte durezas expresadas con "<strong>HBS</strong>" (indica que se ha utilizado una bola de <strong>acero</strong>) o con "<strong>HBW</strong>" (bola de <strong>carburo de tungsteno</strong>).</li>
 <li>El <strong>diámetro</strong> de la bola utilizada, en mm.</li>
 <li>El valor de la <strong>fuerza aplicada</strong>, en kgf.</li>
 <li>El <strong>tiempo</strong> durante el que se ha aplicado la fuerza, en segundos, solo si ha sido superior a 15 s.</li>
@@ -130,7 +135,7 @@
 <h2>Ensayo Vickers</h2>
 <p>Al igual que el ensayo Brinell, se busca crear una indentación (una huella) en el material a ensayar apretando un penetrador sobre la superficie del mismo con una fuerza controlada. La dureza se calcula exactamente igual, dividiendo la fuerza, expresada en kgf, entre la superficie de la huella, expresada en mm<sup>2</sup>:</p>
 <p class="formula-bloque">\[HV=\frac{F}{S}\]</p>
-<figure class="exe-figure exe-image float-right license-CC-BY-SA" style="width: 300px;"><img src="../content/resources/Esquema_vickers.png" alt="Esquema de un ensayo Vickers" title="Esquema de un ensayo Vickers" width="300" height="346" />
+<figure class="exe-figure exe-image float-right license-CC-BY-SA" style="width: 300px;"><img src="../content/resources/Esquema_vickers.png" alt="Una fuerza F empuja una pirámide de diamante contra la pieza. Cada cara de la pirámide forma 22° con la superficie. Vista desde arriba, la huella es un cuadrado con sus dos diagonales, d₁ y d₂." width="300" height="346" />
 <figcaption class="figcaption"><a href="https://en.wikipedia.org/wiki/User:User_A1" target="_blank" class="author" rel="noopener">User A1</a>. <a href="https://upload.wikimedia.org/wikipedia/commons/4/4e/Vickers-path-2.svg" target="_blank" class="title" rel="noopener"><em>Esquema de un ensayo Vickers</em></a> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/?lang=es" rel="license nofollow noopener" target="_blank" title="Creative Commons BY-SA">CC BY-SA</a><span class="sep">)</span></span></figcaption>
 </figure>
 <p>La diferencia fundamental es que, en el caso del ensayo Vickers, el penetrador no es una bola sino <strong>una pieza piramidal de diamante con base cuadrada y un ángulo de 136°</strong>. Por lo tanto, la huella tiene forma de pirámide y su superficie es la suma de cuatro triángulos.</p>
@@ -140,7 +145,7 @@
 <p>Por lo tanto, sustituyendo en la expresión de la dureza Vickers, obtenemos la fórmula final del cálculo de la dureza Vickers:</p>
 <div class="marco-formula"><p class="formula-bloque">\[HV=\frac{2F \sin 68^{\circ}}{d^{2}}\simeq \frac{\text{1,8544}\,F}{d^{2}}\]</p></div>
 <p>donde la fuerza <em><strong>F</strong></em> va en kgf y la diagonal <em><strong>d</strong></em> en mm.</p>
-<p>El ensayo Vickers puede realizarse con la misma máquina que se utiliza para el ensayo Brinell. Tan solo hay que cambiar el penetrador. De hecho, os dejo un vídeo de un ensayo Vickers realizado con la misma máquina que aparece en el vídeo del ensayo Brinell:</p>
+<p>El ensayo Vickers puede realizarse con la misma máquina que se utiliza para el ensayo Brinell. Tan solo hay que cambiar el penetrador. De hecho, aquí tienes un vídeo de un ensayo Vickers realizado con la misma máquina que aparece en el vídeo del ensayo Brinell:</p>
 <figure class="exe-figure exe-media position-center license-standard-youtube" style="width: 560px;"><iframe title="Vídeo: ensayo de dureza Vickers (MaterialsScience2000)" width="560" height="314" src="https://www.youtube.com/embed/7Z90OZ7C2jI" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 <figcaption class="figcaption"><span class="license"><span class="tit">Licencia: </span><a href="https://www.youtube.com/static?template=terms" rel="license nofollow noopener" target="_blank">Licencia estándar de YouTube</a></span></figcaption>
 </figure>
@@ -167,7 +172,7 @@
 <p>El ensayo Vickers se está convirtiendo en el método preferido para medir durezas en todo tipo de materiales.</p>
 <h3>Normalización del ensayo Vickers</h3>
 <p>El ensayo Vickers, como todos los demás ensayos, está normalizado, empezando por la forma del penetrador (pirámide de 136°) y su material (diamante).</p>
-<p>Además, <strong>las fuerzas a aplicar también están normalizadas,</strong> empezando en 1 gf para microdurezas y siguiendo, para macrodurezas, la serie 1, 2, 3, 5, 10, 20, 30, 50, 100 y 120 kgf.</p>
+<p>Además, <strong>las fuerzas a aplicar también están normalizadas,</strong> empezando en 1 gf para microdurezas y siguiendo, para macrodurezas, la serie 1, 2, 3, 5, 10, 20, 30, 50, 100 y 120 kgf. En los problemas puedes encontrar otras cargas, incluso mayores. El cálculo es el mismo.</p>
 <p>La <strong>expresión normalizada de la dureza Vickers</strong> es más simple que la de la dureza Brinell, debido al uso de un único penetrador. Hay que indicar:</p>
 <ol>
 <li>El valor de la dureza, en kgf/mm<sup>2</sup>, redondeado a entero.</li>
@@ -188,16 +193,17 @@
 <p>El penetrador puede ser una bola o una pieza cónica y aquí no se mide el tamaño de la huella dejada, sino la <strong>profundidad</strong>. Para eliminar los efectos de la rugosidad de la superficie de la probeta (por ejemplo, surcos en la probeta), así como el error de medición producido por el juego al realizar la medición de la profundidad de indentación, <strong>la carga total del ensayo se aplica en dos fases.</strong></p>
 <p>La secuencia completa del ensayo es la siguiente:</p>
 <ol>
-<li>Se aplica una <strong>carga de ensayo previa F<sub>0</sub></strong> sobre el penetrador hasta alcanzar la <strong>profundidad de indentación h<sub>0</sub>.</strong> Este valor h<sub>0</sub> será la referencia (base) para la posterior medición de la <strong>profundidad de indentación remanente (e).</strong></li>
-<li>Se aplica la fuerza de ensayo adicional F<sub>1</sub> durante un tiempo de aplicación definido en la norma (varios segundos) y el indentador penetra en la probeta hasta una <strong>profundidad de indentación máxima h<sub>1</sub></strong>. La <strong>fuerza de ensayo total</strong> es la <strong>suma</strong> de la precarga de ensayo y la carga adicional.</li>
-<li>Tras finalizar el tiempo de aplicación, se vuelve a retirar la fuerza de ensayo adicional y el indentador retrocede pero permanece en un nivel de profundidad mayor debido a que se ha producido una <strong>indentación remanente o diferencia de profundidad</strong> (respecto de la indentación inicial h<sub>0</sub>) que denotamos por la letra<strong> "e"</strong>. </li>
+<li>Se apoya el penetrador con una fuerza pequeña, <strong>F<sub>0</sub></strong>. La profundidad a la que llega, <strong>h<sub>0</sub></strong>, es el punto de partida.</li>
+<li>Se añade una fuerza mayor, <strong>F<sub>1</sub></strong>, durante unos segundos: el penetrador baja hasta <strong>h<sub>1</sub></strong>.</li>
+<li>Se quita F<sub>1</sub>. El penetrador sube un poco, pero no vuelve a h<sub>0</sub>, porque ha dejado una marca. Lo que queda hundido es <strong>e</strong>.</li>
 </ol>
-<figure class="exe-figure exe-image position-center license-CC-BY-SA" style="width: 600px;"><img src="../content/resources/esquema_rockwell.jpg" alt="Esquema del ensayo Rockwell" title="Esquema del ensayo Rockwell" width="600" height="378" />
+<figure class="exe-figure exe-image position-center license-CC-BY-SA" style="width: 600px;"><img src="../content/resources/esquema_rockwell.jpg" alt="Tres pasos. Con F₀, la bola se hunde hasta h₀. Con F₀ + F₁, baja hasta h₁. Al volver a F₀, sube un poco y se queda a una distancia e por debajo de h₀." width="600" height="378" />
 <figcaption class="figcaption"><span class="author">Elaboración propia</span>. <span class="title"><em>Esquema del ensayo Rockwell</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/?lang=es" rel="license nofollow noopener" target="_blank" title="Creative Commons BY-SA">CC BY-SA</a><span class="sep">)</span></span></figcaption>
 </figure>
-<p>Una vez obtenida la indentación remanente "e", en mm, se puede calcular la dureza Rockwell con la siguiente fórmula:</p>
+<p>Con e, en mm, se puede calcular la dureza Rockwell con la siguiente fórmula:</p>
 <div class="marco-formula"><p class="formula-bloque">\[HR=N-h\cdot e\]</p></div>
 <p>donde <em><strong>N</strong></em> puede valer 100 o 130 y h puede valer 500 o 1000, dependiendo de la <strong>escala Rockwell</strong> utilizada.</p>
+<p>Ojo: esta h no es una profundidad. Es un número fijo de la escala, 500 o 1000. La única profundidad de la fórmula es <em>e</em>.</p>
 <p>En este vídeo puedes ver la realización real del ensayo Rockwell:</p>
 <figure class="exe-figure exe-media position-center license-standard-youtube" style="width: 560px;"><iframe title="Vídeo: ensayo de dureza Rockwell (MaterialsScience2000)" width="560" height="314" src="https://www.youtube.com/embed/G2JGNlIvNC4" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 <figcaption class="figcaption"><span class="license"><span class="tit">Licencia: </span><a href="https://www.youtube.com/static?template=terms" rel="license nofollow noopener" target="_blank">Licencia estándar de YouTube</a></span></figcaption>
@@ -252,8 +258,8 @@
 <div id="idevice-mr8adz4b-om9hme2al" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mr8adz4b-om9hme2al&quot;}">
 <div class="bloque bloque-actividad">
 <p class="bloque-titulo">Ejercicios de ensayos de dureza</p>
-<p>La colección completa (47 problemas, con el resultado de cada uno para que puedas
-autocorregirte) está en el <a href="colecciones-de-problemas.html">anexo de colecciones de problemas</a>.</p>
+<p>La colección completa (50 problemas, con el resultado de cada uno para que puedas
+autocorregirte) está en la página <a href="colecciones-de-problemas.html">«Colecciones de problemas»</a>. No tienes que hacerlos todos: en clase te digo cuáles.</p>
 <p>Acceso directo:
 <a href="../content/resources/colecciones/dureza.html" target="_blank" rel="noopener">abrir la
 colección en el navegador</a> &nbsp;·&nbsp;

@@ -64,10 +64,7 @@ del material sin pesarlo.</p>
 
 <div class="bloque bloque-nota">
 <p class="bloque-titulo">Para qué sirve este apartado</p>
-<p>Es la base del bloque de ensayos: un material dúctil y uno frágil se diferencian, en el
-fondo, en cómo se mueven los planos de átomos de su red. Y en la prueba de acceso a la
-universidad la estructura interna se usa para contextualizar, pero el cálculo de la celda
-—número de átomos, constante reticular y densidad— sí aparece como problema numérico.</p>
+<p>Es la base de los ensayos: un material dúctil y uno frágil se diferencian, en el fondo, en cómo se mueven los planos de átomos de su red. Aquí vas a calcular tres cosas de una celda: cuántos átomos tiene, cuánto mide su arista y qué densidad sale.</p>
 </div>
 
 <h3>Sólidos amorfos y sólidos cristalinos</h3>
@@ -76,6 +73,10 @@ universidad la estructura interna se usa para contextualizar, pero el cálculo d
 vidrio es el ejemplo típico. En los <strong>sólidos cristalinos</strong>, en cambio, los átomos
 se disponen de manera regular y ordenada formando <strong>redes cristalinas</strong>. Los metales
 son cristalinos.</p>
+<figure class="figure" style="display:block;text-align:center;margin:1em auto;clear:both">
+<p><a href="../content/resources/granos_cinc.jpg" target="_blank" rel="noopener" title="Ampliar la imagen"><img alt="Superficie metálica gris formada por manchas de bordes rectos y tonos distintos, encajadas unas con otras." src="../content/resources/granos_cinc.jpg" style="width:100%;max-width:520px"/></a></p>
+<figcaption>Barandilla de acero galvanizado; la foto abarca unos 6 × 4 cm. Cada mancha es un cristal de cinc, un grano. Dentro de cada una, los átomos están ordenados en la misma dirección. Foto: TMg, <a href="https://commons.wikimedia.org/wiki/File:Feuerverzinkte_Oberfl%C3%A4che.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, dominio público. <a href="../content/resources/granos_cinc.jpg" target="_blank" rel="noopener" title="Ampliar la imagen">Ampliar</a></figcaption>
+</figure>
 
 <figure class="exe-figure exe-image position-center">
 <img src="../content/resources/Solido_cristalino_y_amorfo.png"
@@ -108,12 +109,12 @@ estas tres</strong>. Cámbialas con las pestañas.</p>
 <p>Del inglés <em>Body-Centered Cubic</em>. La celda es un cubo con un átomo en cada vértice más
 otro en el centro del cubo. Cristalizan en BCC el <strong>Li, Na, K, Cr, Fe(α), Ba, V y W</strong>.</p>
 <iframe src="../content/resources/modelos-cristalinos/celda_BCC.html"
-        title="Modelo tridimensional interactivo de una celda unidad cúbica centrada en el cuerpo"
+        title="Modelo tridimensional interactivo de una celda unitaria cúbica centrada en el cuerpo"
         width="100%" height="620" loading="lazy"
         style="display:block; width:100%; max-width:1120px; margin:1rem auto;
                border:0; border-radius:14px; background:#ffffff;">
 </iframe>
-<p>Los átomos de los vértices pertenecen a varias celdas a la vez: de cada uno sólo entra en
+<p>Los átomos de los vértices pertenecen a varias celdas a la vez: de cada uno solo entra en
 esta celda 1/8. Súmalo al átomo central, que sí está entero, y salen los <strong>2 átomos por
 celda</strong>. Gira el modelo en la vista «solo interior» para verlo.</p>
 
@@ -122,7 +123,7 @@ celda</strong>. Gira el modelo en la vista «solo interior» para verlo.</p>
 otros seis, uno en el centro de cada cara. Cristalizan en FCC el <strong>Al, Cu, Au, Ir, Pb, Ni,
 Pt y Ag</strong>.</p>
 <iframe src="../content/resources/modelos-cristalinos/celda_FCC.html"
-        title="Modelo tridimensional interactivo de una celda unidad cúbica centrada en las caras"
+        title="Modelo tridimensional interactivo de una celda unitaria cúbica centrada en las caras"
         width="100%" height="620" loading="lazy"
         style="display:block; width:100%; max-width:1120px; margin:1rem auto;
                border:0; border-radius:14px; background:#ffffff;">
@@ -136,13 +137,13 @@ con la HCP.</p>
 átomo en cada vértice, uno en el centro de cada cara hexagonal y otros tres en el interior.
 Cristalizan en HCP el <strong>Be, Cd, Mg, Ti, Zn y Zr</strong>.</p>
 <iframe src="../content/resources/modelos-cristalinos/celda_HCP.html"
-        title="Modelo tridimensional interactivo de una celda unidad hexagonal compacta"
+        title="Modelo tridimensional interactivo de una celda unitaria hexagonal compacta"
         width="100%" height="620" loading="lazy"
         style="display:block; width:100%; max-width:1120px; margin:1rem auto;
                border:0; border-radius:14px; background:#ffffff;">
 </iframe>
 <p>Los tres átomos del interior del prisma no caben enteros, pero lo que les falta entra desde
-las celdas de alrededor, así que a efectos de contar materia se computan completos:
+las celdas de alrededor, así que se cuentan como átomos enteros:
 2·½ + 12·⅙ + 3 dan <strong>6 átomos por celda</strong>.</p>
 </div>
 
@@ -183,9 +184,9 @@ un cubo aporta 1/8; el centro de una cara, 1/2; uno interior, 1</td></tr>
 <tr><td><strong>a</strong></td><td>Constante reticular o parámetro de red</td>
 <td>Arista de la celda, en función del radio atómico. Depende de la red (ver pestañas)</td></tr>
 <tr><td><strong>i</strong></td><td>Índice de coordinación</td>
-<td>Número de átomos tangentes a otro. Si varía según la posición, se toma el mayor</td></tr>
+<td>Número de átomos que tocan a uno dado. Es igual para todos los átomos de la red, contando también los vecinos de las celdas de al lado</td></tr>
 <tr><td><strong>FE</strong></td><td>Factor de empaquetamiento</td>
-<td>\(FE=V_{a}/V\). No depende del tamaño de los átomos, sólo de la geometría</td></tr>
+<td>\(FE=V_{a}/V\). Es la parte de la celda que ocupan los átomos; lo demás es hueco. Un 0,74 quiere decir que está ocupado el 74 %. Cuanto mayor es, más compacta es la red. No depende del tamaño de los átomos, solo de la geometría</td></tr>
 </tbody>
 </table>
 
@@ -196,7 +197,7 @@ empaquetamiento dependen de la geometría de cada una:</p>
 <h2>BCC</h2>
 <p>El átomo central está entero dentro de la celda y cada uno de los 8 vértices aporta 1/8:</p>
 \[n=1+8\cdot\frac{1}{8}=1+1=2\]
-<p>El índice de coordinación es <strong>i = 8</strong>, el del átomo central. Las esferas son
+<p>El índice de coordinación es <strong>i = 8</strong>. Se ve bien en el átomo central, que toca a los 8 de los vértices. Las esferas son
 tangentes a lo largo de la <strong>diagonal del cubo</strong>, que mide 4<em>R</em>:</p>
 <figure class="exe-figure exe-image position-center">
 <img src="../content/resources/constante_reticular_bcc.png" alt="Celda cúbica centrada en el cuerpo. Tres átomos alineados a lo largo de la diagonal del cubo se tocan entre sí. Cada átomo se dibuja sólido en la parte que pertenece a esta celda y transparente en la que comparte con las celdas vecinas, y se marcan sobre él los cortes con las caras del cubo. La diagonal mide cuatro radios atómicos y equivale a la arista por raíz de tres." width="430" />
@@ -211,8 +212,7 @@ empaquetamiento resulta:</p>
 <h2>FCC</h2>
 <p>Los 6 átomos de las caras aportan media esfera y los 8 vértices, 1/8 cada uno:</p>
 \[n=6\cdot \frac{1}{2}+8\cdot\frac{1}{8}=3+1=4\]
-<p>El índice de coordinación es <strong>i = 12</strong>, el de los átomos de los centros de las
-caras. Aquí la tangencia se produce a lo largo de la <strong>diagonal de cada cara</strong>:</p>
+<p>El índice de coordinación es <strong>i = 12</strong>. Un átomo del centro de una cara toca a los 4 vértices de su cara y a 8 centros de caras vecinas: 4 en esta celda y 4 en la de al lado. Aquí la tangencia se produce a lo largo de la <strong>diagonal de cada cara</strong>:</p>
 <figure class="exe-figure exe-image position-center">
 <img src="../content/resources/constante_reticular_FCC.png" alt="Celda cúbica centrada en las caras. Tres átomos alineados a lo largo de la diagonal de una cara se tocan entre sí. Cada átomo se dibuja sólido en la parte que pertenece a esta celda y transparente en la que comparte con las celdas vecinas, y se marcan sobre él los cortes con las caras del cubo. La diagonal de la cara mide cuatro radios atómicos y equivale a la arista por raíz de dos." width="390" />
 <figcaption class="figcaption"><span class="author">Elaboración propia</span>. <span class="title"><em>Constante reticular de la celda FCC: los átomos se tocan a lo largo de la diagonal de la cara</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/?lang=es" rel="license nofollow noopener" target="_blank" title="Creative Commons BY-SA">CC BY-SA</a><span class="sep">)</span></span></figcaption>
@@ -272,7 +272,7 @@ kg/mol y el volumen de la celda en m³.</p>
 <div class="bloque bloque-actividad">
 <p class="bloque-titulo">Ejercicios de estructura interna</p>
 <p>La colección completa (6 problemas, con el resultado de cada uno para que puedas
-autocorregirte) está en el <a href="colecciones-de-problemas.html">anexo de colecciones de problemas</a>.</p>
+autocorregirte) está en la página <a href="colecciones-de-problemas.html">«Colecciones de problemas»</a>. No tienes que hacerlos todos: en clase te digo cuáles.</p>
 <p>Acceso directo:
 <a href="../content/resources/colecciones/estructura_interna.html" target="_blank" rel="noopener">abrir la
 colección en el navegador</a> &nbsp;·&nbsp;

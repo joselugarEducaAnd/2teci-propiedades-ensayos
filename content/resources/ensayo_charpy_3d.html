@@ -24,7 +24,7 @@ header h1{font-size:17px;margin:0;color:var(--acc)}
 @media (max-width:860px){#view{height:400px}}
 #view canvas{display:block;width:100%;height:100%}
 .vtools{position:absolute;right:6px;top:6px;display:flex;flex-direction:column;gap:4px}
-.vtools button{width:34px;height:34px;border-radius:6px;border:1px solid #ffffff40;background:#ffffff1f;color:#eef1f6;font:inherit;font-size:16px;cursor:pointer}
+.vtools button{width:34px;height:34px;border-radius:6px;border:1px solid #ffffff80;background:#0d1016cc;color:#eef1f6;font:inherit;font-size:16px;cursor:pointer}
 .legend3d{position:absolute;left:8px;bottom:6px;font-size:11px;color:#c9cfda;background:#00000059;border-radius:6px;padding:3px 7px}
 .fbox{position:absolute;left:8px;top:8px;font-size:12px;color:#dfe4ec;background:#0d1016d9;border:1px solid #ffffff33;border-radius:8px;padding:5px 8px;line-height:1.45}
 .fbox b{color:#ffcf5a}
@@ -71,7 +71,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,.tl-band:focus-vis
 .tabs button[aria-selected="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
 .tabp{display:none}.tabp.on{display:block}
 .tabp svg{width:100%;height:auto;display:block}
-@media (max-width:460px){.tabp{overflow-x:auto}.tabp svg{min-width:430px}}
+.desl{overflow-x:auto;-webkit-overflow-scrolling:touch}@media (max-width:460px){.tabp svg{min-width:430px}}
 .vsel{position:absolute;right:8px;bottom:6px;display:flex;gap:4px}
 .vsel button{font:inherit;font-size:11px;border:1px solid #ffffff40;background:#00000059;color:#e6eaf1;border-radius:6px;padding:3px 8px;cursor:pointer}
 .res{font-size:13px;line-height:1.5;background:#f2f4f8;border-radius:6px;padding:6px 8px;margin-bottom:4px;min-height:4.6em}
@@ -83,6 +83,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,.tl-band:focus-vis
 .dedrow button{font:inherit;font-size:12px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 9px;cursor:pointer}
 .dedrow label{font-size:12px;color:var(--sub);display:flex;align-items:center;gap:6px}
 .dedTxt{font-size:13px;line-height:1.5;background:#f2f4f8;border-radius:6px;padding:6px 8px;margin:6px 0 0;min-height:6.2em}
+.desliza{display:none;font-size:13px;font-weight:bold;color:#453f93;margin:6px 0 2px}@media (max-width:460px){.desliza{display:block}}
 </style>
 </head>
 <body>
@@ -138,11 +139,11 @@ button:focus-visible,input:focus-visible,select:focus-visible,.tl-band:focus-vis
       <button role="tab" id="tbT" aria-selected="false" aria-controls="tpT">Transición</button>
       <button role="tab" id="tbF" aria-selected="false" aria-controls="tpF">Fractura</button>
     </div>
-    <div class="tabp on" id="tpA" role="tabpanel"><div class="tabs sub" role="group" aria-label="Vista"><button id="aLive" aria-pressed="true">En el ensayo</button><button id="aDed" aria-pressed="false">Cómo se calcula h</button></div><svg id="svA" viewBox="0 0 420 330" role="img" aria-labelledby="aT aD"><title id="aT">Esquema de ángulos y alturas del péndulo</title><desc id="aD">Longitud L, ángulos inicial y final medidos desde la vertical y alturas inicial y final del martillo.</desc></svg><div id="dedCtl" style="display:none"><div class="dedrow"><button id="dPrev" aria-label="Paso anterior">◀ Paso</button><span id="dStep">Paso 1 de 4</span><button id="dNext" aria-label="Paso siguiente">Paso ▶</button>
+    <div class="tabp on" id="tpA" role="tabpanel"><div class="tabs sub" role="group" aria-label="Vista"><button id="aLive" aria-pressed="true">En el ensayo</button><button id="aDed" aria-pressed="false">Cómo se calcula h</button></div><p class="desliza">Desliza el dibujo ↔</p><div class="desl"><svg id="svA" viewBox="0 0 420 352" role="img" aria-labelledby="aT aD"><title id="aT">Esquema de ángulos y alturas del péndulo</title><desc id="aD">Longitud L, ángulos inicial y final medidos desde la vertical y alturas inicial y final del martillo.</desc></svg></div><div id="dedCtl" style="display:none"><div class="dedrow"><button id="dPrev" aria-label="Paso anterior">◀ Paso</button><span id="dStep">Paso 1 de 4</span><button id="dNext" aria-label="Paso siguiente">Paso ▶</button>
 <label><span>θ = <output id="dTo">150</output>°</span><input type="range" id="dTh" min="0" max="170" step="1" value="150" aria-label="Ángulo θ del brazo"></label></div><p class="dedTxt" id="dedTxt" aria-live="polite"></p></div></div>
-    <div class="tabp" id="tpP" role="tabpanel"><svg id="svP" viewBox="0 0 420 530" role="img" aria-labelledby="pT pD"><title id="pT">Probeta Charpy normalizada con entalla en V</title><desc id="pD">Barra de 55 por 10 por 10 milímetros con una entalla en V de 2 milímetros, 45 grados y radio de fondo 0,25 milímetros; la sección de rotura mide 10 por 8 milímetros.</desc></svg></div>
-    <div class="tabp" id="tpT" role="tabpanel"><svg id="svT" viewBox="0 0 420 330" role="img" aria-labelledby="tT tD"><title id="tT">Energía absorbida frente a la temperatura</title><desc id="tD">Curvas de los tres materiales; el acero pasa de frágil a dúctil en una zona de transición.</desc></svg></div>
-    <div class="tabp" id="tpF" role="tabpanel"><p class="hint" id="fracTxt"></p><svg id="svF" viewBox="0 0 420 330" role="img" aria-labelledby="fT fD"><title id="fT">Cara de rotura de la probeta</title><desc id="fD">Esquema de la superficie de fractura con sus zonas rotuladas, la proporción de fractura fibrosa y el perfil de la probeta rota.</desc></svg></div>
+    <div class="tabp" id="tpP" role="tabpanel"><p class="desliza">Desliza el dibujo ↔</p><div class="desl"><svg id="svP" viewBox="0 0 420 530" role="img" aria-labelledby="pT pD"><title id="pT">Probeta Charpy normalizada con entalla en V</title><desc id="pD">Barra de 55 por 10 por 10 milímetros con una entalla en V de 2 milímetros, 45 grados y radio de fondo 0,25 milímetros; la sección de rotura mide 10 por 8 milímetros.</desc></svg></div></div>
+    <div class="tabp" id="tpT" role="tabpanel"><p class="desliza">Desliza la gráfica ↔</p><div class="desl"><svg id="svT" viewBox="0 0 420 330" role="img" aria-labelledby="tT tD"><title id="tT">Energía absorbida frente a la temperatura</title><desc id="tD">Curvas de los tres materiales; el acero pasa de frágil a dúctil en una zona de transición.</desc></svg></div></div>
+    <div class="tabp" id="tpF" role="tabpanel"><p class="hint" id="fracTxt"></p><p class="desliza">Desliza el dibujo ↔</p><div class="desl"><svg id="svF" viewBox="0 0 420 330" role="img" aria-labelledby="fT fD"><title id="fT">Cara de rotura de la probeta</title><desc id="fD">Esquema de la superficie de fractura con sus zonas rotuladas, la proporción de fractura fibrosa y el perfil de la probeta rota.</desc></svg></div></div>
     <p class="note" id="note"></p>
   </div>
 </div>
@@ -293,7 +294,7 @@ function drawA(st){if(aMode==='ded'){drawDed();return;}
   el('circle',{cx:px,cy:py,r:5,fill:'#1f2433'});
   el('rect',{x:px-6,y:y0+2,width:12,height:9,fill:'#7c8592'});
   el('text',{x:px,y:y0+26,'font-size':10,'text-anchor':'middle',fill:'#6b7385'}).textContent='probeta';
-  el('text',{x:400,y:20,'font-size':11,'text-anchor':'end',fill:'#4a5268'}).textContent='θ se mide desde la vertical · h = L·(1 − cos θ)';
+  el('text',{x:400,y:340,'font-size':11,'text-anchor':'end',fill:'#4a5268'}).textContent='θ se mide desde la vertical · h = L·(1 − cos θ)';
 }
 function drawP(){
   const svg0=$('svP');svg0.innerHTML='';const el0=mk(svg0);const gg=el0('g',{transform:'translate(0,200)'});const svg=gg;const el=(t,a,p)=>el0(t,a,p||gg);
@@ -692,7 +693,10 @@ function render(){
   $('prog').value=Math.round(S/TOTAL*1000);$('tlc').style.left=`calc(${S/TOTAL*100}% - 1px)`;
   if(three)update3D(st);
 }
-function setS(v){S=Math.max(0,Math.min(TOTAL,v));render();}
+/* en el móvil, la gráfica se desliza sola hasta el punto del ensayo */
+function sigue(caja,svg,x){if(!(caja&&svg)||caja.scrollWidth<=caja.clientWidth+2)return;const k=svg.getBoundingClientRect().width/svg.viewBox.baseVal.width;caja.scrollLeft=x*k-caja.clientWidth*0.6;}
+function setS(v){S=Math.max(0,Math.min(TOTAL,v));render();sigueYa();}
+function sigueYa(){if(tab==='A'&&aMode!=='ded')sigue($('svA').parentNode,$('svA'),250+118*Math.sin(window.__charpy.cur.th*Math.PI/180));}
 function setPlayUI(on){$('bPlay').textContent=on?'⏸ Pausa':'▶ Reproducir';$('bPlay').setAttribute('aria-label',on?'Pausa':'Reproducir');}
 function stop(){playing=false;setPlayUI(false);}
 function reconfig(){prepare();if(three){three.parts.dial.material.map.dispose();three.parts.dial.material.map=dialTex();three.parts.dial.material.needsUpdate=true;}lastKey='';drawT();fixPhaseHeight();render();}
@@ -712,7 +716,7 @@ document.addEventListener('keydown',e=>{const t=e.target;if((t.tagName==='INPUT'
   else if(e.key==='ArrowLeft'){e.preventDefault();$('bPrev').click();}else if(e.key==='Home'){e.preventDefault();$('bReset').click();}});
 let last=performance.now();
 function loop(now){const dt=Math.min(0.1,(now-last)/1000);last=now;
-  if(playing){S+=speed*dt;if(S>=TOTAL){S=TOTAL;stop();}render();}else if(three){update3D(window.__charpy.cur||stateAt(S));}
+  if(playing){S+=speed*dt;if(S>=TOTAL){S=TOTAL;stop();}render();sigueYa();}else if(three){update3D(window.__charpy.cur||stateAt(S));}
   requestAnimationFrame(loop);}
 window.__charpy={MASS,G,L,S_MM2,h,thFromH,Eabs,calc,stateAt,MATS,get K(){return K},get S(){return S},get TOTAL(){return TOTAL},get playing(){return playing},
   get parts(){return three?three.parts:null},setS:v=>{stop();setS(v);},setMat,setTab,

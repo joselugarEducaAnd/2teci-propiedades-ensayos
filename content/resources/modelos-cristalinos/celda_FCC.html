@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Celda Unidad FCC - Cúbica Centrada en las Caras</title>
+    <title>Celda unitaria FCC - Cúbica Centrada en las Caras</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -117,12 +117,19 @@
             #mode-toggle button { padding: 6px 10px; font-size: 0.78rem; }
             #info-panel { max-width: 85%; font-size: 0.8rem; }
         }
+        /* en el móvil, las características van debajo del dibujo y los botones caben */
+        #escena { flex: 1; position: relative; display: flex; flex-direction: column; min-height: 0; }
+        @media (max-width: 700px) {
+            #info-panel { position: static; max-width: none; margin: 8px; padding: 10px 14px; }
+            #mode-toggle { flex-wrap: wrap; justify-content: center; }
+            #mode-label { width: max-content; max-width: 94%; font-size: 0.75rem; }
+        }
     </style>
 </head>
 <body>
     <div id="header">
         <div>
-            <h1>Celda Unidad FCC</h1>
+            <h1>Celda unitaria FCC</h1>
             <span class="subtitle">Cúbica Centrada en las Caras</span>
         </div>
         <div id="mode-toggle">
@@ -132,9 +139,10 @@
         </div>
     </div>
 
+    <div id="escena">
     <div id="canvas-container">
         <div id="mode-label">Vista esquemática · átomos reducidos</div>
-
+    </div>
         <div id="info-panel">
             <h3>Características FCC</h3>
             <ul>
@@ -404,7 +412,7 @@
         window.addEventListener('resize', () => {
             const w = container.clientWidth;
             const h = container.clientHeight;
-            camera.aspect = w / h;
+            camera.aspect = w / h; camera.fov = w / h < 1 ? Math.min(75, 45 / Math.sqrt(w / h) * 1.12) : 45;
             camera.updateProjectionMatrix();
             renderer.setSize(w, h);
         });
@@ -419,7 +427,7 @@
             new ResizeObserver(() => {
                 const w = container.clientWidth, h = container.clientHeight;
                 if (w > 0 && h > 0) {
-                    camera.aspect = w / h;
+                    camera.aspect = w / h; camera.fov = w / h < 1 ? Math.min(75, 45 / Math.sqrt(w / h) * 1.12) : 45;
                     camera.updateProjectionMatrix();
                     renderer.setSize(w, h);
                 }

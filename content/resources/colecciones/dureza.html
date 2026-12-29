@@ -2,21 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Problemas Brinell, Vickers y ampliación Rockwell con soluciones verificadas.">
+<meta name="description" content="Problemas de los ensayos Brinell y Vickers, y del Rockwell como ampliación, con su resultado.">
 
 <title>Colección de problemas de dureza – Colecciones de ensayos de materiales</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -38,18 +41,19 @@ ul.task-list li input[type="checkbox"] {
 <link href="./traccion.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-41af781fe36c276ddc5fcfdaf7dd39d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-41af781fe36c276ddc5fcfdaf7dd39d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-41af781fe36c276ddc5fcfdaf7dd39d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ad9d1f7def508b88e7a55b9f00a4f68a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-ad9d1f7def508b88e7a55b9f00a4f68a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ad9d1f7def508b88e7a55b9f00a4f68a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -99,17 +103,17 @@ background: #453f93;
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar docked quarto-light">
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./dureza.html">Colección de problemas de dureza</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./dureza.html">Colección de problemas de dureza</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -124,7 +128,7 @@ background: #453f93;
       <h1 class="title">Colección de problemas de dureza</h1>
                   <div>
         <div class="description">
-          Problemas Brinell, Vickers y ampliación Rockwell con soluciones verificadas.
+          Problemas de los ensayos Brinell y Vickers, y del Rockwell como ampliación, con su resultado.
         </div>
       </div>
                 </div>
@@ -141,7 +145,7 @@ background: #453f93;
   
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Sitio web">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Colecciones de ensayos de materiales</a> 
@@ -184,7 +188,7 @@ background: #453f93;
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">En esta página</h2>
    
   <ul>
@@ -244,11 +248,17 @@ background: #453f93;
   <li><a href="#section-48" id="toc-section-48" class="nav-link" data-scroll-target="#section-48">46.</a></li>
   <li><a href="#section-49" id="toc-section-49" class="nav-link" data-scroll-target="#section-49">47.</a></li>
   </ul></li>
+  <li><a href="#más-problemas" id="toc-más-problemas" class="nav-link" data-scroll-target="#más-problemas">2025 (más problemas)</a>
+  <ul class="collapse">
+  <li><a href="#section-50" id="toc-section-50" class="nav-link" data-scroll-target="#section-50">48.</a></li>
+  <li><a href="#section-51" id="toc-section-51" class="nav-link" data-scroll-target="#section-51">49.</a></li>
+  <li><a href="#section-52" id="toc-section-52" class="nav-link" data-scroll-target="#section-52">50.</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block column-body" id="quarto-document-content">
+<main class="content quarto-banner-title-block column-body" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -266,7 +276,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_k30_d25" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 1">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -302,7 +312,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_acero_150" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 2">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -339,7 +349,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_hb40_d12" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 3">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -376,7 +386,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-engranaje_brinell_vickers" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 4">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -413,7 +423,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_d5_huella23" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 5">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -426,7 +436,7 @@ background: #453f93;
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>K</mi><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><mn>30</mn><mo>⋅</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>750</mn></mrow><annotation encoding="application/x-tex">F=KD^2=30\cdot5^2=750</annotation></semantics></math> kgf. Entonces <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mi>F</mi><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><msqrt><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>−</mo><msup><mi>d</mi><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">170,40</mtext></mrow><annotation encoding="application/x-tex">HB=2F/[\pi D(D-\sqrt{D^2-d^2})]=\text{170,40}</annotation></semantics></math> kgf/mm² y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><msqrt><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>−</mo><msup><mi>d</mi><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">0,2802</mtext></mrow><annotation encoding="application/x-tex">f=(D-\sqrt{D^2-d^2})/2=\text{0,2802}</annotation></semantics></math> mm. La huella cumple <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">1,25</mtext><mo>≤</mo><mtext mathvariant="normal">2,3</mtext><mo>≤</mo><mtext mathvariant="normal">2,5</mtext></mrow><annotation encoding="application/x-tex">\text{1,25}\le\text{2,3}\le\text{2,5}</annotation></semantics></math> mm. Brinell mide ópticamente el diámetro de una huella esférica; Rockwell mide directamente profundidad residual bajo precarga y carga mayor, con penetrador y constantes propios de cada escala. Rockwell se considera ampliación, sin cálculo exigible en PAU 2025-26.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>K</mi><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><mn>30</mn><mo>⋅</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>750</mn></mrow><annotation encoding="application/x-tex">F=KD^2=30\cdot5^2=750</annotation></semantics></math> kgf. Entonces <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mi>F</mi><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><msqrt><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>−</mo><msup><mi>d</mi><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">170,40</mtext></mrow><annotation encoding="application/x-tex">HB=2F/[\pi D(D-\sqrt{D^2-d^2})]=\text{170,40}</annotation></semantics></math> kgf/mm² y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><msqrt><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>−</mo><msup><mi>d</mi><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">0,2802</mtext></mrow><annotation encoding="application/x-tex">f=(D-\sqrt{D^2-d^2})/2=\text{0,2802}</annotation></semantics></math> mm. La huella cumple <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">1,25</mtext><mo>≤</mo><mtext mathvariant="normal">2,3</mtext><mo>≤</mo><mtext mathvariant="normal">2,5</mtext></mrow><annotation encoding="application/x-tex">\text{1,25}\le\text{2,3}\le\text{2,5}</annotation></semantics></math> mm. Brinell mide ópticamente el diámetro de una huella esférica; Rockwell mide directamente profundidad residual bajo precarga y carga mayor, con penetrador y constantes propios de cada escala. El ensayo Rockwell es de ampliación.</p>
 </div>
 <div id="resultado-brinell_d5_huella23" class="resultado">
 <p><strong>5.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">170,40</mtext></mrow><annotation encoding="application/x-tex">HB=\text{170,40}</annotation></semantics></math> kgf/mm²; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mtext mathvariant="normal">0,2802</mtext></mrow><annotation encoding="application/x-tex">f=\text{0,2802}</annotation></semantics></math> mm; c) Brinell mide diámetro y Rockwell profundidad (ampliación).</p>
@@ -451,7 +461,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_superficie723" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 6">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -464,10 +474,10 @@ background: #453f93;
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mi>F</mi><mi>/</mi><mi>S</mi><mo>=</mo><mn>1000</mn><mi>/</mi><mtext mathvariant="normal">7,23</mtext><mo>=</mo><mtext mathvariant="normal">138,31</mtext></mrow><annotation encoding="application/x-tex">HB=F/S=1000/\text{7,23}=\text{138,31}</annotation></semantics></math> kgf/mm². Al imponer <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>π</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><msqrt><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>−</mo><msup><mi>d</mi><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">S=\pi D(D-\sqrt{D^2-d^2})/2</annotation></semantics></math> con <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">d=3</annotation></semantics></math> mm se obtiene <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mtext mathvariant="normal">10,15</mtext></mrow><annotation encoding="application/x-tex">D=\text{10,15}</annotation></semantics></math> mm; la diferencia respecto de la bola nominal de 10 mm procede del redondeo de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> a dos decimales. La huella es válida. La fuente no identifica el material de la bola; por ello la designación, con diámetro nominal, es <strong>138 HBS/HBW 10/1000/30</strong>, eligiendo HBS si fue acero o HBW si fue carburo de tungsteno. Los campos son dureza, penetrador, diámetro/carga y tiempo.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mi>F</mi><mi>/</mi><mi>S</mi><mo>=</mo><mn>1000</mn><mi>/</mi><mtext mathvariant="normal">7,23</mtext><mo>=</mo><mtext mathvariant="normal">138,31</mtext></mrow><annotation encoding="application/x-tex">HB=F/S=1000/\text{7,23}=\text{138,31}</annotation></semantics></math> kgf/mm². Al imponer <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>π</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><msqrt><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>−</mo><msup><mi>d</mi><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">S=\pi D(D-\sqrt{D^2-d^2})/2</annotation></semantics></math> con <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">d=3</annotation></semantics></math> mm se obtiene <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mtext mathvariant="normal">10,15</mtext></mrow><annotation encoding="application/x-tex">D=\text{10,15}</annotation></semantics></math> mm; la bola es la normalizada de 10 mm; la diferencia viene de que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> está redondeada a dos decimales. La huella es válida: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">2,5</mtext><mo>≤</mo><mn>3</mn><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\text{2,5}\le3\le5</annotation></semantics></math> mm. La expresión normalizada es <strong>138 HBS 10/1000/30</strong> o <strong>138 HBW 10/1000/30</strong>. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno. Por orden, los números son la dureza, el diámetro de la bola en mm, la carga en kgf y el tiempo en segundos.</p>
 </div>
 <div id="resultado-brinell_superficie723" class="resultado">
-<p><strong>6.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">138,31</mtext></mrow><annotation encoding="application/x-tex">HB=\text{138,31}</annotation></semantics></math> kgf/mm²; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mtext mathvariant="normal">10,15</mtext></mrow><annotation encoding="application/x-tex">D=\text{10,15}</annotation></semantics></math> mm (≈ 10 mm nominales); c) 138 HBS/HBW 10/1000/30 según el material de la bola; d) válida.</p>
+<p><strong>6.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">138,31</mtext></mrow><annotation encoding="application/x-tex">HB=\text{138,31}</annotation></semantics></math> kgf/mm²; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mtext mathvariant="normal">10,15</mtext></mrow><annotation encoding="application/x-tex">D=\text{10,15}</annotation></semantics></math> mm (la bola normalizada de 10 mm); c) 138 HBS 10/1000/30 si la bola es de acero o 138 HBW 10/1000/30 si es de carburo de tungsteno; d) válida.</p>
 </div>
 </div>
 </div>
@@ -488,7 +498,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_acero_125" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 7">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -525,7 +535,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_carga_1000n" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 8">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -562,7 +572,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_3000_d45" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 9">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -575,10 +585,10 @@ background: #453f93;
 <div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>3000</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>10</mn><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><msup><mtext mathvariant="normal">4,5</mtext><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">178,54</mtext></mrow><annotation encoding="application/x-tex">HB=2\cdot3000/[\pi\cdot10(10-\sqrt{10^2-\text{4,5}^2})]=\text{178,54}</annotation></semantics></math> kgf/mm². La huella es válida. Como <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mi>F</mi><mi>/</mi><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">K=F/D^2=30</annotation></semantics></math>, para <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">D=5</annotation></semantics></math> mm se aplica <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>30</mn><mo>⋅</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>750</mn></mrow><annotation encoding="application/x-tex">F=30\cdot5^2=750</annotation></semantics></math> kgf. Al conservar <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mi>/</mi><msup><mi>D</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F/D^2</annotation></semantics></math> y HB, la geometría es semejante: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mtext mathvariant="normal">2,25</mtext></mrow><annotation encoding="application/x-tex">d_2=\text{2,25}</annotation></semantics></math> mm, también válida. La bola no está identificada; la norma exige elegir HBS o HBW.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>3000</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>10</mn><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><msup><mtext mathvariant="normal">4,5</mtext><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">178,54</mtext></mrow><annotation encoding="application/x-tex">HB=2\cdot3000/[\pi\cdot10(10-\sqrt{10^2-\text{4,5}^2})]=\text{178,54}</annotation></semantics></math> kgf/mm². La huella es válida. Como <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mi>F</mi><mi>/</mi><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">K=F/D^2=30</annotation></semantics></math>, para <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">D=5</annotation></semantics></math> mm se aplica <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>30</mn><mo>⋅</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>750</mn></mrow><annotation encoding="application/x-tex">F=30\cdot5^2=750</annotation></semantics></math> kgf. Al conservar <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mi>/</mi><msup><mi>D</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F/D^2</annotation></semantics></math> y HB, la geometría es semejante: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mtext mathvariant="normal">2,25</mtext></mrow><annotation encoding="application/x-tex">d_2=\text{2,25}</annotation></semantics></math> mm, también válida. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno.</p>
 </div>
 <div id="resultado-brinell_3000_d45" class="resultado">
-<p><strong>9.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">178,54</mtext></mrow><annotation encoding="application/x-tex">HB=\text{178,54}</annotation></semantics></math> kgf/mm², 179 HBS/HBW 10/3000 según penetrador; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>750</mn></mrow><annotation encoding="application/x-tex">F=750</annotation></semantics></math> kgf; c) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">2,25</mtext></mrow><annotation encoding="application/x-tex">d=\text{2,25}</annotation></semantics></math> mm.</p>
+<p><strong>9.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">178,54</mtext></mrow><annotation encoding="application/x-tex">HB=\text{178,54}</annotation></semantics></math> kgf/mm², 179 HBS 10/3000 si la bola es de acero o 179 HBW 10/3000 si es de carburo de tungsteno; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>750</mn></mrow><annotation encoding="application/x-tex">F=750</annotation></semantics></math> kgf; c) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">2,25</mtext></mrow><annotation encoding="application/x-tex">d=\text{2,25}</annotation></semantics></math> mm.</p>
 </div>
 </div>
 </div>
@@ -598,7 +608,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_seleccion_cargas" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 10">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -634,7 +644,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_acero_200" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 11">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -670,7 +680,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_k30_d18" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 12">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -706,7 +716,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_bronce_150" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 13">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -742,7 +752,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_hb125_t30" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 14">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -755,10 +765,10 @@ background: #453f93;
 <div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>3000</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>π</mi><mo>⋅</mo><mn>10</mn><mo>⋅</mo><mn>125</mn><mo stretchy="false" form="postfix">)</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mtext mathvariant="normal">5,313</mtext></mrow><annotation encoding="application/x-tex">d=\sqrt{10^2-(10-2\cdot3000/(\pi\cdot10\cdot125))^2}=\text{5,313}</annotation></semantics></math> mm. Como <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>&gt;</mo><mi>D</mi><mi>/</mi><mn>2</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">d&gt;D/2=5</annotation></semantics></math> mm, el ensayo no cumple la condición geométrica. Al durar 30 s, el tiempo debe figurar. La fuente no declara el material de la bola: <strong>125 HBS/HBW 10/3000/30</strong>, escogiendo HBS o HBW según corresponda.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>3000</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>π</mi><mo>⋅</mo><mn>10</mn><mo>⋅</mo><mn>125</mn><mo stretchy="false" form="postfix">)</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mtext mathvariant="normal">5,313</mtext></mrow><annotation encoding="application/x-tex">d=\sqrt{10^2-(10-2\cdot3000/(\pi\cdot10\cdot125))^2}=\text{5,313}</annotation></semantics></math> mm. Como <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>&gt;</mo><mi>D</mi><mi>/</mi><mn>2</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">d&gt;D/2=5</annotation></semantics></math> mm, el ensayo no cumple la condición geométrica. Como dura más de 15 s, el tiempo se indica: <strong>125 HBS 10/3000/30</strong> o <strong>125 HBW 10/3000/30</strong>. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno.</p>
 </div>
 <div id="resultado-brinell_hb125_t30" class="resultado">
-<p><strong>14.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">5,313</mtext></mrow><annotation encoding="application/x-tex">d=\text{5,313}</annotation></semantics></math> mm; b) ensayo no válido; 125 HBS/HBW 10/3000/30 según penetrador.</p>
+<p><strong>14.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">5,313</mtext></mrow><annotation encoding="application/x-tex">d=\text{5,313}</annotation></semantics></math> mm; b) ensayo no válido; 125 HBS 10/3000/30 si la bola es de acero o 125 HBW 10/3000/30 si es de carburo de tungsteno.</p>
 </div>
 </div>
 </div>
@@ -778,7 +788,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_hb40_d195" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 15">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -814,7 +824,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_k30_d2" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 16">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -850,7 +860,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_k10_d25" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 17">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -886,7 +896,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_630_hv50" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 18">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -923,7 +933,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_f120_d1125" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 19">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -959,7 +969,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_hv140_d063" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 20">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -996,7 +1006,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_hv247_d06" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 21">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1032,7 +1042,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_hv685_f132" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 22">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1068,7 +1078,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_d10_d35" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 23">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1105,7 +1115,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_d10_d5_t20" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 24">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1118,10 +1128,10 @@ background: #453f93;
 <div id="callout-24" class="callout-24-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>3000</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>10</mn><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><msup><mn>5</mn><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">142,55</mtext></mrow><annotation encoding="application/x-tex">HB=2\cdot3000/[\pi\cdot10(10-\sqrt{10^2-5^2})]=\text{142,55}</annotation></semantics></math> kgf/mm²; la huella está en el límite superior válido. El apartado b fija expresamente <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">K=10</annotation></semantics></math>, luego <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>10</mn><mo>⋅</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">F=10\cdot5^2=250</annotation></semantics></math> kgf. La designación es <strong>143 HBS/HBW 10/3000/20</strong>, eligiendo HBS/HBW según una bola que la fuente no identifica; 20 s sí debe constar.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>3000</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>10</mn><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><msup><mn>5</mn><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">142,55</mtext></mrow><annotation encoding="application/x-tex">HB=2\cdot3000/[\pi\cdot10(10-\sqrt{10^2-5^2})]=\text{142,55}</annotation></semantics></math> kgf/mm²; la huella está en el límite superior válido. El apartado b fija expresamente <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">K=10</annotation></semantics></math>, luego <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>10</mn><mo>⋅</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">F=10\cdot5^2=250</annotation></semantics></math> kgf. La expresión normalizada es <strong>143 HBS 10/3000/20</strong> o <strong>143 HBW 10/3000/20</strong>. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno. Los 20 s se indican porque pasan de 15 s.</p>
 </div>
 <div id="resultado-brinell_d10_d5_t20" class="resultado">
-<p><strong>24.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">142,55</mtext></mrow><annotation encoding="application/x-tex">HB=\text{142,55}</annotation></semantics></math> kgf/mm²; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">F=250</annotation></semantics></math> kgf; c) 143 HBS/HBW 10/3000/20 según penetrador.</p>
+<p><strong>24.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">142,55</mtext></mrow><annotation encoding="application/x-tex">HB=\text{142,55}</annotation></semantics></math> kgf/mm²; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">F=250</annotation></semantics></math> kgf; c) 143 HBS 10/3000/20 si la bola es de acero o 143 HBW 10/3000/20 si es de carburo de tungsteno.</p>
 </div>
 </div>
 </div>
@@ -1141,7 +1151,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_3000_d45_repeticion" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 25">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1177,7 +1187,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_k10_d21" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 26">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1190,10 +1200,10 @@ background: #453f93;
 <div id="callout-26" class="callout-26-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>K</mi><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><mn>10</mn><mo>⋅</mo><msup><mtext mathvariant="normal">2,5</mtext><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">62,5</mtext></mrow><annotation encoding="application/x-tex">F=KD^2=10\cdot\text{2,5}^2=\text{62,5}</annotation></semantics></math> kgf. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">13,92</mtext></mrow><annotation encoding="application/x-tex">HB=\text{13,92}</annotation></semantics></math> kgf/mm² y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">2,5</mtext><mo>−</mo><msqrt><mrow><msup><mtext mathvariant="normal">2,5</mtext><mn>2</mn></msup><mo>−</mo><msup><mtext mathvariant="normal">2,1</mtext><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">0,5718</mtext></mrow><annotation encoding="application/x-tex">f=(\text{2,5}-\sqrt{\text{2,5}^2-\text{2,1}^2})/2=\text{0,5718}</annotation></semantics></math> mm. La huella no es válida porque <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">2,1</mtext><mo>&gt;</mo><mi>D</mi><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">1,25</mtext></mrow><annotation encoding="application/x-tex">\text{2,1}&gt;D/2=\text{1,25}</annotation></semantics></math> mm. La designación formal sería <strong>14 HBS/HBW 2.5/62.5</strong> según el material de la bola; 15 s no se añade.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>K</mi><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><mn>10</mn><mo>⋅</mo><msup><mtext mathvariant="normal">2,5</mtext><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">62,5</mtext></mrow><annotation encoding="application/x-tex">F=KD^2=10\cdot\text{2,5}^2=\text{62,5}</annotation></semantics></math> kgf. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">13,92</mtext></mrow><annotation encoding="application/x-tex">HB=\text{13,92}</annotation></semantics></math> kgf/mm² y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">2,5</mtext><mo>−</mo><msqrt><mrow><msup><mtext mathvariant="normal">2,5</mtext><mn>2</mn></msup><mo>−</mo><msup><mtext mathvariant="normal">2,1</mtext><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">0,5718</mtext></mrow><annotation encoding="application/x-tex">f=(\text{2,5}-\sqrt{\text{2,5}^2-\text{2,1}^2})/2=\text{0,5718}</annotation></semantics></math> mm. La huella no es válida porque <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">2,1</mtext><mo>&gt;</mo><mi>D</mi><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">1,25</mtext></mrow><annotation encoding="application/x-tex">\text{2,1}&gt;D/2=\text{1,25}</annotation></semantics></math> mm. La expresión sería <strong>14 HBS 2,5/62,5</strong> o <strong>14 HBW 2,5/62,5</strong>. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno. Los 15 s no se indican.</p>
 </div>
 <div id="resultado-brinell_k10_d21" class="resultado">
-<p><strong>26.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">13,92</mtext></mrow><annotation encoding="application/x-tex">HB=\text{13,92}</annotation></semantics></math> kgf/mm², 14 HBS/HBW 2.5/62.5 según penetrador; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mtext mathvariant="normal">0,5718</mtext></mrow><annotation encoding="application/x-tex">f=\text{0,5718}</annotation></semantics></math> mm. Ensayo no válido.</p>
+<p><strong>26.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">13,92</mtext></mrow><annotation encoding="application/x-tex">HB=\text{13,92}</annotation></semantics></math> kgf/mm², 14 HBS 2,5/62,5 si la bola es de acero o 14 HBW 2,5/62,5 si es de carburo de tungsteno; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mtext mathvariant="normal">0,5718</mtext></mrow><annotation encoding="application/x-tex">f=\text{0,5718}</annotation></semantics></math> mm. Ensayo no válido.</p>
 </div>
 </div>
 </div>
@@ -1213,7 +1223,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_f500_d279" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 27">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1249,7 +1259,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_tratamiento_diagonal_doble" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 28">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1285,7 +1295,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_k40_d6" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 29">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1321,7 +1331,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_hb150_d288" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 30">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1357,7 +1367,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_k35_d3" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 31">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-31-contents" aria-controls="callout-31" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1393,7 +1403,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_hbs_k30_d35" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 32">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-32-contents" aria-controls="callout-32" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1429,7 +1439,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_k35_d6_t30" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 33">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-33-contents" aria-controls="callout-33" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1442,10 +1452,10 @@ background: #453f93;
 <div id="callout-33" class="callout-33-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>35</mn><mo>⋅</mo><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>1260</mn></mrow><annotation encoding="application/x-tex">F=35\cdot6^2=1260</annotation></semantics></math> kgf y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>π</mi><mo>⋅</mo><mn>6</mn><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>−</mo><msqrt><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>−</mo><msup><mtext mathvariant="normal">2,5</mtext><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">5,1426</mtext></mrow><annotation encoding="application/x-tex">S=\pi\cdot6(6-\sqrt{6^2-\text{2,5}^2})/2=\text{5,1426}</annotation></semantics></math> mm². <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mi>F</mi><mi>/</mi><mi>S</mi><mo>=</mo><mtext mathvariant="normal">245,01</mtext></mrow><annotation encoding="application/x-tex">HB=F/S=\text{245,01}</annotation></semantics></math> kgf/mm²; la huella es válida. Como la fuente no dice acero o carburo, <strong>245 HBS/HBW 6/1260/30</strong> debe concretarse como HBS o HBW; 30 s sí aparece.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>35</mn><mo>⋅</mo><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>1260</mn></mrow><annotation encoding="application/x-tex">F=35\cdot6^2=1260</annotation></semantics></math> kgf y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>π</mi><mo>⋅</mo><mn>6</mn><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>−</mo><msqrt><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>−</mo><msup><mtext mathvariant="normal">2,5</mtext><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">5,1426</mtext></mrow><annotation encoding="application/x-tex">S=\pi\cdot6(6-\sqrt{6^2-\text{2,5}^2})/2=\text{5,1426}</annotation></semantics></math> mm². <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mi>F</mi><mi>/</mi><mi>S</mi><mo>=</mo><mtext mathvariant="normal">245,01</mtext></mrow><annotation encoding="application/x-tex">HB=F/S=\text{245,01}</annotation></semantics></math> kgf/mm²; la huella es válida. La expresión normalizada es <strong>245 HBS 6/1260/30</strong> o <strong>245 HBW 6/1260/30</strong>. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno. Los 30 s se indican porque pasan de 15 s.</p>
 </div>
 <div id="resultado-brinell_k35_d6_t30" class="resultado">
-<p><strong>33.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1260</mn></mrow><annotation encoding="application/x-tex">F=1260</annotation></semantics></math> kgf y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mtext mathvariant="normal">5,1426</mtext></mrow><annotation encoding="application/x-tex">S=\text{5,1426}</annotation></semantics></math> mm²; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">245,01</mtext></mrow><annotation encoding="application/x-tex">HB=\text{245,01}</annotation></semantics></math> kgf/mm², 245 HBS/HBW 6/1260/30 según penetrador.</p>
+<p><strong>33.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1260</mn></mrow><annotation encoding="application/x-tex">F=1260</annotation></semantics></math> kgf y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mtext mathvariant="normal">5,1426</mtext></mrow><annotation encoding="application/x-tex">S=\text{5,1426}</annotation></semantics></math> mm²; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">245,01</mtext></mrow><annotation encoding="application/x-tex">HB=\text{245,01}</annotation></semantics></math> kgf/mm², 245 HBS 6/1260/30 si la bola es de acero o 245 HBW 6/1260/30 si es de carburo de tungsteno.</p>
 </div>
 </div>
 </div>
@@ -1465,7 +1475,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_f4000_d5" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 34">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-34-contents" aria-controls="callout-34" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1478,10 +1488,10 @@ background: #453f93;
 <div id="callout-34" class="callout-34-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>4000</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>10</mn><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><msup><mn>5</mn><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">190,07</mtext></mrow><annotation encoding="application/x-tex">HB=2\cdot4000/[\pi\cdot10(10-\sqrt{10^2-5^2})]=\text{190,07}</annotation></semantics></math> kgf/mm². La huella está en el límite superior válido. Doce segundos quedan en el intervalo ordinario y no se indican; como el material de la bola no consta, la expresión es <strong>190 HBS/HBW 10/4000</strong> escogiendo HBS o HBW.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>4000</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>10</mn><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><msup><mn>5</mn><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">190,07</mtext></mrow><annotation encoding="application/x-tex">HB=2\cdot4000/[\pi\cdot10(10-\sqrt{10^2-5^2})]=\text{190,07}</annotation></semantics></math> kgf/mm². La huella está en el límite superior válido. Los 12 s no se indican, porque no pasan de 15 s. La expresión normalizada es <strong>190 HBS 10/4000</strong> o <strong>190 HBW 10/4000</strong>. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno.</p>
 </div>
 <div id="resultado-brinell_f4000_d5" class="resultado">
-<p><strong>34.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">190,07</mtext></mrow><annotation encoding="application/x-tex">HB=\text{190,07}</annotation></semantics></math> kgf/mm²; b) 190 HBS/HBW 10/4000 según penetrador.</p>
+<p><strong>34.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">190,07</mtext></mrow><annotation encoding="application/x-tex">HB=\text{190,07}</annotation></semantics></math> kgf/mm²; b) 190 HBS 10/4000 si la bola es de acero o 190 HBW 10/4000 si es de carburo de tungsteno.</p>
 </div>
 </div>
 </div>
@@ -1501,7 +1511,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_vickers_k10_d8" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 35">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-35-contents" aria-controls="callout-35" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1537,7 +1547,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_hv439_f49" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 36">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-36-contents" aria-controls="callout-36" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1575,7 +1585,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_2024_f20_d022" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 37">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1611,7 +1621,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_2024_f120_d0773" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 38">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-38-contents" aria-controls="callout-38" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1647,7 +1657,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_2024_k30_d2" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 39">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-39-contents" aria-controls="callout-39" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1683,7 +1693,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_2024_f250_d2" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 40">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-40-contents" aria-controls="callout-40" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1696,10 +1706,10 @@ background: #453f93;
 <div id="callout-40" class="callout-40-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>250</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>5</mn><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>−</mo><msqrt><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><msup><mn>2</mn><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">76,26</mtext></mrow><annotation encoding="application/x-tex">HB=2\cdot250/[\pi\cdot5(5-\sqrt{5^2-2^2})]=\text{76,26}</annotation></semantics></math> kgf/mm². La designación es <strong>76 HBS/HBW 5/250</strong> según el material no indicado de la bola; 15 s no se añade. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>250</mn><mi>/</mi><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">K=250/5^2=10</annotation></semantics></math>, por lo que para <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">D=10</annotation></semantics></math> mm, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">F=1000</annotation></semantics></math> kgf y, por semejanza, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">4,00</mtext></mrow><annotation encoding="application/x-tex">d=\text{4,00}</annotation></semantics></math> mm. Ambas huellas son válidas.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>250</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>5</mn><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>−</mo><msqrt><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><msup><mn>2</mn><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">76,26</mtext></mrow><annotation encoding="application/x-tex">HB=2\cdot250/[\pi\cdot5(5-\sqrt{5^2-2^2})]=\text{76,26}</annotation></semantics></math> kgf/mm². La expresión normalizada es <strong>76 HBS 5/250</strong> o <strong>76 HBW 5/250</strong>. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno. Los 15 s no se indican. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>250</mn><mi>/</mi><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">K=250/5^2=10</annotation></semantics></math>, por lo que para <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">D=10</annotation></semantics></math> mm, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">F=1000</annotation></semantics></math> kgf y, por semejanza, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">4,00</mtext></mrow><annotation encoding="application/x-tex">d=\text{4,00}</annotation></semantics></math> mm. Ambas huellas son válidas.</p>
 </div>
 <div id="resultado-brinell_2024_f250_d2" class="resultado">
-<p><strong>40.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">76,26</mtext></mrow><annotation encoding="application/x-tex">HB=\text{76,26}</annotation></semantics></math> kgf/mm², 76 HBS/HBW 5/250 según penetrador; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">F=1000</annotation></semantics></math> kgf y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">4,00</mtext></mrow><annotation encoding="application/x-tex">d=\text{4,00}</annotation></semantics></math> mm.</p>
+<p><strong>40.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">76,26</mtext></mrow><annotation encoding="application/x-tex">HB=\text{76,26}</annotation></semantics></math> kgf/mm², 76 HBS 5/250 si la bola es de acero o 76 HBW 5/250 si es de carburo de tungsteno; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">F=1000</annotation></semantics></math> kgf y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">4,00</mtext></mrow><annotation encoding="application/x-tex">d=\text{4,00}</annotation></semantics></math> mm.</p>
 </div>
 </div>
 </div>
@@ -1719,7 +1729,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_vickers_2024_aceros" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 41">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-41-contents" aria-controls="callout-41" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1758,7 +1768,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_vickers_2025_laboratorio" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 42">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-42-contents" aria-controls="callout-42" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1771,10 +1781,10 @@ background: #453f93;
 <div id="callout-42" class="callout-42-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p>Brinell: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>725</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>5</mn><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>−</mo><msqrt><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><msup><mtext mathvariant="normal">2,5</mtext><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">137,80</mtext></mrow><annotation encoding="application/x-tex">HB=2\cdot725/[\pi\cdot5(5-\sqrt{5^2-\text{2,5}^2})]=\text{137,80}</annotation></semantics></math> kgf/mm²; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mi>D</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">d=D/2</annotation></semantics></math> es válido. Como la bola no se identifica y 20 s supera 15 s, la designación es <strong>138 HBS/HBW 5/725/20</strong> según HBS/HBW. Vickers: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">1,25</mtext><mo>+</mo><mtext mathvariant="normal">1,23</mtext><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">1,24</mtext></mrow><annotation encoding="application/x-tex">d=(\text{1,25}+\text{1,23})/2=\text{1,24}</annotation></semantics></math> mm y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>V</mi><mo>=</mo><mtext mathvariant="normal">1,854</mtext><mo>⋅</mo><mn>120</mn><mi>/</mi><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">144,69</mtext></mrow><annotation encoding="application/x-tex">HV=\text{1,854}\cdot120/d^2=\text{144,69}</annotation></semantics></math> kgf/mm²; a 10 s no se añade tiempo: <strong>145 HV 120</strong>.</p>
+<p>Brinell: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>725</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>5</mn><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>−</mo><msqrt><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><msup><mtext mathvariant="normal">2,5</mtext><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">137,80</mtext></mrow><annotation encoding="application/x-tex">HB=2\cdot725/[\pi\cdot5(5-\sqrt{5^2-\text{2,5}^2})]=\text{137,80}</annotation></semantics></math> kgf/mm²; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mi>D</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">d=D/2</annotation></semantics></math> es válido. La expresión normalizada es <strong>138 HBS 5/725/20</strong> o <strong>138 HBW 5/725/20</strong>. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno. Los 20 s se indican porque pasan de 15 s. Vickers: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">1,25</mtext><mo>+</mo><mtext mathvariant="normal">1,23</mtext><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">1,24</mtext></mrow><annotation encoding="application/x-tex">d=(\text{1,25}+\text{1,23})/2=\text{1,24}</annotation></semantics></math> mm y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>V</mi><mo>=</mo><mtext mathvariant="normal">1,854</mtext><mo>⋅</mo><mn>120</mn><mi>/</mi><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">144,69</mtext></mrow><annotation encoding="application/x-tex">HV=\text{1,854}\cdot120/d^2=\text{144,69}</annotation></semantics></math> kgf/mm²; a 10 s no se añade tiempo: <strong>145 HV 120</strong>.</p>
 </div>
 <div id="resultado-brinell_vickers_2025_laboratorio" class="resultado">
-<p><strong>42.</strong> a) 138 HBS/HBW 5/725/20 según penetrador; b) 145 HV 120.</p>
+<p><strong>42.</strong> a) 138 HBS 5/725/20 si la bola es de acero o 138 HBW 5/725/20 si es de carburo de tungsteno; b) 145 HV 120.</p>
 </div>
 </div>
 </div>
@@ -1794,7 +1804,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_2025_k30_d12" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 43">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-43-contents" aria-controls="callout-43" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1834,7 +1844,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_vickers_tipo_2026" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 44">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-44-contents" aria-controls="callout-44" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1847,10 +1857,10 @@ background: #453f93;
 <div id="callout-44" class="callout-44-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p>Vickers: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">1,25</mtext><mo>+</mo><mtext mathvariant="normal">1,23</mtext><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">1,24</mtext></mrow><annotation encoding="application/x-tex">d=(\text{1,25}+\text{1,23})/2=\text{1,24}</annotation></semantics></math> mm y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>V</mi><mo>=</mo><mtext mathvariant="normal">1,854</mtext><mo>⋅</mo><mn>120</mn><mi>/</mi><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">144,69</mtext></mrow><annotation encoding="application/x-tex">HV=\text{1,854}\cdot120/d^2=\text{144,69}</annotation></semantics></math> kgf/mm²; a 10 s se escribe <strong>145 HV 120</strong>. Brinell: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">137,80</mtext></mrow><annotation encoding="application/x-tex">HB=\text{137,80}</annotation></semantics></math> kgf/mm²; como no se identifica la bola y el tiempo es 20 s, <strong>138 HBS/HBW 5/725/20</strong> según HBS/HBW. La huella cumple <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>/</mi><mn>4</mn><mo>≤</mo><mi>d</mi><mo>≤</mo><mi>D</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">D/4\le d\le D/2</annotation></semantics></math>: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">1,25</mtext><mo>≤</mo><mtext mathvariant="normal">2,5</mtext><mo>≤</mo><mtext mathvariant="normal">2,5</mtext></mrow><annotation encoding="application/x-tex">\text{1,25}\le\text{2,5}\le\text{2,5}</annotation></semantics></math> mm.</p>
+<p>Vickers: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">1,25</mtext><mo>+</mo><mtext mathvariant="normal">1,23</mtext><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">1,24</mtext></mrow><annotation encoding="application/x-tex">d=(\text{1,25}+\text{1,23})/2=\text{1,24}</annotation></semantics></math> mm y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>V</mi><mo>=</mo><mtext mathvariant="normal">1,854</mtext><mo>⋅</mo><mn>120</mn><mi>/</mi><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">144,69</mtext></mrow><annotation encoding="application/x-tex">HV=\text{1,854}\cdot120/d^2=\text{144,69}</annotation></semantics></math> kgf/mm²; a 10 s se escribe <strong>145 HV 120</strong>. Brinell: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">137,80</mtext></mrow><annotation encoding="application/x-tex">HB=\text{137,80}</annotation></semantics></math> kgf/mm²; la expresión normalizada es <strong>138 HBS 5/725/20</strong> o <strong>138 HBW 5/725/20</strong>. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno. Los 20 s se indican porque pasan de 15 s. La huella cumple <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>/</mi><mn>4</mn><mo>≤</mo><mi>d</mi><mo>≤</mo><mi>D</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">D/4\le d\le D/2</annotation></semantics></math>: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">1,25</mtext><mo>≤</mo><mtext mathvariant="normal">2,5</mtext><mo>≤</mo><mtext mathvariant="normal">2,5</mtext></mrow><annotation encoding="application/x-tex">\text{1,25}\le\text{2,5}\le\text{2,5}</annotation></semantics></math> mm.</p>
 </div>
 <div id="resultado-brinell_vickers_tipo_2026" class="resultado">
-<p><strong>44.</strong> a) 145 HV 120; b) 138 HBS/HBW 5/725/20 según penetrador; c) ensayo Brinell válido.</p>
+<p><strong>44.</strong> a) 145 HV 120; b) 138 HBS 5/725/20 si la bola es de acero o 138 HBW 5/725/20 si es de carburo de tungsteno; c) ensayo Brinell válido.</p>
 </div>
 </div>
 </div>
@@ -1866,8 +1876,8 @@ background: #453f93;
 <p>Para medir la dureza de una plancha de acero se realiza un ensayo Vickers aplicando una carga de 40 kgf durante 20 s, obteniéndose la huella de la figura.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="figura_vickers_problema_45.png" class="img-fluid figure-img" style="width:46.0%"></p>
-<figcaption>Huella Vickers ampliada cincuenta veces, con una diagonal de 30 mm en la escala de la imagen.</figcaption>
+<p><img src="figura_vickers_problema_45.png" class="img-fluid figure-img" style="width:46.0%" alt="Huella en forma de rombo, vista a 50 aumentos, sobre dos ejes en milímetros. Sus vértices caen en 0 y 30 del eje horizontal, y en 0 y 30 del vertical."></p>
+<figcaption>Huella Vickers vista a 50 aumentos.</figcaption>
 </figure>
 </div>
 <ol type="a">
@@ -1876,7 +1886,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-vickers_figura_tipo_2026" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 45">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-45-contents" aria-controls="callout-45" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1912,7 +1922,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_templado_pau_2026" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 46">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-46-contents" aria-controls="callout-46" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1925,7 +1935,7 @@ background: #453f93;
 <div id="callout-46" class="callout-46-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p>De la designación se toman <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>160</mn></mrow><annotation encoding="application/x-tex">HB=160</annotation></semantics></math> kgf/mm², <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">D=5</annotation></semantics></math> mm y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>650</mn></mrow><annotation encoding="application/x-tex">F=650</annotation></semantics></math> kgf. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mi>F</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>π</mi><mi>D</mi><mi>H</mi><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">0,2586</mtext></mrow><annotation encoding="application/x-tex">f=F/(\pi D HB)=\text{0,2586}</annotation></semantics></math> mm y <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><msqrt><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><mn>2</mn><mi>f</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mtext mathvariant="normal">2,215</mtext><mspace width="0.222em"></mspace><mtext mathvariant="normal">mm</mtext><mi>.</mi></mrow><annotation encoding="application/x-tex">d=\sqrt{D^2-(D-2f)^2}=\text{2,215}\ \text{mm}.</annotation></semantics></math> La huella es válida: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">1,25</mtext><mo>≤</mo><mtext mathvariant="normal">2,215</mtext><mo>≤</mo><mtext mathvariant="normal">2,50</mtext></mrow><annotation encoding="application/x-tex">\text{1,25}\le\text{2,215}\le\text{2,50}</annotation></semantics></math>. Su superficie es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>π</mi><mi>D</mi><mi>f</mi><mo>=</mo><mtext mathvariant="normal">4,0625</mtext></mrow><annotation encoding="application/x-tex">S=\pi Df=\text{4,0625}</annotation></semantics></math> mm². Al duplicarse la dureza, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>t</mi></msub><mo>=</mo><mn>320</mn><mi>S</mi><mo>=</mo><mn>1300</mn></mrow><annotation encoding="application/x-tex">F_t=320S=1300</annotation></semantics></math> kgf <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>12753</mn></mrow><annotation encoding="application/x-tex">=12753</annotation></semantics></math> N. El certificado antiguo omite HBS/HBW; el cálculo no permite deducir el material de la bola.</p>
+<p>De la designación se toman <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>160</mn></mrow><annotation encoding="application/x-tex">HB=160</annotation></semantics></math> kgf/mm², <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">D=5</annotation></semantics></math> mm y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>650</mn></mrow><annotation encoding="application/x-tex">F=650</annotation></semantics></math> kgf. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mi>F</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>π</mi><mi>D</mi><mi>H</mi><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">0,2586</mtext></mrow><annotation encoding="application/x-tex">f=F/(\pi D HB)=\text{0,2586}</annotation></semantics></math> mm y <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><msqrt><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><mn>2</mn><mi>f</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mtext mathvariant="normal">2,215</mtext><mspace width="0.222em"></mspace><mtext mathvariant="normal">mm</mtext><mi>.</mi></mrow><annotation encoding="application/x-tex">d=\sqrt{D^2-(D-2f)^2}=\text{2,215}\ \text{mm}.</annotation></semantics></math> La huella es válida: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">1,25</mtext><mo>≤</mo><mtext mathvariant="normal">2,215</mtext><mo>≤</mo><mtext mathvariant="normal">2,50</mtext></mrow><annotation encoding="application/x-tex">\text{1,25}\le\text{2,215}\le\text{2,50}</annotation></semantics></math>. Su superficie es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>π</mi><mi>D</mi><mi>f</mi><mo>=</mo><mtext mathvariant="normal">4,0625</mtext></mrow><annotation encoding="application/x-tex">S=\pi Df=\text{4,0625}</annotation></semantics></math> mm². Al duplicarse la dureza, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>t</mi></msub><mo>=</mo><mn>320</mn><mi>S</mi><mo>=</mo><mn>1300</mn></mrow><annotation encoding="application/x-tex">F_t=320S=1300</annotation></semantics></math> kgf <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>12753</mn></mrow><annotation encoding="application/x-tex">=12753</annotation></semantics></math> N.</p>
 </div>
 <div id="resultado-brinell_templado_pau_2026" class="resultado">
 <p><strong>46.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">2,215</mtext></mrow><annotation encoding="application/x-tex">d=\text{2,215}</annotation></semantics></math> mm; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>t</mi></msub><mo>=</mo><mn>1300</mn></mrow><annotation encoding="application/x-tex">F_t=1300</annotation></semantics></math> kgf (≈ 12 753 N).</p>
@@ -1948,7 +1958,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-brinell_vickers_normalizados_pau_2026" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 47">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-47-contents" aria-controls="callout-47" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1961,10 +1971,127 @@ background: #453f93;
 <div id="callout-47" class="callout-47-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p>Para A, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>3000</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>10</mn><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><msup><mn>4</mn><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">228,77</mtext><mo>≈</mo><mn>229</mn></mrow><annotation encoding="application/x-tex">HB=2\cdot3000/[\pi\cdot10(10-\sqrt{10^2-4^2})]=\text{228,77}\approx229</annotation></semantics></math> kgf/mm². La huella es válida y, al ser carburo con 20 s, la designación es <strong>229 HBW 10/3000/20</strong>. Para B, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">0,44</mtext><mo>+</mo><mtext mathvariant="normal">0,46</mtext><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">0,450</mtext></mrow><annotation encoding="application/x-tex">d=(\text{0,44}+\text{0,46})/2=\text{0,450}</annotation></semantics></math> mm y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>V</mi><mo>=</mo><mtext mathvariant="normal">1,854</mtext><mo>⋅</mo><mn>160</mn><mi>/</mi><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">1464,89</mtext><mo>≈</mo><mn>1</mn><mn>465</mn></mrow><annotation encoding="application/x-tex">HV=\text{1,854}\cdot160/d^2=\text{1464,89}\approx1 465</annotation></semantics></math> kgf/mm². Diez segundos no se indican: <strong>1 465 HV 160</strong>.</p>
+<p>Para A, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>3000</mn><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mo>⋅</mo><mn>10</mn><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><msup><mn>4</mn><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">228,77</mtext><mo>≈</mo><mn>229</mn></mrow><annotation encoding="application/x-tex">HB=2\cdot3000/[\pi\cdot10(10-\sqrt{10^2-4^2})]=\text{228,77}\approx229</annotation></semantics></math> kgf/mm². La huella es válida y, al ser carburo con 20 s, la designación es <strong>229 HBW 10/3000/20</strong>. Para B, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">0,44</mtext><mo>+</mo><mtext mathvariant="normal">0,46</mtext><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">0,450</mtext></mrow><annotation encoding="application/x-tex">d=(\text{0,44}+\text{0,46})/2=\text{0,450}</annotation></semantics></math> mm y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>V</mi><mo>=</mo><mtext mathvariant="normal">1,854</mtext><mo>⋅</mo><mn>160</mn><mi>/</mi><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">1464,89</mtext><mo>≈</mo><mn>1</mn><mn>465</mn></mrow><annotation encoding="application/x-tex">HV=\text{1,854}\cdot160/d^2=\text{1464,89}\approx1 465</annotation></semantics></math> kgf/mm². Diez segundos no se indican: <strong>1465 HV 160</strong>.</p>
 </div>
 <div id="resultado-brinell_vickers_normalizados_pau_2026" class="resultado">
-<p><strong>47.</strong> a) 229 HBW 10/3000/20; b) 1 465 HV 160.</p>
+<p><strong>47.</strong> a) 229 HBW 10/3000/20; b) 1465 HV 160.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</section>
+<section id="más-problemas" class="level1">
+<h1>2025 (más problemas)</h1>
+<!-- item: id=brinell_pau_2025_80hb ce=CE2.1 dificultad=media puntos=2.5 -->
+<div id="prob-brinell_pau_2025_80hb" class="problema">
+<section id="section-50" class="level2">
+<h2 class="anchored" data-anchor-id="section-50">48.</h2>
+<div class="enunciado">
+<p>Un ensayo de tipo Brinell que se realiza sobre un determinado metal da como resultado una dureza de 80 HB. La bola utilizada como penetrador es de 5 mm de diámetro y la huella que se obtiene al cabo de 30 s es de 2 mm de diámetro. Se pide:</p>
+<ol type="a">
+<li><p>La carga que se ha aplicado en el ensayo, expresada en newtons.</p></li>
+<li><p>La constante de ensayo del material.</p></li>
+<li><p>Expresar la dureza en su forma normalizada.</p></li>
+</ol>
+<p><em>PAU de Andalucía, 2025, titular, examen B, ejercicio 1, opción A.</em></p>
+</div>
+<div id="respuesta-brinell_pau_2025_80hb" class="solucion">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-48-contents" aria-controls="callout-48" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Resultado del problema 48
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-48" class="callout-48-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="desarrollo">
+<p>La superficie de la huella es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>π</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><msqrt><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>−</mo><msup><mi>d</mi><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mi>π</mi><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>−</mo><msqrt><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><msup><mn>2</mn><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">3,278</mtext></mrow><annotation encoding="application/x-tex">S=\pi D(D-\sqrt{D^2-d^2})/2=\pi\cdot5\cdot(5-\sqrt{5^2-2^2})/2=\text{3,278}</annotation></semantics></math> mm². La carga es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>H</mi><mi>B</mi><mo>⋅</mo><mi>S</mi><mo>=</mo><mn>80</mn><mo>⋅</mo><mtext mathvariant="normal">3,278</mtext><mo>=</mo><mtext mathvariant="normal">262,3</mtext></mrow><annotation encoding="application/x-tex">F=HB\cdot S=80\cdot\text{3,278}=\text{262,3}</annotation></semantics></math> kgf, y en newtons, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">262,3</mtext><mo>⋅</mo><mtext mathvariant="normal">9,81</mtext><mo>=</mo><mtext mathvariant="normal">2 573</mtext></mrow><annotation encoding="application/x-tex">\text{262,3}\cdot\text{9,81}=\text{2 573}</annotation></semantics></math> N. La constante es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mi>F</mi><mi>/</mi><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">262,3</mtext><mi>/</mi><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">10,49</mtext></mrow><annotation encoding="application/x-tex">K=F/D^2=\text{262,3}/5^2=\text{10,49}</annotation></semantics></math> kgf/mm². La huella es válida: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">1,25</mtext><mo>≤</mo><mn>2</mn><mo>≤</mo><mtext mathvariant="normal">2,5</mtext></mrow><annotation encoding="application/x-tex">\text{1,25}\le2\le\text{2,5}</annotation></semantics></math> mm. La expresión normalizada es <strong>80 HB 5/262/30</strong>; los 30 s se indican porque pasan de 15 s. El enunciado no dice de qué es la bola: se escribe HBS si es de acero y HBW si es de carburo de tungsteno.</p>
+</div>
+<div id="resultado-brinell_pau_2025_80hb" class="resultado">
+<p><strong>48.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mtext mathvariant="normal">2 573</mtext></mrow><annotation encoding="application/x-tex">F=\text{2 573}</annotation></semantics></math> N (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtext mathvariant="normal">262,3</mtext><annotation encoding="application/x-tex">\text{262,3}</annotation></semantics></math> kgf); b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mtext mathvariant="normal">10,49</mtext></mrow><annotation encoding="application/x-tex">K=\text{10,49}</annotation></semantics></math> kgf/mm²; c) 80 HB 5/262/30 (HBS si la bola es de acero o HBW si es de carburo de tungsteno).</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- item: id=vickers_brinell_pau_2025_planchas ce=CE2.1 dificultad=media puntos=2.5 -->
+<div id="prob-vickers_brinell_pau_2025_planchas" class="problema">
+<section id="section-51" class="level2">
+<h2 class="anchored" data-anchor-id="section-51">49.</h2>
+<div class="enunciado">
+<p>Para fabricar una herramienta se compran dos planchas de acero con distintas durezas. La dureza normalizada de la primera plancha es 700 HV 25 y la de la segunda es 120 HB 5 250 30. Se pide:</p>
+<ol type="a">
+<li><p>Calcular la diagonal de la huella del ensayo Vickers en la primera plancha.</p></li>
+<li><p>Determinar la profundidad de la huella producida en el ensayo Brinell de la segunda plancha.</p></li>
+</ol>
+<p><em>PAU de Andalucía, 2025, suplente 2, examen A, ejercicio 1, opción B.</em></p>
+</div>
+<div id="respuesta-vickers_brinell_pau_2025_planchas" class="solucion">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-49-contents" aria-controls="callout-49" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Resultado del problema 49
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-49" class="callout-49-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="desarrollo">
+<p>En la primera, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>V</mi><mo>=</mo><mn>700</mn></mrow><annotation encoding="application/x-tex">HV=700</annotation></semantics></math> kgf/mm² y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">F=25</annotation></semantics></math> kgf. De <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>V</mi><mo>=</mo><mtext mathvariant="normal">1,854</mtext><mi>F</mi><mi>/</mi><msup><mi>d</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">HV=\text{1,854}F/d^2</annotation></semantics></math> se despeja <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><msqrt><mrow><mtext mathvariant="normal">1,854</mtext><mo>⋅</mo><mn>25</mn><mi>/</mi><mn>700</mn></mrow></msqrt><mo>=</mo><mtext mathvariant="normal">0,257</mtext></mrow><annotation encoding="application/x-tex">d=\sqrt{\text{1,854}\cdot25/700}=\text{0,257}</annotation></semantics></math> mm.</p>
+<p>En la segunda, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">HB=120</annotation></semantics></math> kgf/mm², <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">D=5</annotation></semantics></math> mm, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">F=250</annotation></semantics></math> kgf y el ensayo dura 30 s. La superficie de la huella es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>F</mi><mi>/</mi><mi>H</mi><mi>B</mi><mo>=</mo><mn>250</mn><mi>/</mi><mn>120</mn><mo>=</mo><mtext mathvariant="normal">2,083</mtext></mrow><annotation encoding="application/x-tex">S=F/HB=250/120=\text{2,083}</annotation></semantics></math> mm². Como <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>π</mi><mi>D</mi><mi>f</mi></mrow><annotation encoding="application/x-tex">S=\pi Df</annotation></semantics></math>, la profundidad es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mtext mathvariant="normal">2,083</mtext><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>π</mi><mo>⋅</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">0,133</mtext></mrow><annotation encoding="application/x-tex">f=\text{2,083}/(\pi\cdot5)=\text{0,133}</annotation></semantics></math> mm.</p>
+</div>
+<div id="resultado-vickers_brinell_pau_2025_planchas" class="resultado">
+<p><strong>49.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">0,257</mtext></mrow><annotation encoding="application/x-tex">d=\text{0,257}</annotation></semantics></math> mm; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mtext mathvariant="normal">0,133</mtext></mrow><annotation encoding="application/x-tex">f=\text{0,133}</annotation></semantics></math> mm.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- item: id=vickers_pau_2025_dos_cargas ce=CE2.1 dificultad=media puntos=2.5 -->
+<div id="prob-vickers_pau_2025_dos_cargas" class="problema">
+<section id="section-52" class="level2">
+<h2 class="anchored" data-anchor-id="section-52">50.</h2>
+<div class="enunciado">
+<p>Para medir la dureza de una plancha de acero se realiza un ensayo Vickers aplicando una carga de 40 kp durante 20 s, obteniéndose una huella de diagonales d<sub>1</sub> = 0,604 mm y d<sub>2</sub> = 0,598 mm.</p>
+<ol type="a">
+<li><p>Calcular la dureza de la plancha y expresar su valor normalizado.</p></li>
+<li><p>Si en otro ensayo Vickers sobre la misma plancha se usa una fuerza de 80 kp durante 10 s, ¿cuánto medirá la diagonal de la huella?</p></li>
+</ol>
+<p><em>PAU de Andalucía, 2025, suplente 2, examen B, ejercicio 1, opción A.</em></p>
+</div>
+<div id="respuesta-vickers_pau_2025_dos_cargas" class="solucion">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-50-contents" aria-controls="callout-50" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Resultado del problema 50
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-50" class="callout-50-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="desarrollo">
+<p>La diagonal media es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">0,604</mtext><mo>+</mo><mtext mathvariant="normal">0,598</mtext><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mtext mathvariant="normal">0,601</mtext></mrow><annotation encoding="application/x-tex">d=(\text{0,604}+\text{0,598})/2=\text{0,601}</annotation></semantics></math> mm. Como 1 kp = 1 kgf, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>V</mi><mo>=</mo><mtext mathvariant="normal">1,854</mtext><mo>⋅</mo><mn>40</mn><mi>/</mi><msup><mtext mathvariant="normal">0,601</mtext><mn>2</mn></msup><mo>=</mo><mtext mathvariant="normal">205,3</mtext></mrow><annotation encoding="application/x-tex">HV=\text{1,854}\cdot40/\text{0,601}^2=\text{205,3}</annotation></semantics></math> kgf/mm². El tiempo se indica porque 20 s queda fuera de 10–15 s: <strong>205 HV 40/20</strong>.</p>
+<p>La plancha es la misma, así que la dureza no cambia: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><msqrt><mrow><mtext mathvariant="normal">1,854</mtext><mo>⋅</mo><mn>80</mn><mi>/</mi><mtext mathvariant="normal">205,3</mtext></mrow></msqrt><mo>=</mo><mtext mathvariant="normal">0,850</mtext></mrow><annotation encoding="application/x-tex">d=\sqrt{\text{1,854}\cdot80/\text{205,3}}=\text{0,850}</annotation></semantics></math> mm.</p>
+</div>
+<div id="resultado-vickers_pau_2025_dos_cargas" class="resultado">
+<p><strong>50.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>V</mi><mo>=</mo><mtext mathvariant="normal">205,3</mtext></mrow><annotation encoding="application/x-tex">HV=\text{205,3}</annotation></semantics></math> kgf/mm², 205 HV 40/20; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mtext mathvariant="normal">0,850</mtext></mrow><annotation encoding="application/x-tex">d=\text{0,850}</annotation></semantics></math> mm.</p>
 </div>
 </div>
 </div>
@@ -2051,11 +2178,30 @@ background: #453f93;
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2069,8 +2215,70 @@ background: #453f93;
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2084,6 +2292,7 @@ background: #453f93;
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2246,44 +2455,54 @@ background: #453f93;
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2382,7 +2601,10 @@ background: #453f93;
     }
   });
   </script>
-<nav class="page-navigation column-body">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation column-body" aria-label="Página">
   <div class="nav-page nav-page-previous">
       <a href="./traccion.html" class="pagination-link" aria-label="Colección de problemas de tracción">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Colección de problemas de tracción</span>

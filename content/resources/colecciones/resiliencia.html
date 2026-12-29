@@ -2,21 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Treinta y siete problemas de ensayo Charpy, con alturas y con ángulos del péndulo, con resultados y soluciones verificadas.">
+<meta name="description" content="Problemas del ensayo Charpy, con alturas y con ángulos del péndulo, y su resultado.">
 
 <title>Colección de problemas de resiliencia – Colecciones de ensayos de materiales</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -37,18 +40,19 @@ ul.task-list li input[type="checkbox"] {
 <link href="./dureza.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-41af781fe36c276ddc5fcfdaf7dd39d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-41af781fe36c276ddc5fcfdaf7dd39d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-41af781fe36c276ddc5fcfdaf7dd39d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ad9d1f7def508b88e7a55b9f00a4f68a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-ad9d1f7def508b88e7a55b9f00a4f68a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ad9d1f7def508b88e7a55b9f00a4f68a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -98,17 +102,17 @@ background: #453f93;
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar docked quarto-light">
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./resiliencia.html">Colección de problemas de resiliencia</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./resiliencia.html">Colección de problemas de resiliencia</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -123,7 +127,7 @@ background: #453f93;
       <h1 class="title">Colección de problemas de resiliencia</h1>
                   <div>
         <div class="description">
-          Treinta y siete problemas de ensayo Charpy, con alturas y con ángulos del péndulo, con resultados y soluciones verificadas.
+          Problemas del ensayo Charpy, con alturas y con ángulos del péndulo, y su resultado.
         </div>
       </div>
                 </div>
@@ -140,7 +144,7 @@ background: #453f93;
   
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Sitio web">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Colecciones de ensayos de materiales</a> 
@@ -183,7 +187,7 @@ background: #453f93;
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">En esta página</h2>
    
   <ul>
@@ -234,7 +238,7 @@ background: #453f93;
 </nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block column-body" id="quarto-document-content">
+<main class="content quarto-banner-title-block column-body" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -252,7 +256,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_maza_25kg_120cm" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 1">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -265,10 +269,10 @@ background: #453f93;
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>m</mi><mi>g</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>h</mi><mi>i</mi></msub><mo>−</mo><msub><mi>h</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>25</mn><mo>·</mo><mtext mathvariant="normal">9,81</mtext><mo>·</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">1,20</mtext><mo>−</mo><mtext mathvariant="normal">0,50</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">171,67</mtext></mrow><annotation encoding="application/x-tex">E=mg(h_i-h_f)=25·\text{9,81}·(\text{1,20}-\text{0,50})=\text{171,67}</annotation></semantics></math> J. La sección efectiva es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>10</mn><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">S=10(10-2)=80</annotation></semantics></math> mm² <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mtext mathvariant="normal">0,80</mtext></mrow><annotation encoding="application/x-tex">=\text{0,80}</annotation></semantics></math> cm². <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>E</mi><mi>/</mi><mi>S</mi><mo>=</mo><mtext mathvariant="normal">171,67</mtext><mi>/</mi><mtext mathvariant="normal">0,80</mtext><mo>=</mo><mtext mathvariant="normal">214,59</mtext></mrow><annotation encoding="application/x-tex">\rho=E/S=\text{171,67}/\text{0,80}=\text{214,59}</annotation></semantics></math> J/cm². El esquema Charpy debe rotular eje, brazo, maza, alturas <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mi>i</mi></msub><annotation encoding="application/x-tex">h_i</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mi>f</mi></msub><annotation encoding="application/x-tex">h_f</annotation></semantics></math>, y la probeta apoyada con la entalla opuesta al impacto.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>m</mi><mi>g</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>h</mi><mi>i</mi></msub><mo>−</mo><msub><mi>h</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>25</mn><mo>·</mo><mtext mathvariant="normal">9,81</mtext><mo>·</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">1,20</mtext><mo>−</mo><mtext mathvariant="normal">0,50</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">171,68</mtext></mrow><annotation encoding="application/x-tex">E=mg(h_i-h_f)=25·\text{9,81}·(\text{1,20}-\text{0,50})=\text{171,68}</annotation></semantics></math> J. La sección efectiva es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>10</mn><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">S=10(10-2)=80</annotation></semantics></math> mm² <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mtext mathvariant="normal">0,80</mtext></mrow><annotation encoding="application/x-tex">=\text{0,80}</annotation></semantics></math> cm². <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>E</mi><mi>/</mi><mi>S</mi><mo>=</mo><mtext mathvariant="normal">171,68</mtext><mi>/</mi><mtext mathvariant="normal">0,80</mtext><mo>=</mo><mtext mathvariant="normal">214,59</mtext></mrow><annotation encoding="application/x-tex">\rho=E/S=\text{171,68}/\text{0,80}=\text{214,59}</annotation></semantics></math> J/cm². El esquema Charpy debe rotular eje, brazo, maza, alturas <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mi>i</mi></msub><annotation encoding="application/x-tex">h_i</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mi>f</mi></msub><annotation encoding="application/x-tex">h_f</annotation></semantics></math>, y la probeta apoyada con la entalla opuesta al impacto.</p>
 </div>
 <div id="resultado-charpy_maza_25kg_120cm" class="resultado">
-<p><strong>1.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">171,67</mtext></mrow><annotation encoding="application/x-tex">E=\text{171,67}</annotation></semantics></math> J; b) esquema Charpy rotulado y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mtext mathvariant="normal">214,59</mtext></mrow><annotation encoding="application/x-tex">\rho=\text{214,59}</annotation></semantics></math> J/cm².</p>
+<p><strong>1.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">171,68</mtext></mrow><annotation encoding="application/x-tex">E=\text{171,68}</annotation></semantics></math> J; b) esquema Charpy rotulado y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mtext mathvariant="normal">214,59</mtext></mrow><annotation encoding="application/x-tex">\rho=\text{214,59}</annotation></semantics></math> J/cm².</p>
 </div>
 </div>
 </div>
@@ -288,7 +292,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_maza_30kg_100cm" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 2">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -325,7 +329,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_seccion_08cm2" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 3">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -362,7 +366,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_maza_30kg_50cm" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 4">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -399,7 +403,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_resiliencia_kgfm" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 5">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -436,7 +440,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_maza_25kg_40cm" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 6">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -472,7 +476,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_resiliencia_185" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 7">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -501,14 +505,14 @@ background: #453f93;
 <section id="section-7" class="level2">
 <h2 class="anchored" data-anchor-id="section-7">8.</h2>
 <div class="enunciado">
-<p>Se realiza un ensayo Charpy sobre una probeta de sección cuadrada de 10 mm de lado y con una entalla en forma de V de 2 mm de profundidad. La resiliencia obtenida es de 110·104 J·m⁻² utilizando un martillo de 30 kp desde una altura de 150 cm. Se pide:</p>
+<p>Se realiza un ensayo Charpy sobre una probeta de sección cuadrada de 10 mm de lado y con una entalla en forma de V de 2 mm de profundidad. La resiliencia obtenida es de 110·10⁴ J·m⁻² utilizando un martillo de 30 kp desde una altura de 150 cm. Se pide:</p>
 <ol type="a">
 <li><p>Calcular la altura a la que se elevará el martillo después de golpear y romper la probeta</p></li>
 <li><p>Si el martillo hubiera sido de 20 kp y se hubiera lanzado desde 2 m de altura, determinar la energía sobrante tras el impacto.</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_martillo_kp" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 8">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -544,7 +548,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-impacto_maza_30kg" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 9">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -580,7 +584,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_energia_absorbida_180" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 10">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -609,7 +613,7 @@ background: #453f93;
 <section id="section-10" class="level2">
 <h2 class="anchored" data-anchor-id="section-10">11.</h2>
 <div class="enunciado">
-<p>En un ensayo de impacto realizado con el péndulo Charpy, la maza de 18,5 kg está situada a 1,2 m de altura. Una vez liberado el péndulo y fracturada la probeta de 80 mm<sup>2</sup> de sección transversal, la maza asciende hasta una altura de 65 cm. Se pide:</p>
+<p>En un ensayo de impacto realizado con el péndulo Charpy, la maza de 18,5 kg está situada a 1,2 m de altura. Una vez liberado el péndulo y fracturada la probeta de 80 mm² de sección transversal, la maza asciende hasta una altura de 65 cm. Se pide:</p>
 <ol type="a">
 <li><p>Calcular la resiliencia del material.</p></li>
 <li><p>Calcular la energía sobrante tras el impacto.</p></li>
@@ -617,7 +621,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_maza_185kg" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 11">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -653,7 +657,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_martillo_20kg" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 12">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -690,7 +694,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_velocidad_y_tipos" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 13">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -719,14 +723,14 @@ background: #453f93;
 <section id="section-13" class="level2">
 <h2 class="anchored" data-anchor-id="section-13">14.</h2>
 <div class="enunciado">
-<p>Un péndulo Charpy tiene una masa de 20,4 kg y se deja caer desde una altura de 1,5 m. Después de romper la probeta de 0,8 cm<sup>2</sup> de sección, el péndulo asciende 60 cm. Se pide:</p>
+<p>Un péndulo Charpy tiene una masa de 20,4 kg y se deja caer desde una altura de 1,5 m. Después de romper la probeta de 0,8 cm² de sección, el péndulo asciende 60 cm. Se pide:</p>
 <ol type="a">
 <li><p>La energía sobrante después de la rotura.</p></li>
 <li><p>La resiliencia del material ensayado.</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_pendulo_204kg" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 14">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -750,19 +754,20 @@ background: #453f93;
 </div>
 </section>
 </div>
-<!-- item: id=brinell_intruso_1000kp ce=CE2.1 dificultad=media puntos=2.5 -->
-<div id="prob-brinell_intruso_1000kp" class="problema">
+<!-- item: id=charpy_pau_2025_dos_martillos ce=CE2.1 dificultad=media puntos=2.5 -->
+<div id="prob-charpy_pau_2025_dos_martillos" class="problema">
 <section id="section-14" class="level2">
 <h2 class="anchored" data-anchor-id="section-14">15.</h2>
 <div class="enunciado">
-<p>En un ensayo de dureza Brinell se ha utilizado una bola de 10 mm de diámetro. Al aplicar una carga de 1000 kp se ha obtenido una huella de 2,5 mm de diámetro. Se pide:</p>
+<p>Para medir la resiliencia de un material mediante un ensayo Charpy se ha utilizado una probeta de sección cuadrada de 10 mm de lado, con una entalla en forma de V de 2 mm de profundidad. La resiliencia obtenida fue de 220 J/cm² dejando caer un martillo de 35 kg desde una altura de 150 cm. Se pide:</p>
 <ol type="a">
-<li><p>La dureza del material.</p></li>
-<li><p>La constante de ensayo del material.</p></li>
+<li><p>Calcular la altura a la que se elevará el martillo tras golpear y romper la probeta.</p></li>
+<li><p>Si el martillo fuera de 20 kg de masa y se hubiera soltado desde una altura de 1,75 m, determinar la energía sobrante tras el impacto.</p></li>
 </ol>
+<p><em>PAU de Andalucía, 2025, titular, examen B, ejercicio 1, opción B.</em></p>
 </div>
-<div id="respuesta-brinell_intruso_1000kp" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 15">
+<div id="respuesta-charpy_pau_2025_dos_martillos" class="solucion">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -775,10 +780,11 @@ background: #453f93;
 <div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mn>2</mn><mi>F</mi><mi>/</mi><mo stretchy="false" form="prefix">[</mo><mi>π</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>−</mo><msqrt><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>−</mo><msup><mi>d</mi><mn>2</mn></msup></mrow></msqrt><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mtext mathvariant="normal">200,5</mtext></mrow><annotation encoding="application/x-tex">HB=2F/[\pi D(D-\sqrt{D^2-d^2})]=\text{200,5}</annotation></semantics></math> kgf/mm². <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mi>F</mi><mi>/</mi><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><mn>1000</mn><mi>/</mi><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">K=F/D^2=1000/10^2=10</annotation></semantics></math> kgf/mm².</p>
+<p>La sección de rotura es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>10</mn><mo>⋅</mo><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">S=10\cdot(10-2)=80</annotation></semantics></math> mm² <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mtext mathvariant="normal">0,80</mtext></mrow><annotation encoding="application/x-tex">=\text{0,80}</annotation></semantics></math> cm². La energía absorbida es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>ρ</mi><mo>⋅</mo><mi>S</mi><mo>=</mo><mn>220</mn><mo>⋅</mo><mtext mathvariant="normal">0,80</mtext><mo>=</mo><mn>176</mn></mrow><annotation encoding="application/x-tex">E=\rho\cdot S=220\cdot\text{0,80}=176</annotation></semantics></math> J. De <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>m</mi><mi>g</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>h</mi><mi>i</mi></msub><mo>−</mo><msub><mi>h</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E=mg(h_i-h_f)</annotation></semantics></math> sale <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>f</mi></msub><mo>=</mo><mtext mathvariant="normal">1,50</mtext><mo>−</mo><mn>176</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>35</mn><mo>⋅</mo><mtext mathvariant="normal">9,81</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">0,987</mtext></mrow><annotation encoding="application/x-tex">h_f=\text{1,50}-176/(35\cdot\text{9,81})=\text{0,987}</annotation></semantics></math> m.</p>
+<p>El material y la probeta son los mismos, así que romperla cuesta los mismos 176 J. El segundo martillo tiene al principio <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>i</mi></msub><mo>=</mo><mn>20</mn><mo>⋅</mo><mtext mathvariant="normal">9,81</mtext><mo>⋅</mo><mtext mathvariant="normal">1,75</mtext><mo>=</mo><mtext mathvariant="normal">343,35</mtext></mrow><annotation encoding="application/x-tex">E_i=20\cdot\text{9,81}\cdot\text{1,75}=\text{343,35}</annotation></semantics></math> J, y le sobran <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>f</mi></msub><mo>=</mo><mtext mathvariant="normal">343,35</mtext><mo>−</mo><mn>176</mn><mo>=</mo><mtext mathvariant="normal">167,35</mtext></mrow><annotation encoding="application/x-tex">E_f=\text{343,35}-176=\text{167,35}</annotation></semantics></math> J.</p>
 </div>
-<div id="resultado-brinell_intruso_1000kp" class="resultado">
-<p><strong>15.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>B</mi><mo>=</mo><mtext mathvariant="normal">200,5</mtext></mrow><annotation encoding="application/x-tex">HB=\text{200,5}</annotation></semantics></math> kgf/mm²; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">K=10</annotation></semantics></math> kgf/mm².</p>
+<div id="resultado-charpy_pau_2025_dos_martillos" class="resultado">
+<p><strong>15.</strong> a) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>f</mi></msub><mo>=</mo><mtext mathvariant="normal">0,987</mtext></mrow><annotation encoding="application/x-tex">h_f=\text{0,987}</annotation></semantics></math> m; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>f</mi></msub><mo>=</mo><mtext mathvariant="normal">167,35</mtext></mrow><annotation encoding="application/x-tex">E_f=\text{167,35}</annotation></semantics></math> J.</p>
 </div>
 </div>
 </div>
@@ -791,14 +797,14 @@ background: #453f93;
 <section id="section-15" class="level2">
 <h2 class="anchored" data-anchor-id="section-15">16.</h2>
 <div class="enunciado">
-<p>En un ensayo con el péndulo Charpy se usó una maza de 20 kg que se dejó caer desde 1 m de altura sobre una probeta de 80 mm<sup>2</sup> de sección. Tras la rotura de la probeta el péndulo alcanzó una altura de 60 cm. Se pide:</p>
+<p>En un ensayo con el péndulo Charpy se usó una maza de 20 kg que se dejó caer desde 1 m de altura sobre una probeta de 80 mm² de sección. Tras la rotura de la probeta el péndulo alcanzó una altura de 60 cm. Se pide:</p>
 <ol type="a">
 <li><p>La energía absorbida en la rotura de la probeta.</p></li>
 <li><p>La resiliencia del material.</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_maza_20kg" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 16">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -827,15 +833,15 @@ background: #453f93;
 <section id="section-16" class="level2">
 <h2 class="anchored" data-anchor-id="section-16">17.</h2>
 <div class="enunciado">
-<p>En un ensayo Charpy la maza de 25 kg de masa cae desde una altura de 1 m y después de romper la probeta de 0,8 cm<sup>2</sup> de sección, se eleva hasta una altura de 40 cm. Se pide:</p>
+<p>En un ensayo Charpy la maza de 25 kg de masa cae desde una altura de 1 m y después de romper la probeta de 0,8 cm² de sección, se eleva hasta una altura de 40 cm. Se pide:</p>
 <ol type="a">
 <li><p>La energía empleada en la rotura.</p></li>
-<li><p>La resiliencia del material de la probeta expresada en J/cm<sup>2</sup>.</p></li>
+<li><p>La resiliencia del material de la probeta expresada en J/cm².</p></li>
 <li><p>Dibujar un esquema del ensayo y definir el concepto de tenacidad de un material.</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_tenacidad" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 17">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -871,7 +877,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_velocidad_22kg" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 18">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -900,14 +906,14 @@ background: #453f93;
 <section id="section-18" class="level2">
 <h2 class="anchored" data-anchor-id="section-18">19.</h2>
 <div class="enunciado">
-<p>En un ensayo Charpy sobre una probeta de sección cuadrada de 10 mm x 10 mm con una entalla en forma de V de 2 mm de profundidad, se obtiene una resiliencia de 28,5 J/cm<sup>2</sup>. El martillo utilizado tiene 30 kg de masa y se deja caer desde una altura de 140 cm. Se pide:</p>
+<p>En un ensayo Charpy sobre una probeta de sección cuadrada de 10 mm x 10 mm con una entalla en forma de V de 2 mm de profundidad, se obtiene una resiliencia de 28,5 J/cm². El martillo utilizado tiene 30 kg de masa y se deja caer desde una altura de 140 cm. Se pide:</p>
 <ol type="a">
 <li><p>La altura a la que se elevará el martillo después de golpear y romper la probeta.</p></li>
 <li><p>La resiliencia de otra probeta normalizada de distinto material si el martillo hubiera sido de 20 kg de masa, se hubiera lanzado desde 2 m de altura y la energía sobrante tras el impacto hubiera sido de 260 J.</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_dos_materiales" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 19">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -936,14 +942,14 @@ background: #453f93;
 <section id="section-19" class="level2">
 <h2 class="anchored" data-anchor-id="section-19">20.</h2>
 <div class="enunciado">
-<p>Se realiza un ensayo Charpy sobre una probeta de sección cuadrada de 10 mm de lado, utilizando un martillo de 30 kg de masa situado a una altura de 1 m. La probeta tiene una entalla en forma de U de 5 mm de profundidad. El valor de la resiliencia obtenida es de 254 J/cm<sup>2</sup>. Se pide:</p>
+<p>Se realiza un ensayo Charpy sobre una probeta de sección cuadrada de 10 mm de lado, utilizando un martillo de 30 kg de masa situado a una altura de 1 m. La probeta tiene una entalla en forma de U de 5 mm de profundidad. El valor de la resiliencia obtenida es de 254 J/cm². Se pide:</p>
 <ol type="a">
 <li><p>La energía total absorbida por la probeta al romperse.</p></li>
 <li><p>La altura a la que se eleva el martillo después de la rotura de la probeta</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_entalla_u_5mm_a" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 20">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -972,14 +978,14 @@ background: #453f93;
 <section id="section-20" class="level2">
 <h2 class="anchored" data-anchor-id="section-20">21.</h2>
 <div class="enunciado">
-<p>En un ensayo Charpy se utiliza una probeta de sección cuadrada de 10 mm de lado con una entalla en “V” de 5 mm de profundidad. Tras el ensayo se obtuvo un valor de la resiliencia de 254 J/cm<sup>2</sup>. El péndulo, de 30 kg de masa, se suelta desde una altura de 1 m.</p>
+<p>En un ensayo Charpy se utiliza una probeta de sección cuadrada de 10 mm de lado con una entalla en “V” de 5 mm de profundidad. Tras el ensayo se obtuvo un valor de la resiliencia de 254 J/cm². El péndulo, de 30 kg de masa, se suelta desde una altura de 1 m.</p>
 <ol type="a">
 <li><p>Calcular la energía absorbida por la probeta en el ensayo.</p></li>
 <li><p>Determinar la altura que alcanza el péndulo después de golpear y romper la probeta.</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_entalla_v_5mm" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 21">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1015,7 +1021,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_pendulo_40kg" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 22">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1044,14 +1050,14 @@ background: #453f93;
 <section id="section-22" class="level2">
 <h2 class="anchored" data-anchor-id="section-22">23.</h2>
 <div class="enunciado">
-<p>Se realiza un ensayo de resiliencia a una probeta de sección cuadrada de 10 mm de lado con una entalla en forma de “V” de 2 mm de profundidad. El péndulo de 30 kg de masa se mueve a una velocidad de 5 m/s justo antes del impacto.</p>
+<p>Se realiza un ensayo de resiliencia a una probeta de sección cuadrada de 10 mm de lado con una entalla en forma de “V” de 2 mm de profundidad. El péndulo de 30 kg de masa se mueve a una velocidad de 5 m/s justo antes del impacto. Tras romper la probeta, sube hasta 60 cm.</p>
 <ol type="a">
 <li><p>Dibuje el esquema del ensayo y calcule la altura desde la que se dejó caer el martillo.</p></li>
 <li><p>Calcule la resiliencia de la probeta.</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_velocidad_sin_rebote" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 23">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1064,10 +1070,11 @@ background: #453f93;
 <div id="callout-23" class="callout-23-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="desarrollo">
-<p>De <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><mn>2</mn><mi>g</mi><msub><mi>h</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">v^2=2gh_i</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>=</mo><msup><mi>v</mi><mn>2</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>g</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>25</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>·</mo><mtext mathvariant="normal">9,81</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">1,274</mtext></mrow><annotation encoding="application/x-tex">h_i=v^2/(2g)=25/(2·\text{9,81})=\text{1,274}</annotation></semantics></math> m. Para hallar la resiliencia hace falta la energía absorbida; el enunciado no da altura/velocidad de rebote ni otro dato equivalente. No puede determinarse sin inventar datos. El esquema Charpy debe rotular eje, brazo, maza, alturas <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mi>i</mi></msub><annotation encoding="application/x-tex">h_i</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mi>f</mi></msub><annotation encoding="application/x-tex">h_f</annotation></semantics></math>, y la probeta apoyada con la entalla opuesta al impacto.</p>
+<p>Justo antes del golpe, toda la energía potencial del martillo se ha convertido en cinética: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mi>g</mi><msub><mi>h</mi><mi>i</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">mgh_i=\frac{1}{2}mv^2</annotation></semantics></math>. Por tanto, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>=</mo><msup><mi>v</mi><mn>2</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>g</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>⋅</mo><mtext mathvariant="normal">9,81</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mtext mathvariant="normal">1,274</mtext></mrow><annotation encoding="application/x-tex">h_i=v^2/(2g)=5^2/(2\cdot\text{9,81})=\text{1,274}</annotation></semantics></math> m. En el esquema tienen que aparecer el eje, el brazo, el martillo, las alturas <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mi>i</mi></msub><annotation encoding="application/x-tex">h_i</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mi>f</mi></msub><annotation encoding="application/x-tex">h_f</annotation></semantics></math>, y la probeta apoyada con la entalla en la cara opuesta al golpe.</p>
+<p>La energía inicial es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>i</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>⋅</mo><mn>30</mn><mo>⋅</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>375</mn></mrow><annotation encoding="application/x-tex">E_i=\frac{1}{2}\cdot30\cdot5^2=375</annotation></semantics></math> J y la final, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>f</mi></msub><mo>=</mo><mn>30</mn><mo>⋅</mo><mtext mathvariant="normal">9,81</mtext><mo>⋅</mo><mtext mathvariant="normal">0,60</mtext><mo>=</mo><mtext mathvariant="normal">176,6</mtext></mrow><annotation encoding="application/x-tex">E_f=30\cdot\text{9,81}\cdot\text{0,60}=\text{176,6}</annotation></semantics></math> J. La probeta absorbe <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>375</mn><mo>−</mo><mtext mathvariant="normal">176,6</mtext><mo>=</mo><mtext mathvariant="normal">198,4</mtext></mrow><annotation encoding="application/x-tex">375-\text{176,6}=\text{198,4}</annotation></semantics></math> J. Con <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>10</mn><mo>⋅</mo><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">S=10\cdot(10-2)=80</annotation></semantics></math> mm² <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mtext mathvariant="normal">0,80</mtext></mrow><annotation encoding="application/x-tex">=\text{0,80}</annotation></semantics></math> cm², la resiliencia es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mtext mathvariant="normal">198,4</mtext><mi>/</mi><mtext mathvariant="normal">0,80</mtext><mo>=</mo><mtext mathvariant="normal">248,0</mtext></mrow><annotation encoding="application/x-tex">\rho=\text{198,4}/\text{0,80}=\text{248,0}</annotation></semantics></math> J/cm².</p>
 </div>
 <div id="resultado-charpy_velocidad_sin_rebote" class="resultado">
-<p><strong>23.</strong> a) esquema Charpy rotulado y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>=</mo><mtext mathvariant="normal">1,274</mtext></mrow><annotation encoding="application/x-tex">h_i=\text{1,274}</annotation></semantics></math> m; b) resiliencia no determinable con los datos dados.</p>
+<p><strong>23.</strong> a) esquema del ensayo y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>=</mo><mtext mathvariant="normal">1,274</mtext></mrow><annotation encoding="application/x-tex">h_i=\text{1,274}</annotation></semantics></math> m; b) <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mtext mathvariant="normal">248,0</mtext></mrow><annotation encoding="application/x-tex">\rho=\text{248,0}</annotation></semantics></math> J/cm² (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mtext mathvariant="normal">198,4</mtext></mrow><annotation encoding="application/x-tex">E=\text{198,4}</annotation></semantics></math> J).</p>
 </div>
 </div>
 </div>
@@ -1080,14 +1087,14 @@ background: #453f93;
 <section id="section-23" class="level2">
 <h2 class="anchored" data-anchor-id="section-23">24.</h2>
 <div class="enunciado">
-<p>En un ensayo Charpy se ha utilizado una probeta con una sección en la zona de la entalla o rotura de 80 mm<sup>2</sup>. La maza de 30 kg ha caído desde una altura de 1,40 m y después de romper la probeta se ha elevado a una altura de 1,13 m. Se pide:</p>
+<p>En un ensayo Charpy se ha utilizado una probeta con una sección en la zona de la entalla o rotura de 80 mm². La maza de 30 kg ha caído desde una altura de 1,40 m y después de romper la probeta se ha elevado a una altura de 1,13 m. Se pide:</p>
 <ol type="a">
 <li><p>La energía absorbida en la rotura.</p></li>
-<li><p>La resiliencia del material de la probeta medida en J/cm<sup>2</sup>.</p></li>
+<li><p>La resiliencia del material de la probeta medida en J/cm².</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_alturas_140_113" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 24">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1116,14 +1123,14 @@ background: #453f93;
 <section id="section-24" class="level2">
 <h2 class="anchored" data-anchor-id="section-24">25.</h2>
 <div class="enunciado">
-<p>Se realiza un ensayo de impacto Charpy sobre una probeta de sección cuadrada de 10 mm de lado. La probeta tiene una entalladura en U de 5 mm de profundidad. El péndulo tiene una masa de 30 kg y se suelta desde una altura de 1 m. Tras el ensayo el valor de la resiliencia obtenida es de 254 J/cm<sup>2</sup>.</p>
+<p>Se realiza un ensayo de impacto Charpy sobre una probeta de sección cuadrada de 10 mm de lado. La probeta tiene una entalladura en U de 5 mm de profundidad. El péndulo tiene una masa de 30 kg y se suelta desde una altura de 1 m. Tras el ensayo el valor de la resiliencia obtenida es de 254 J/cm².</p>
 <ol type="a">
 <li><p>﻿﻿﻿Determinar la energía total absorbida por la probeta en la rotura.</p></li>
 <li><p>Calcular la altura que adquiere el mazo después de la rotura</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_entalla_u_5mm_b" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 25">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1152,14 +1159,14 @@ background: #453f93;
 <section id="section-25" class="level2">
 <h2 class="anchored" data-anchor-id="section-25">26.</h2>
 <div class="enunciado">
-<p>En un ensayo de impacto el martillo del péndulo de Charpy, cuya masa es de 30 kg, asciende 40 cm después de golpear y romper una probeta que tiene una sección de 1 cm<sup>2</sup> en la zona de rotura. La resiliencia del material ensayado es 0,80 J/mm<sup>2</sup>.</p>
+<p>En un ensayo de impacto el martillo del péndulo de Charpy, cuya masa es de 30 kg, asciende 40 cm después de golpear y romper una probeta que tiene una sección de 1 cm² en la zona de rotura. La resiliencia del material ensayado es 0,80 J/mm².</p>
 <ol type="a">
 <li><p>﻿﻿﻿Calcular la energía absorbida por la probeta durante la rotura.</p></li>
 <li><p>Determinar la altura desde la que se lanzó el martillo.</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_rho_j_mm2" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 26">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1188,14 +1195,14 @@ background: #453f93;
 <section id="section-26" class="level2">
 <h2 class="anchored" data-anchor-id="section-26">27.</h2>
 <div class="enunciado">
-<p>En un taller se está desarrollando un proyecto de montaje de un ensayo Charpy. Se conoce que la resiliencia del material que se va a utilizar para el ensayo es de 30 J/cm<sup>2</sup> y que la probeta de sección cuadrada es de 10 mm de lado con una entalla de 2 mm. Además, quieren soltar el péndulo desde una altura de 2 m para que llegue, después de golpear la probeta, justo a una bandeja situada a 1 m de altura. Responder a las siguientes cuestiones:</p>
+<p>En un taller se está desarrollando un proyecto de montaje de un ensayo Charpy. Se conoce que la resiliencia del material que se va a utilizar para el ensayo es de 30 J/cm² y que la probeta de sección cuadrada es de 10 mm de lado con una entalla de 2 mm. Además, quieren soltar el péndulo desde una altura de 2 m para que llegue, después de golpear la probeta, justo a una bandeja situada a 1 m de altura. Responder a las siguientes cuestiones:</p>
 <ol type="a">
 <li><p>¿Qué masa deberá de tener el martillo del péndulo que golpeará la probeta para conseguir el objetivo?</p></li>
 <li><p>Si cambiamos el martillo por uno de 10 kg, ¿a qué altura llegaría después de golpear la probeta?</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_taller_pendulo" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 27">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1232,7 +1239,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_laboratorio_acero" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 28">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1268,7 +1275,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_angulos_120_50" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 29">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1304,7 +1311,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_angulo_final_entalla" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 30">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1342,7 +1349,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_pau_2024_masa" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 31">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-31-contents" aria-controls="callout-31" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1371,14 +1378,14 @@ background: #453f93;
 <section id="section-32" class="level2">
 <h2 class="anchored" data-anchor-id="section-32">32.</h2>
 <div class="enunciado">
-<p>En un ensayo Charpy el péndulo de 30 kg de masa asciende 60 cm después de golpear y romper una probeta. Dicha probeta es de sección cuadrada de 10 mm de lado y tiene una entalla en forma de U de 2 mm de profundidad. La resiliencia obtenida es 147,15 J/cm<sup>2</sup>.</p>
+<p>En un ensayo Charpy el péndulo de 30 kg de masa asciende 60 cm después de golpear y romper una probeta. Dicha probeta es de sección cuadrada de 10 mm de lado y tiene una entalla en forma de U de 2 mm de profundidad. La resiliencia obtenida es 147,15 J/cm².</p>
 <ol type="a">
 <li><p>Determinar la energía total absorbida por la probeta en el ensayo.</p></li>
 <li><p>Calcular la altura desde la que se dejó caer el péndulo.</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_pau_2024_entalla_u" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 32">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-32-contents" aria-controls="callout-32" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1410,11 +1417,11 @@ background: #453f93;
 <p>En un ensayo Charpy, el péndulo tiene una masa de 20 kg, cae desde una altura de 1 m y después de romper la probeta sube hasta una altura de 65 cm. La probeta del ensayo es de sección cuadrada de 10 mm de lado y presenta una entalla en el punto de impacto.</p>
 <ol type="a">
 <li><p>Calcular la energía disipada en la rotura.</p></li>
-<li><p>Calcular la profundidad de la entalla de la probeta sabiendo que la resiliencia del material es 85,75 J/cm<sup>2</sup></p></li>
+<li><p>Calcular la profundidad de la entalla de la probeta sabiendo que la resiliencia del material es 85,75 J/cm²</p></li>
 </ol>
 </div>
 <div id="respuesta-charpy_pau_2024_profundidad" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 33">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-33-contents" aria-controls="callout-33" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1454,7 +1461,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_tipo_2026_estacion" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 34">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-34-contents" aria-controls="callout-34" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1490,7 +1497,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_nave_logistica_pau_2026" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 35">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-35-contents" aria-controls="callout-35" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1526,7 +1533,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_s235jr_pau_2026" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 36">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-36-contents" aria-controls="callout-36" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1562,7 +1569,7 @@ background: #453f93;
 </ol>
 </div>
 <div id="respuesta-charpy_tope_plastico_pau_2026" class="solucion">
-<div class="callout callout-style-default callout-tip callout-titled" title="Resultado del problema 37">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1665,11 +1672,30 @@ background: #453f93;
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1683,8 +1709,70 @@ background: #453f93;
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1698,6 +1786,7 @@ background: #453f93;
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1860,44 +1949,54 @@ background: #453f93;
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1996,7 +2095,10 @@ background: #453f93;
     }
   });
   </script>
-<nav class="page-navigation column-body">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation column-body" aria-label="Página">
   <div class="nav-page nav-page-previous">
       <a href="./dureza.html" class="pagination-link" aria-label="Colección de problemas de dureza">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Colección de problemas de dureza</span>
