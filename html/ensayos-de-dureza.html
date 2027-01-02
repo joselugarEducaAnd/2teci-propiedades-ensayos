@@ -119,14 +119,15 @@
 <p>Donde K es una constante (la <strong>constante de ensayo</strong>), expresada en kgf/mm<sup>2</sup>, que depende del material a ensayar y es mayor cuanto más duro sea el material. Por ejemplo, para las maderas K = 1, para el cobre y sus aleaciones K = 10, para las aleaciones de aluminio K = 5 y para los aceros K = 30. Los diámetros de las bolas están normalizados. Una vez seleccionado el diámetro de la bola, la fuerza a aplicar se calcula con la expresión anterior.</p>
 <p>Para que el resultado del ensayo sea válido, también debe cumplirse que la huella dejada no sea ni demasiado pequeña ni demasiado grande. En concreto, el diámetro de la huella debe tener un tamaño intermedio entre una cuarta parte del diámetro de la bola y la mitad del diámetro de la bola. Es decir, debe cumplirse:</p>
 <div class="marco-formula"><p class="formula-bloque">\[\frac{D}{4}\le d\le \frac{D}{2}\]</p></div>
-<p>Si no se cumple, no basta con cambiar de bola: con la misma K, la huella crece o encoge en la misma proporción que la bola. Hay que cambiar K.</p>
+<p>Si no se cumple, no basta con cambiar de bola: con la misma K, la huella crece o encoge en la misma proporción que la bola. Hay que cambiar K: una menor si la huella es demasiado grande y una mayor si es demasiado pequeña. En un problema, calcula la dureza que te piden y añade que el ensayo no es válido, con los números: «<em>d</em> = 5,31 mm es mayor que <em>D</em>/2 = 5 mm».</p>
+<p><strong>De dónde sale la carga.</strong> Si el enunciado te da la fuerza, usa esa, aunque no coincida con la de la tabla de K. Si te da la dureza y el tamaño de la huella, es <em>F</em> = HB·<em>S</em>, con <em>S</em> la superficie de la huella. En los demás casos, aunque te den solo la dureza o solo la huella, es <em>F</em> = <em>K</em>·<em>D</em><sup>2</sup>: la K te la dan o la miras en la lista de arriba, según el material. Cuando se repite el ensayo sobre el mismo material con otra bola, usa la K del primero, si el enunciado no da otra. Si te piden la K, es <em>F</em>/<em>D</em><sup>2</sup>.</p>
 <p>La dureza Brinell <strong>se expresa también de una forma normalizada,</strong> indicando varios valores que deben llevar un orden determinado para que queden identificados. En concreto, hay que indicar, por este orden:</p>
 <ol>
 <li>El <strong>valor de la dureza,</strong> expresado en kgf/mm<sup>2</sup>, y redondeado a entero (salvo si es menor de 10, que puede llevar un decimal)</li>
-<li>Las letras <strong>"HB"</strong>, para indicar que se ha utilizado el ensayo Brinell. Puedes encontrarte durezas expresadas con "<strong>HBS</strong>" (indica que se ha utilizado una bola de <strong>acero</strong>) o con "<strong>HBW</strong>" (bola de <strong>carburo de tungsteno</strong>).</li>
+<li>Las letras <strong>"HB"</strong>, para indicar que se ha utilizado el ensayo Brinell. Puedes encontrarte durezas expresadas con "<strong>HBS</strong>" (indica que se ha utilizado una bola de <strong>acero</strong>) o con "<strong>HBW</strong>" (bola de <strong>carburo de tungsteno</strong>). Si el enunciado no dice de qué es la bola, escribe solo HB.</li>
 <li>El <strong>diámetro</strong> de la bola utilizada, en mm.</li>
-<li>El valor de la <strong>fuerza aplicada</strong>, en kgf.</li>
-<li>El <strong>tiempo</strong> durante el que se ha aplicado la fuerza, en segundos, solo si ha sido superior a 15 s.</li>
+<li>El valor de la <strong>fuerza aplicada</strong>, en kgf. Si no sale exacta, redondéala a entero: 254,8 se escribe 255. Si es exacta, déjala como está, aunque lleve decimales: 62,5.</li>
+<li>El <strong>tiempo</strong> durante el que se ha aplicado la fuerza, en segundos, solo si ha sido superior a 15 s. Si el enunciado no dice el tiempo, no lo pongas.</li>
 </ol>
 <p>Por ejemplo, si nos dan un valor de dureza con la expresión:</p>
 <p style="text-align: center;"><strong>120 HBW 10/3000/30</strong></p>
@@ -170,6 +171,13 @@
 </tbody>
 </table>
 <p>El ensayo Vickers se está convirtiendo en el método preferido para medir durezas en todo tipo de materiales.</p>
+<h4>Brinell o Vickers: cuál elegir</h4>
+<p>Mira cómo es la pieza:</p>
+<ul>
+<li><strong>Vickers,</strong> si es fina, si es curva o si es muy dura, como un acero templado: la bola del Brinell podría deformarse.</li>
+<li><strong>Brinell,</strong> si el material es heterogéneo, como una fundición, o si la superficie no está pulida.</li>
+</ul>
+<p>Di siempre qué rasgo de la pieza te ha hecho decidir. Por ejemplo: «Vickers, porque la chapa mide 0,5 mm y la huella de la bola sería demasiado profunda».</p>
 <h3>Normalización del ensayo Vickers</h3>
 <p>El ensayo Vickers, como todos los demás ensayos, está normalizado, empezando por la forma del penetrador (pirámide de 136°) y su material (diamante).</p>
 <p>Además, <strong>las fuerzas a aplicar también están normalizadas,</strong> empezando en 1 gf para microdurezas y siguiendo, para macrodurezas, la serie 1, 2, 3, 5, 10, 20, 30, 50, 100 y 120 kgf. En los problemas puedes encontrar otras cargas, incluso mayores. El cálculo es el mismo.</p>
@@ -177,8 +185,8 @@
 <ol>
 <li>El valor de la dureza, en kgf/mm<sup>2</sup>, redondeado a entero.</li>
 <li>Las letras <strong>"HV"</strong>, para indicar que es un ensayo de dureza Vickers.</li>
-<li>El valor de la <strong>carga</strong> empleada, en kgf.</li>
-<li>El <strong>tiempo</strong> empleado en el ensayo, solo si es distinto de 10 a 15 s.</li>
+<li>El valor de la <strong>carga</strong> empleada, en kgf. Como en el Brinell, redondéala a entero si no sale exacta.</li>
+<li>El <strong>tiempo</strong> empleado en el ensayo, solo si es distinto de 10 a 15 s. Si el enunciado no dice el tiempo, no lo pongas.</li>
 </ol>
 <p>Por ejemplo, si nos dan un valor de dureza con la expresión:</p>
 <p style="text-align: center;"><strong>440 HV 30/20</strong></p>
@@ -241,6 +249,11 @@
 </div>
 <h2>Simulador de ensayos de dureza</h2>
 <p>Este simulador sirve para los tres ensayos: elige Brinell, Vickers o Rockwell con los botones de la parte superior. En el Brinell, elige el material (que fija la constante K) y un diámetro de bola normalizado (que fija la fuerza F = K·D²) y cambia la dureza del material con el deslizador para ver cómo cambia la huella. Al terminar, mide la huella con el microscopio (el diámetro d en el Brinell, las dos diagonales en el Vickers) y comprueba la dureza que se obtiene. En el Rockwell, la profundidad se lee en el reloj.</p>
+<p><strong>Qué probar.</strong> En el Brinell, elige acero recocido, bola de 10 mm y dureza 200 HB. Cambia una sola cosa cada vez y apunta <em>F</em>, <em>d</em> y si la huella es válida.</p>
+<ol>
+<li>Pon la bola de 5 mm. ¿Qué le pasa a <em>d</em>? ¿Y a la dureza?</li>
+<li>Vuelve a la de 10 mm y baja la dureza a 125 HB. ¿Por qué deja de ser válido el ensayo?</li>
+</ol>
 <iframe class="sda02-dureza3d" src="../content/resources/ensayos_dureza_3d.html" title="Simulador 3D de los ensayos de dureza Brinell, Vickers y Rockwell" width="100%" height="1500" loading="lazy" style="display: block; width: 100%; max-width: 1120px; margin: 1rem auto; border: 0; border-radius: 14px; background: #ffffff;"></iframe>
 <script>(function(){function ajusta(){var fs=document.querySelectorAll("iframe.sda02-dureza3d");for(var i=0;i<fs.length;i++){var f=fs[i];if(!f.getBoundingClientRect().width)continue;try{var d=f.contentDocument,b=d&&d.body;if(!b)continue;var h=Math.ceil(b.getBoundingClientRect().height+16);if(h>300&&Math.abs(h-f.clientHeight)>4)f.style.height=h+"px";}catch(e){}}}document.addEventListener("click",function(){setTimeout(ajusta,120);setTimeout(ajusta,600);},true);window.addEventListener("load",function(){ajusta();setTimeout(ajusta,400);});setInterval(ajusta,1000);})();</script>
 </div>
